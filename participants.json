@@ -1,0 +1,48 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  },
+  "IAPS_Presentation_Group": {
+    "Description": "IAPS_Presentation_Group as given in the source per-subject table or folder layout"
+  },
+  "education": {
+    "Description": "education as given in the source per-subject table or folder layout"
+  },
+  "age": {
+    "Description": "Age as given in the source (participants.tsv, or the recording file header)",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Sex as given in the source"
+  },
+  "height_meters": {
+    "Description": "height_meters as given in the source per-subject table or folder layout"
+  },
+  "weight_kg": {
+    "Description": "weight_kg as given in the source per-subject table or folder layout"
+  },
+  "disease": {
+    "Description": "disease as given in the source per-subject table or folder layout"
+  },
+  "time_since_diagnosis": {
+    "Description": "time_since_diagnosis as given in the source per-subject table or folder layout"
+  },
+  "take_medication": {
+    "Description": "take_medication as given in the source per-subject table or folder layout"
+  },
+  "hand_dominance": {
+    "Description": "hand_dominance as given in the source per-subject table or folder layout"
+  },
+  "practice_sport": {
+    "Description": "practice_sport as given in the source per-subject table or folder layout"
+  },
+  "group": {
+    "Description": "Group as given in the source"
+  },
+  "interview": {
+    "Description": "interview as given in the source per-subject table or folder layout"
+  },
+  "total_days_assist": {
+    "Description": "total_days_assist as given in the source per-subject table or folder layout"
+  }
+}

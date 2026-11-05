@@ -1,0 +1,9 @@
+{
+  "TaskName": "Images",
+  "SamplingFrequency": 25.0,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 552.84,
+  "RecordingType": "continuous"
+}

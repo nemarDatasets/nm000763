@@ -1,0 +1,60 @@
+# Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga Intervention: Neural (fNIRS), Biochemical, Postural, and Subjective Outcomes. It contains fNIRS (functional Near-Infrared Spectroscopy) recordings organized by group, time point, and task, including intervention and [...]
+
+## Source
+
+- Repository: zenodo (zenodo:20560768)
+- Dataset DOI: https://doi.org/10.5281/zenodo.20560768
+- URL: https://doi.org/10.5281/zenodo.20560768
+- Creators (repository metadata): Goodrick, Michelle; Limón Cano, Daniel Eduardo; Guevara, Edgar
+- Publication year: 2026
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+## Contents of this copy
+
+- Recordings converted: 253 of 253 selected (snirf files in the release); subjects: 57; total duration: 27.345 h.
+- fNIRS recording files found by the census, by format: {'snirf': 251, 'added_from_listing': 2}. Only the snirf files were converted.
+- 2 snirf files missing from the census inventory (same name and size as another file but different content) were found in the archive listing and converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'ini': 618, 'yaml': 24, 'csv': 18, 'pdf': 1}. They stay available from the source repository.
+- optodes_MNI_coordinates.csv (channel-level MNI coordinates and atlas labels), IAPS_Presentation_Order_Categories_Grp1_2.csv (image order per presentation group) and protocol.pdf stay available from the source repository.
+- Tasks (BIDS task labels): Breath, Images, RestingState.
+- Wavelengths (census, nm): 757; 843.
+- Signal type (census): BIDS channels.tsv units: V; raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 12144}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 57 converted subjects. Columns IAPS_Presentation_Group, education, age, sex, height_meters, weight_kg, disease, time_since_diagnosis, take_medication, hand_dominance, practice_sport, group, interview, total_days_assist come from the source participants.tsv or the recording file headers (57 subjects).
+- Census value, age range: 18.0-35.0 years (source: BIDS participants.tsv).
+- Census value, population: Healthy (source: paper (gold)).
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 253 of 253 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 7663 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- 5994 stimulus rows repeat another row exactly (the source files carry duplicate stim groups, as Homer3 exports do); each event is listed once in events.tsv. The SNIRF files keep the source stim groups.
+- Image-task trial_type codes (L, P, K, N) are the stimulus names of the source files; their meaning is given by the release's IAPS presentation-order table.
+- Condition labels found by the census: L; P; K; N.
+
+## Known gaps
+
+- no associated paper identified.
+- 5 recordings stored under sub-unknown in the release (Pre_Ctrl Images/RestingState, Pre_Interv Breath/Images/RestingState) were not converted: their participant cannot be identified..
+

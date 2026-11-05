@@ -1,0 +1,9 @@
+{
+  "TaskName": "RestingState",
+  "SamplingFrequency": 25.0,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 362.0,
+  "RecordingType": "continuous"
+}

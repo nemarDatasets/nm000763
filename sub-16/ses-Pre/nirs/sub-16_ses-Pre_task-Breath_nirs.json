@@ -1,0 +1,9 @@
+{
+  "TaskName": "Breath",
+  "SamplingFrequency": 25.0,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 270.88,
+  "RecordingType": "continuous"
+}
