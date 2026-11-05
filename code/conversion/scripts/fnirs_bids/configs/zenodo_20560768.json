@@ -1,0 +1,59 @@
+{
+ "formats": [
+  "snirf"
+ ],
+ "entities_from_full_path": true,
+ "exclude_regex": "/sub-unknown/",
+ "session_regex": "^(Pre|Post)_",
+ "subject_regex": "(?:/sub-|/derivatives/[A-Za-z_]*?)0*(\\d+)/nirs/",
+ "task_regex": "^(?:Pre|Post)_(?:Ctrl|Interv)_(Breath|Images|RestingState)",
+ "group_regex": "^(?:Pre|Post)_(Ctrl|Interv)_",
+ "subjects_expected": 57,
+ "subjects_evidence": "derivatives/participants.tsv of the control zips lists 31 control IDs; of the intervention zips 26 intervention IDs; census participants 56-57; Pre_Ctrl Breath/RestingState zips number participants locally sub-1..18, mapped to original_id by their participants.tsv (02 07 09 15 16 22 30 31 41-50); study IDs are written both zero-padded (sub-02, sub-07, sub-09) and unpadded (sub-2, sub-7, sub-9) across zips, the regex drops leading zeros so each ID is one person: 57 distinct IDs (31 control + 26 intervention)",
+ "participants_csv": {
+  "path": "participants_intervention.tsv",
+  "id_col": "participant_id",
+  "id_regex": "(\\d+)",
+  "cols": {
+   "IAPS_Presentation_Group": "IAPS_Presentation_Group",
+   "education": "education",
+   "age": "age",
+   "sex": "sex",
+   "height_meters": "height_meters",
+   "weight_kg": "weight_kg",
+   "disease": "disease",
+   "time_since_diagnosis": "time_since_diagnosis",
+   "take_medication": "take_medication",
+   "hand_dominance": "hand_dominance",
+   "Interview": "interview",
+   "total_days_assist": "total_days_assist"
+  }
+ },
+ "known_gaps": [
+  "5 recordings stored under sub-unknown in the release (Pre_Ctrl Images/RestingState, Pre_Interv Breath/Images/RestingState) were not converted: their participant cannot be identified."
+ ],
+ "not_converted_note": "optodes_MNI_coordinates.csv (channel-level MNI coordinates and atlas labels), IAPS_Presentation_Order_Categories_Grp1_2.csv (image order per presentation group) and protocol.pdf stay available from the source repository.",
+ "events_note": "Image-task trial_type codes (L, P, K, N) are the stimulus names of the source files; their meaning is given by the release's IAPS presentation-order table.",
+ "subject_remap": {
+  "^Pre_Ctrl_(?:Breath|RestingState)\\.zip!": {
+   "1": "2",
+   "2": "7",
+   "3": "9",
+   "4": "15",
+   "5": "16",
+   "6": "22",
+   "7": "30",
+   "8": "31",
+   "9": "41",
+   "10": "42",
+   "11": "43",
+   "12": "44",
+   "13": "45",
+   "14": "46",
+   "15": "47",
+   "16": "48",
+   "17": "49",
+   "18": "50"
+  }
+ }
+}

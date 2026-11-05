@@ -1,0 +1,7037 @@
+{
+ "id": "zenodo_20560768",
+ "n_files": 253,
+ "checked": 253,
+ "files": [
+  {
+   "file": "sub-02/ses-Pre/nirs/sub-02_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.72\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20672,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03186033665421999
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/ses-Pre/nirs/sub-02_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.72\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41236,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.033187853629799195
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/ses-Pre/nirs/sub-02_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-02_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.72\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8993,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03088377345896758
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-Post/nirs/sub-03_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.71\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20549,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.16697684466455617
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-Post/nirs/sub-03_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.71\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41201,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15425105047799822
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-Post/nirs/sub-03_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-03_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.71\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9125,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11126701908375175
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-Pre/nirs/sub-03_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.71\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20386,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08312982942002672
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-Pre/nirs/sub-03_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.71\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41810,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08052058392286235
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-Pre/nirs/sub-03_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-03_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.71\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8999,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08567806957364564
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/ses-Post/nirs/sub-04_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.58\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20391,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09518427713632961
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/ses-Post/nirs/sub-04_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.58\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41208,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10440820712113488
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/ses-Post/nirs/sub-04_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-04_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.58\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9010,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10182184869538068
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/ses-Pre/nirs/sub-04_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.58\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6785,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06239315236301601
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/ses-Pre/nirs/sub-04_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.58\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 14042,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06367488820619677
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/ses-Pre/nirs/sub-04_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-04_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.58\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9032,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08560940214732901
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/ses-Post/nirs/sub-05_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 160\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20226,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06501766481791008
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/ses-Post/nirs/sub-05_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 160\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 42317,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06564328190054847
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/ses-Post/nirs/sub-05_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-05_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 160\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9099,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06691738491775123
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/ses-Pre/nirs/sub-05_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 160\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 19707,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03968809290287065
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/ses-Pre/nirs/sub-05_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 160\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41512,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.040435772744080604
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/ses-Pre/nirs/sub-05_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-05_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 160\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9099,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03874203680238215
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/ses-Post/nirs/sub-06_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.63\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20806,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06657407332431292
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/ses-Post/nirs/sub-06_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.63\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41371,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06489561137264113
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/ses-Post/nirs/sub-06_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-06_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.63\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9286,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06845089385752014
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/ses-Pre/nirs/sub-06_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.63\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20682,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08886713877995445
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/ses-Pre/nirs/sub-06_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.63\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41596,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08688347590383963
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/ses-Pre/nirs/sub-06_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-06_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.63\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9003,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08384698000822231
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/ses-Pre/nirs/sub-07_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorade\nheight_meters: 1.76\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 19833,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.16708357890931483
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/ses-Pre/nirs/sub-07_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorade\nheight_meters: 1.76\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 40894,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 89,
+   "annotations": 89,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.16241446086633265
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/ses-Pre/nirs/sub-07_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-07_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorade\nheight_meters: 1.76\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8999,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15600571445041325
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/ses-Pre/nirs/sub-09_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.56\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20310,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11029045480514776
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/ses-Pre/nirs/sub-09_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.56\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 42189,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10417170835066626
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/ses-Pre/nirs/sub-09_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-09_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.56\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9002,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11090081802644516
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/ses-Post/nirs/sub-10_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.63\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20931,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05888365177553405
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/ses-Post/nirs/sub-10_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.63\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41274,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.060096710059742056
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/ses-Post/nirs/sub-10_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-10_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.63\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9003,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05030819070905011
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/ses-Pre/nirs/sub-10_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.63\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20560,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09790033282427979
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/ses-Pre/nirs/sub-10_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.63\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046877,
+   "n_times": 41284,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08573910423954248
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/ses-Pre/nirs/sub-10_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-10_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.63\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8992,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09516902013995769
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/ses-Post/nirs/sub-12_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.7\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6565,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10086052796351115
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/ses-Post/nirs/sub-12_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.7\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 13821,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09536739492260896
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/ses-Post/nirs/sub-12_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-12_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.7\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9002,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10618588233222716
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/ses-Pre/nirs/sub-12_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.7\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 18230,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11521907682158052
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/ses-Pre/nirs/sub-12_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.7\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41505,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11756128930115091
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/ses-Pre/nirs/sub-12_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-12_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.7\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 9008,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12368002985332721
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/ses-Post/nirs/sub-13_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.61\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20434,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1033782300774448
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/ses-Post/nirs/sub-13_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.61\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41315,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08468623292915613
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/ses-Post/nirs/sub-13_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-13_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.61\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9127,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08738703809516117
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/ses-Pre/nirs/sub-13_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.61\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 24037,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07313531884683502
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/ses-Pre/nirs/sub-13_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.61\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41638,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07611081309315208
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/ses-Pre/nirs/sub-13_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-13_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.61\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9001,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08377069659776103
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/ses-Post/nirs/sub-14_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.59\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20181,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07022092423800029
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/ses-Post/nirs/sub-14_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.59\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046877,
+   "n_times": 41740,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07873528866291155
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/ses-Post/nirs/sub-14_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-14_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.59\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9058,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07849114964430183
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/ses-Pre/nirs/sub-14_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.59\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20315,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.022773733187015567
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/ses-Pre/nirs/sub-14_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.59\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41361,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02261350968648449
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/ses-Pre/nirs/sub-14_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-14_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.59\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8979,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.021804794506640707
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/ses-Pre/nirs/sub-15_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.59\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20551,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04978940231216422
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/ses-Pre/nirs/sub-15_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.59\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 42226,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.037384016263816724
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/ses-Pre/nirs/sub-15_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-15_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.59\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9021,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03877256989219299
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/ses-Pre/nirs/sub-16_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.68\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6772,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07260127890878547
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/ses-Pre/nirs/sub-16_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.68\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 13755,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07028193653944045
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/ses-Pre/nirs/sub-16_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-16_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.68\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 9016,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06616207125944967
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/ses-Post/nirs/sub-18_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.6\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20480,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09123223356659096
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/ses-Post/nirs/sub-18_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.6\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41503,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0935897310663483
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/ses-Post/nirs/sub-18_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-18_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.6\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9055,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11415854098124863
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/ses-Pre/nirs/sub-18_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.6\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20346,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06240843086376406
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/ses-Pre/nirs/sub-18_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.6\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41165,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07434078304135067
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/ses-Pre/nirs/sub-18_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-18_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.6\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 26991,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06536862766852361
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/ses-Post/nirs/sub-19_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.57\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20330,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04298399150343571
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/ses-Post/nirs/sub-19_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.57\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41560,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04328154043414117
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/ses-Post/nirs/sub-19_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-19_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.57\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9061,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.042541475763285395
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/ses-Pre/nirs/sub-19_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.57\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20712,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08966822875574153
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/ses-Pre/nirs/sub-19_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.57\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41156,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 89,
+   "annotations": 89,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09561915140729213
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/ses-Pre/nirs/sub-19_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-19_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.57\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8996,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09426110377523567
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/ses-Post/nirs/sub-20_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.61\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20156,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05953214728762509
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/ses-Post/nirs/sub-20_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.61\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41358,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06198879888674948
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/ses-Post/nirs/sub-20_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-20_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.61\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9004,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07058713536991135
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/ses-Pre/nirs/sub-20_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.61\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20413,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08335873741496179
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/ses-Pre/nirs/sub-20_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.61\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41382,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08306880861033246
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/ses-Pre/nirs/sub-20_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-20_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.61\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9007,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06913754369734697
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/ses-Post/nirs/sub-21_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.52\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20494,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20870959147154602
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/ses-Post/nirs/sub-21_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.52\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41223,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21235645551637655
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/ses-Post/nirs/sub-21_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-21_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.52\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9120,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21850569322319868
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/ses-Pre/nirs/sub-21_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.52\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20312,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09066768129677609
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/ses-Pre/nirs/sub-21_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.52\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41584,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09915918522155696
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/ses-Pre/nirs/sub-21_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-21_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.52\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 9157,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09899134945139915
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/ses-Pre/nirs/sub-22_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.52\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6783,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09506218524387078
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/ses-Pre/nirs/sub-22_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.52\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 13786,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09835812684230656
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-22/ses-Pre/nirs/sub-22_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-22_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.52\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9029,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09094994968821525
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/ses-Post/nirs/sub-23_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20569,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06443783206094056
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/ses-Post/nirs/sub-23_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41333,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06280512589194147
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/ses-Post/nirs/sub-23_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-23_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9014,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06794736699791279
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/ses-Pre/nirs/sub-23_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20264,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05795286018938377
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/ses-Pre/nirs/sub-23_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41411,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05139157906108476
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-23/ses-Pre/nirs/sub-23_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-23_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9006,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05665586529825895
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/ses-Post/nirs/sub-24_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.76\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6803,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07479092721045041
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/ses-Post/nirs/sub-24_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.76\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 13762,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09913630959921108
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/ses-Post/nirs/sub-24_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-24_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.76\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9007,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08583064721692905
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/ses-Pre/nirs/sub-24_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.76\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6953,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06932063585489928
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/ses-Pre/nirs/sub-24_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.76\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 13859,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07312771168539806
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-24/ses-Pre/nirs/sub-24_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-24_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.76\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9004,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09332272088057326
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/ses-Post/nirs/sub-25_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20431,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03616330133650397
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/ses-Post/nirs/sub-25_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41323,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06524654994458604
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/ses-Post/nirs/sub-25_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-25_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8997,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07061763724744324
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/ses-Pre/nirs/sub-25_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20353,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06338495954787864
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/ses-Pre/nirs/sub-25_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41701,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07290646269129518
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-25/ses-Pre/nirs/sub-25_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-25_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9053,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07371515963711701
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/ses-Post/nirs/sub-26_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.72\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6833,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07178493767532601
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/ses-Post/nirs/sub-26_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.72\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 13831,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07632441572410156
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/ses-Post/nirs/sub-26_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-26_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.72\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 9047,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08330530464602243
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/ses-Pre/nirs/sub-26_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.72\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046877,
+   "n_times": 20298,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08012386004929517
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/ses-Pre/nirs/sub-26_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.72\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41127,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07318110389761792
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-26/ses-Pre/nirs/sub-26_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-26_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.72\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9000,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09591670578082685
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/ses-Post/nirs/sub-27_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 6825,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10725397312763758
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/ses-Post/nirs/sub-27_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 13961,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10775751722648048
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/ses-Post/nirs/sub-27_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-27_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9013,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11547845204967845
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/ses-Pre/nirs/sub-27_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20572,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08514400706104538
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/ses-Pre/nirs/sub-27_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046877,
+   "n_times": 41771,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08422846926781723
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-27/ses-Pre/nirs/sub-27_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-27_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9108,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0920409625026641
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/ses-Post/nirs/sub-28_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.52\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046877,
+   "n_times": 20220,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07682795372635921
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/ses-Post/nirs/sub-28_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.52\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41600,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0756377570281142
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/ses-Post/nirs/sub-28_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-28_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.52\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8997,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0722350865621127
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/ses-Pre/nirs/sub-28_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.52\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 21076,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.049888590642001296
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/ses-Pre/nirs/sub-28_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.52\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41908,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.051605195395322864
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-28/ses-Pre/nirs/sub-28_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-28_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.52\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8997,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04795071148612486
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/ses-Post/nirs/sub-29_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.69\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20456,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09028622209588487
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/ses-Post/nirs/sub-29_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.69\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41455,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.086959777226192
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-29/ses-Post/nirs/sub-29_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-29_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.69\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 9978,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1139830883095955
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/ses-Post/nirs/sub-30_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.67\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20455,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1346892762518977
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/ses-Post/nirs/sub-30_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.67\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 13881,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1688230624629414
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/ses-Post/nirs/sub-30_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-30_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.67\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9012,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1603850765238788
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/ses-Pre/nirs/sub-30_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.67\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6871,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13596336313241744
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/ses-Pre/nirs/sub-30_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.67\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 13789,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08221432770489538
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-30/ses-Pre/nirs/sub-30_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-30_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.67\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8998,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08343501211826543
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-31/ses-Pre/nirs/sub-31_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.53\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6802,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07804866080330125
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-31/ses-Pre/nirs/sub-31_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.53\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 13912,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07399745819839205
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-31/ses-Pre/nirs/sub-31_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-31_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.53\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8997,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06985469557117081
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-32/ses-Post/nirs/sub-32_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.77\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20537,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15206900050676972
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-32/ses-Post/nirs/sub-32_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.77\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41285,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15099326363829435
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-32/ses-Post/nirs/sub-32_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-32_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.77\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9035,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08238979270756643
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-33/ses-Post/nirs/sub-33_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.65\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20221,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09663386640445054
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-33/ses-Post/nirs/sub-33_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.65\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41341,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1016692806282553
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-33/ses-Post/nirs/sub-33_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-33_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.65\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9050,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10066216531782278
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-34/ses-Post/nirs/sub-34_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.64\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 19599,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.039993267231572927
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-34/ses-Post/nirs/sub-34_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.64\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046877,
+   "n_times": 41058,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05128476132798032
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-34/ses-Post/nirs/sub-34_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-34_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.64\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9033,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.040016158572270116
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-36/ses-Post/nirs/sub-36_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.52\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6801,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09466545370580319
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-36/ses-Post/nirs/sub-36_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.52\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 13761,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09632867542601532
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-36/ses-Post/nirs/sub-36_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-36_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.52\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9010,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09768671393920132
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-37/ses-Post/nirs/sub-37_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.5\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20539,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10148615157140203
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-37/ses-Post/nirs/sub-37_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.5\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046877,
+   "n_times": 41373,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10519401090381644
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-37/ses-Post/nirs/sub-37_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-37_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.5\nweight_kg"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9037,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08891291201876095
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-38/ses-Post/nirs/sub-38_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.53\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6826,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0873717838045596
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-38/ses-Post/nirs/sub-38_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.53\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 13752,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0970000728409715
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-38/ses-Post/nirs/sub-38_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-38_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.53\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9014,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13242332116448102
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-39/ses-Post/nirs/sub-39_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.75\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6801,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12030023499059435
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-39/ses-Post/nirs/sub-39_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.75\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41397,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12948602826574557
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-39/ses-Post/nirs/sub-39_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-39_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.75\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9003,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12254327965630789
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-41/ses-Post/nirs/sub-41_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.75\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20414,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.018142695069718325
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-41/ses-Post/nirs/sub-41_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.75\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41667,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.016845690941080453
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-41/ses-Post/nirs/sub-41_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-41_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.75\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9004,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01531981850284262
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-41/ses-Pre/nirs/sub-41_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.75\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 19709,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0282592679752653
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-41/ses-Pre/nirs/sub-41_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.75\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41434,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.029586780362614282
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-41/ses-Pre/nirs/sub-41_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-41_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.75\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9002,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.028030379322684405
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-42/ses-Post/nirs/sub-42_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.78\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20547,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.044258104915066473
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-42/ses-Post/nirs/sub-42_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.78\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046877,
+   "n_times": 41802,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04476926423959145
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-42/ses-Post/nirs/sub-42_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-42_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.78\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9089,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04891965070498494
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-42/ses-Pre/nirs/sub-42_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.78\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20245,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05767818696793635
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-42/ses-Pre/nirs/sub-42_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.78\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41131,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05664822407565878
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-42/ses-Pre/nirs/sub-42_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-42_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.78\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9033,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05563351916045732
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-43/ses-Post/nirs/sub-43_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20695,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05253598007989104
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-43/ses-Post/nirs/sub-43_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41861,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.055572469406838354
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-43/ses-Post/nirs/sub-43_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-43_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9018,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05017849823855381
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-43/ses-Pre/nirs/sub-43_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 19554,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1332396803535756
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-43/ses-Pre/nirs/sub-43_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41201,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1297835876636525
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-43/ses-Pre/nirs/sub-43_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-43_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9014,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10189051802436197
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-44/ses-Post/nirs/sub-44_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.58\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20400,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03291319232744917
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-44/ses-Post/nirs/sub-44_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.58\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41515,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.032134989973714057
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-44/ses-Post/nirs/sub-44_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-44_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.58\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 26983,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03353879952115013
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-44/ses-Pre/nirs/sub-44_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.58\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 19569,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04926297387624963
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-44/ses-Pre/nirs/sub-44_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.58\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41335,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0513076465774394
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-44/ses-Pre/nirs/sub-44_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-44_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.58\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8994,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04937742540563156
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-45/ses-Pre/nirs/sub-45_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.6\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20264,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0393752794836942
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-45/ses-Pre/nirs/sub-45_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.6\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41596,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03927610119200164
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-45/ses-Pre/nirs/sub-45_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-45_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.6\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8998,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.043106061823400765
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-46/ses-Post/nirs/sub-46_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.63\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20489,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06018064718746661
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-46/ses-Post/nirs/sub-46_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.63\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41212,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05850215440518028
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-46/ses-Post/nirs/sub-46_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-46_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.63\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9017,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05714412638893473
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-46/ses-Pre/nirs/sub-46_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.63\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20392,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05209346975283653
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-46/ses-Pre/nirs/sub-46_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.63\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41301,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.05122371886127604
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-46/ses-Pre/nirs/sub-46_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-46_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.63\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9002,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.053207358502388565
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-47/ses-Post/nirs/sub-47_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20609,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1642455754324195
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-47/ses-Post/nirs/sub-47_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41414,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17153159450946692
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-47/ses-Post/nirs/sub-47_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-47_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9352,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1758116180540368
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-47/ses-Pre/nirs/sub-47_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6692,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1935881628942533
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-47/ses-Pre/nirs/sub-47_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046877,
+   "n_times": 41415,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.22799680068386285
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-47/ses-Pre/nirs/sub-47_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-47_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9006,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.22560104271506334
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-48/ses-Post/nirs/sub-48_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.58\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20545,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09976953037964309
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-48/ses-Post/nirs/sub-48_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.58\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 13922,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10772699673297684
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-48/ses-Post/nirs/sub-48_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-48_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.58\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8997,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1126860993765799
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-48/ses-Pre/nirs/sub-48_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.58\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6614,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11206812559599529
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-48/ses-Pre/nirs/sub-48_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.58\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 13797,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10644525636123675
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-48/ses-Pre/nirs/sub-48_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-48_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.58\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9005,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13668818657796558
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-49/ses-Post/nirs/sub-49_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046877,
+   "n_times": 20540,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.058563207511053074
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-49/ses-Post/nirs/sub-49_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41918,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06239316112103732
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-49/ses-Post/nirs/sub-49_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-49_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 9016,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06696315520519444
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-49/ses-Pre/nirs/sub-49_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 6822,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10382076565299107
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-49/ses-Pre/nirs/sub-49_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 14142,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07804866080330125
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-49/ses-Pre/nirs/sub-49_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-49_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9037,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07402035243907178
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-50/ses-Post/nirs/sub-50_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.57\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6767,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0637359176930975
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-50/ses-Post/nirs/sub-50_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.57\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 13780,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06398770838239175
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-50/ses-Post/nirs/sub-50_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-50_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.57\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9029,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0677413564470396
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-50/ses-Pre/nirs/sub-50_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.57\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6753,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08052058392286235
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-50/ses-Pre/nirs/sub-50_ses-Pre_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.57\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 13739,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07866664218006995
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-50/ses-Pre/nirs/sub-50_ses-Pre_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-50_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.57\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9009,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07547757855284631
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-53/ses-Pre/nirs/sub-53_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.55\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6807,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08732598896748607
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-54/ses-Pre/nirs/sub-54_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.74\nweight_k"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 19751,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06692501307973923
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-55/ses-Pre/nirs/sub-55_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.52\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20255,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.16794572126924262
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-57/ses-Pre/nirs/sub-57_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.63\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6644,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06593320612584075
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-59/ses-Post/nirs/sub-59_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.55\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 21086,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10137934879375929
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-59/ses-Post/nirs/sub-59_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.55\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41407,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10594173742026411
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-59/ses-Post/nirs/sub-59_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-59_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.55\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 9169,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11827083024042272
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-59/ses-Pre/nirs/sub-59_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.55\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 19940,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1468352413095202
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-61/ses-Post/nirs/sub-61_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.55\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046877,
+   "n_times": 20535,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1002349091330344
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-61/ses-Post/nirs/sub-61_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.55\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41304,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09962460083287793
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-61/ses-Post/nirs/sub-61_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-61_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.55\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 8997,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0790862696884798
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-61/ses-Pre/nirs/sub-61_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.55\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6659,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07356259120888942
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-64/ses-Post/nirs/sub-64_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.59\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20500,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04711148266592033
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-64/ses-Post/nirs/sub-64_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.59\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41644,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04038236925764351
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-64/ses-Post/nirs/sub-64_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-64_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.59\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9004,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.049941981987934085
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-64/ses-Pre/nirs/sub-64_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.59\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20321,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.02587889612465397
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-66/ses-Post/nirs/sub-66_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.62\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20685,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09691615867537232
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-66/ses-Post/nirs/sub-66_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.62\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41278,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08728022687751087
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-66/ses-Post/nirs/sub-66_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-66_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.62\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.000000000000004,
+   "n_times": 9008,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10477440464893736
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-66/ses-Pre/nirs/sub-66_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.62\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 20146,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11361686717776698
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-67/ses-Post/nirs/sub-67_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.73\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20401,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06469722716545737
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-67/ses-Post/nirs/sub-67_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.73\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41416,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06779475096002069
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-67/ses-Post/nirs/sub-67_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-67_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.73\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 24.999999999999996,
+   "n_times": 9016,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07078546912910118
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-67/ses-Pre/nirs/sub-67_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.73\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20286,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07522580670472774
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-69/ses-Pre/nirs/sub-69_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.54\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 19897,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10281367123906793
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-70/ses-Post/nirs/sub-70_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.73\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6846,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.06469722716545737
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-70/ses-Post/nirs/sub-70_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.73\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 41397,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0767974658508759
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-70/ses-Post/nirs/sub-70_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-70_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.73\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9013,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07618710572370724
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-70/ses-Pre/nirs/sub-70_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.73\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 6476,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09033961997266807
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-71/ses-Post/nirs/sub-71_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.8\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20506,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0910338698194136
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-71/ses-Post/nirs/sub-71_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.8\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046874,
+   "n_times": 41401,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08627314979330908
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-71/ses-Post/nirs/sub-71_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-71_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.8\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9011,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09632867542601532
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-71/ses-Pre/nirs/sub-71_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.8\nweight_"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20308,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.07468410975682142
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-73/ses-Post/nirs/sub-73_ses-Post_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.72\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 21082,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.017608632584411133
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-73/ses-Post/nirs/sub-73_ses-Post_task-Images_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.72\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046877,
+   "n_times": 41465,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 90,
+   "annotations": 90,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03353879881821644
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-73/ses-Post/nirs/sub-73_ses-Post_task-RestingState_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-73_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.72\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 25.0,
+   "n_times": 9061,
+   "sidecar_sfreq": 25.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04122923607296842
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-73/ses-Pre/nirs/sub-73_ses-Pre_task-Breath_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.72\nweight"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 75.00018750046875,
+   "n_times": 20050,
+   "sidecar_sfreq": 75.0002,
+   "sfreq_match": true,
+   "events_tsv": 5,
+   "annotations": 5,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00851440070610454
+   },
+   "wavelengths": [
+    757.0,
+    843.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 12144
+ },
+ "sfreqs": [
+  24.999999999999996,
+  25.0,
+  25.000000000000004,
+  75.00018750046874,
+  75.00018750046875,
+  75.00018750046877
+ ],
+ "annotations_total": 7663,
+ "verdict": "LOAD_OK",
+ "seconds": 89.3
+}

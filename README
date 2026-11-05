@@ -58,3 +58,8 @@ This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga I
 - no associated paper identified.
 - 5 recordings stored under sub-unknown in the release (Pre_Ctrl Images/RestingState, Pre_Interv Breath/Images/RestingState) were not converted: their participant cannot be identified..
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/zenodo_20560768/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/qc/: unit check OK; channel layout CONSISTENT, 55 outlier recordings.

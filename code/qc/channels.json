@@ -1,0 +1,451 @@
+{
+ "id": "zenodo_20560768",
+ "qc_version": "qc-1",
+ "n_recordings": 253,
+ "n_read": 253,
+ "channels_per_recording": {
+  "48": 253
+ },
+ "n_subjects": 57,
+ "recordings_per_subject": {
+  "1": 5,
+  "3": 16,
+  "4": 8,
+  "6": 28
+ },
+ "channels_per_subject_max": {
+  "48": 57
+ },
+ "sources_used": {
+  "10": 253
+ },
+ "detectors_used": {
+  "8": 253
+ },
+ "sd_pairs": {
+  "24": 253
+ },
+ "wavelengths": {
+  "757,843": 253
+ },
+ "channel_types_total": {
+  "raw": 12144
+ },
+ "channel_type_sets": {
+  "raw:48": 253
+ },
+ "short_pairs": {
+  "24": 253
+ },
+ "short_how": {
+  "2D distance < 15 mm": 104,
+  "3D distance < 15 mm": 149
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-02/ses-Pre/nirs/sub-02_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "02",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-02/ses-Pre/nirs/sub-02_ses-Pre_task-Images_nirs.snirf",
+   "subject": "02",
+   "why": [
+    "pct_channels_flat_gt50=22.92%"
+   ]
+  },
+  {
+   "file": "sub-03/ses-Pre/nirs/sub-03_ses-Pre_task-Images_nirs.snirf",
+   "subject": "03",
+   "why": [
+    "pct_channels_flat_gt50=85.42%"
+   ]
+  },
+  {
+   "file": "sub-05/ses-Post/nirs/sub-05_ses-Post_task-Breath_nirs.snirf",
+   "subject": "05",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-05/ses-Post/nirs/sub-05_ses-Post_task-Images_nirs.snirf",
+   "subject": "05",
+   "why": [
+    "pct_channels_flat_gt50=25.0%"
+   ]
+  },
+  {
+   "file": "sub-05/ses-Pre/nirs/sub-05_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "05",
+   "why": [
+    "pct_channels_flat_gt50=20.83%"
+   ]
+  },
+  {
+   "file": "sub-05/ses-Pre/nirs/sub-05_ses-Pre_task-Images_nirs.snirf",
+   "subject": "05",
+   "why": [
+    "pct_channels_flat_gt50=20.83%"
+   ]
+  },
+  {
+   "file": "sub-06/ses-Post/nirs/sub-06_ses-Post_task-Breath_nirs.snirf",
+   "subject": "06",
+   "why": [
+    "pct_channels_flat_gt50=22.92%"
+   ]
+  },
+  {
+   "file": "sub-06/ses-Post/nirs/sub-06_ses-Post_task-Images_nirs.snirf",
+   "subject": "06",
+   "why": [
+    "pct_channels_flat_gt50=22.92%"
+   ]
+  },
+  {
+   "file": "sub-14/ses-Post/nirs/sub-14_ses-Post_task-Breath_nirs.snirf",
+   "subject": "14",
+   "why": [
+    "pct_channels_flat_gt50=33.33%"
+   ]
+  },
+  {
+   "file": "sub-14/ses-Post/nirs/sub-14_ses-Post_task-Images_nirs.snirf",
+   "subject": "14",
+   "why": [
+    "pct_channels_flat_gt50=33.33%"
+   ]
+  },
+  {
+   "file": "sub-14/ses-Pre/nirs/sub-14_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "14",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-14/ses-Pre/nirs/sub-14_ses-Pre_task-Images_nirs.snirf",
+   "subject": "14",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-14/ses-Pre/nirs/sub-14_ses-Pre_task-RestingState_nirs.snirf",
+   "subject": "14",
+   "why": [
+    "pct_channels_flat_gt50=22.92%"
+   ]
+  },
+  {
+   "file": "sub-15/ses-Pre/nirs/sub-15_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "15",
+   "why": [
+    "pct_channels_flat_gt50=45.83%"
+   ]
+  },
+  {
+   "file": "sub-15/ses-Pre/nirs/sub-15_ses-Pre_task-Images_nirs.snirf",
+   "subject": "15",
+   "why": [
+    "pct_channels_flat_gt50=47.92%"
+   ]
+  },
+  {
+   "file": "sub-18/ses-Pre/nirs/sub-18_ses-Pre_task-RestingState_nirs.snirf",
+   "subject": "18",
+   "why": [
+    "pct_channels_flat_gt50=22.92%"
+   ]
+  },
+  {
+   "file": "sub-19/ses-Post/nirs/sub-19_ses-Post_task-Breath_nirs.snirf",
+   "subject": "19",
+   "why": [
+    "pct_channels_flat_gt50=22.92%"
+   ]
+  },
+  {
+   "file": "sub-19/ses-Post/nirs/sub-19_ses-Post_task-Images_nirs.snirf",
+   "subject": "19",
+   "why": [
+    "pct_channels_flat_gt50=20.83%"
+   ]
+  },
+  {
+   "file": "sub-20/ses-Pre/nirs/sub-20_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "20",
+   "why": [
+    "pct_channels_flat_gt50=20.83%"
+   ]
+  },
+  {
+   "file": "sub-20/ses-Pre/nirs/sub-20_ses-Pre_task-Images_nirs.snirf",
+   "subject": "20",
+   "why": [
+    "pct_channels_flat_gt50=20.83%"
+   ]
+  },
+  {
+   "file": "sub-23/ses-Post/nirs/sub-23_ses-Post_task-Breath_nirs.snirf",
+   "subject": "23",
+   "why": [
+    "pct_channels_flat_gt50=20.83%"
+   ]
+  },
+  {
+   "file": "sub-23/ses-Pre/nirs/sub-23_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "23",
+   "why": [
+    "pct_channels_flat_gt50=29.17%"
+   ]
+  },
+  {
+   "file": "sub-23/ses-Pre/nirs/sub-23_ses-Pre_task-Images_nirs.snirf",
+   "subject": "23",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-25/ses-Post/nirs/sub-25_ses-Post_task-Images_nirs.snirf",
+   "subject": "25",
+   "why": [
+    "pct_channels_flat_gt50=20.83%"
+   ]
+  },
+  {
+   "file": "sub-26/ses-Pre/nirs/sub-26_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "pct_channels_flat_gt50=27.08%"
+   ]
+  },
+  {
+   "file": "sub-26/ses-Pre/nirs/sub-26_ses-Pre_task-Images_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "pct_channels_flat_gt50=27.08%"
+   ]
+  },
+  {
+   "file": "sub-28/ses-Pre/nirs/sub-28_ses-Pre_task-Images_nirs.snirf",
+   "subject": "28",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-41/ses-Post/nirs/sub-41_ses-Post_task-Breath_nirs.snirf",
+   "subject": "41",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-41/ses-Post/nirs/sub-41_ses-Post_task-Images_nirs.snirf",
+   "subject": "41",
+   "why": [
+    "pct_channels_flat_gt50=37.5%"
+   ]
+  },
+  {
+   "file": "sub-41/ses-Pre/nirs/sub-41_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "41",
+   "why": [
+    "pct_channels_flat_gt50=27.08%"
+   ]
+  },
+  {
+   "file": "sub-41/ses-Pre/nirs/sub-41_ses-Pre_task-Images_nirs.snirf",
+   "subject": "41",
+   "why": [
+    "pct_channels_flat_gt50=27.08%"
+   ]
+  },
+  {
+   "file": "sub-42/ses-Post/nirs/sub-42_ses-Post_task-Breath_nirs.snirf",
+   "subject": "42",
+   "why": [
+    "pct_channels_flat_gt50=27.08%"
+   ]
+  },
+  {
+   "file": "sub-42/ses-Post/nirs/sub-42_ses-Post_task-Images_nirs.snirf",
+   "subject": "42",
+   "why": [
+    "pct_channels_flat_gt50=27.08%"
+   ]
+  },
+  {
+   "file": "sub-42/ses-Pre/nirs/sub-42_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "42",
+   "why": [
+    "pct_channels_flat_gt50=33.33%"
+   ]
+  },
+  {
+   "file": "sub-42/ses-Pre/nirs/sub-42_ses-Pre_task-Images_nirs.snirf",
+   "subject": "42",
+   "why": [
+    "pct_channels_flat_gt50=33.33%"
+   ]
+  },
+  {
+   "file": "sub-44/ses-Post/nirs/sub-44_ses-Post_task-Breath_nirs.snirf",
+   "subject": "44",
+   "why": [
+    "pct_channels_flat_gt50=27.08%"
+   ]
+  },
+  {
+   "file": "sub-44/ses-Post/nirs/sub-44_ses-Post_task-Images_nirs.snirf",
+   "subject": "44",
+   "why": [
+    "pct_channels_flat_gt50=27.08%"
+   ]
+  },
+  {
+   "file": "sub-44/ses-Post/nirs/sub-44_ses-Post_task-RestingState_nirs.snirf",
+   "subject": "44",
+   "why": [
+    "pct_channels_flat_gt50=27.08%"
+   ]
+  },
+  {
+   "file": "sub-44/ses-Pre/nirs/sub-44_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "44",
+   "why": [
+    "pct_channels_flat_gt50=20.83%"
+   ]
+  },
+  {
+   "file": "sub-44/ses-Pre/nirs/sub-44_ses-Pre_task-Images_nirs.snirf",
+   "subject": "44",
+   "why": [
+    "pct_channels_flat_gt50=20.83%"
+   ]
+  },
+  {
+   "file": "sub-45/ses-Pre/nirs/sub-45_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "45",
+   "why": [
+    "pct_channels_flat_gt50=33.33%"
+   ]
+  },
+  {
+   "file": "sub-45/ses-Pre/nirs/sub-45_ses-Pre_task-Images_nirs.snirf",
+   "subject": "45",
+   "why": [
+    "pct_channels_flat_gt50=35.42%"
+   ]
+  },
+  {
+   "file": "sub-46/ses-Post/nirs/sub-46_ses-Post_task-Breath_nirs.snirf",
+   "subject": "46",
+   "why": [
+    "pct_channels_flat_gt50=35.42%"
+   ]
+  },
+  {
+   "file": "sub-46/ses-Post/nirs/sub-46_ses-Post_task-Images_nirs.snirf",
+   "subject": "46",
+   "why": [
+    "pct_channels_flat_gt50=35.42%"
+   ]
+  },
+  {
+   "file": "sub-46/ses-Pre/nirs/sub-46_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "46",
+   "why": [
+    "pct_channels_flat_gt50=29.17%"
+   ]
+  },
+  {
+   "file": "sub-46/ses-Pre/nirs/sub-46_ses-Pre_task-Images_nirs.snirf",
+   "subject": "46",
+   "why": [
+    "pct_channels_flat_gt50=31.25%"
+   ]
+  },
+  {
+   "file": "sub-54/ses-Pre/nirs/sub-54_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "54",
+   "why": [
+    "pct_channels_flat_gt50=35.42%"
+   ]
+  },
+  {
+   "file": "sub-64/ses-Post/nirs/sub-64_ses-Post_task-Breath_nirs.snirf",
+   "subject": "64",
+   "why": [
+    "pct_channels_flat_gt50=52.08%"
+   ]
+  },
+  {
+   "file": "sub-64/ses-Post/nirs/sub-64_ses-Post_task-Images_nirs.snirf",
+   "subject": "64",
+   "why": [
+    "pct_channels_flat_gt50=50.0%"
+   ]
+  },
+  {
+   "file": "sub-64/ses-Pre/nirs/sub-64_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "64",
+   "why": [
+    "pct_channels_flat_gt50=52.08%"
+   ]
+  },
+  {
+   "file": "sub-67/ses-Pre/nirs/sub-67_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "67",
+   "why": [
+    "pct_channels_flat_gt50=20.83%"
+   ]
+  },
+  {
+   "file": "sub-73/ses-Post/nirs/sub-73_ses-Post_task-Breath_nirs.snirf",
+   "subject": "73",
+   "why": [
+    "pct_channels_flat_gt50=29.17%"
+   ]
+  },
+  {
+   "file": "sub-73/ses-Post/nirs/sub-73_ses-Post_task-Images_nirs.snirf",
+   "subject": "73",
+   "why": [
+    "pct_channels_flat_gt50=20.83%"
+   ]
+  },
+  {
+   "file": "sub-73/ses-Pre/nirs/sub-73_ses-Pre_task-Breath_nirs.snirf",
+   "subject": "73",
+   "why": [
+    "pct_channels_flat_gt50=58.33%"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 55,
+ "outlier_subjects": [],
+ "channel_stats_overall": {
+  "n_channels_total": 12144,
+  "pct_channels_flat_gt50": 11.051,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": 0.996847,
+  "cardiac_frac_median_of_recordings": 0.187667,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}
