@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS before and after a 30-day yoga intervention (Goodrick et al. 2026)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from healthy adults (18-35 years, 57 participants) collected before and after a 30-day yoga intervention, with a control group for comparison. Recordings are organized by group, time point, and task (breathing, image viewing with IAPS stimuli, and resting state) and stored in BIDS-NIRS/SNIRF format. It is a BIDS conversion of a public Zenodo release that also includes biochemical, postural, and subjective outcomes.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm during breathing, image presentation (IAPS categories), and resting-state tasks, before and after the intervention. Raw CW intensity SNIRF files were converted to BIDS without filtering or resampling, with events exported to events.tsv.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Goodrick, Michelle": {
       "orcid": "0000-0001-8953-4161",
@@ -31,6 +36,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "yoga"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "emotional image processing"
+    },
+    {
+      "term": "breathing"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.20560768",
@@ -48,50 +75,26 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "3.01 GB (254 files)"
+    "4.30 GB (271 files)"
   ],
   "formats": [
+    ".csv",
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 57 healthy adults (18-35 years) taking part in a 30-day yoga intervention, with a control group for comparison. Recordings are organized by group, time point and task (breathing, image viewing with IAPS stimuli, and resting state). They were collected as raw continuous-wave intensity at 757 and 843 nm and are accompanied by participant demographics. The data accompany a multimodal study that also covers biochemical, postural and subjective outcomes.",
-  "methods_description": "Continuous-wave fNIRS recordings at 757 and 843 nm were acquired in SNIRF format during breathing, IAPS image presentation and resting-state tasks, before and after a yoga intervention or control period. This copy was converted to BIDS-NIRS without filtering, resampling or rescaling of the signals.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Yoga",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015013"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "intervention"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "emotional image viewing"
-    },
-    {
-      "term": "breathing task"
-    }
-  ],
-  "source_hash": "b03ce5505636117d94df698d3c830daa7f23c91e841b0096da14e5f0ec50f95e"
+  "source_hash": "cbcd688a4459babd56c690ece395fd1200116bffac0434f814deff3834a84737"
 }
