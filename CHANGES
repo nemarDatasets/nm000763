@@ -1,3 +1,9 @@
+1.0.2
+  - sourcedata/zenodo_20560768/ unchanged (17 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "fNIRS before and after a 30-day yoga intervention (Goodrick et al. 2026)" (was "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes").
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (17 files, 1,386,879,796 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 69461bf88c, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

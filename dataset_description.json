@@ -1,5 +1,5 @@
 {
-  "Name": "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes",
+  "Name": "fNIRS before and after a 30-day yoga intervention (Goodrick et al. 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
