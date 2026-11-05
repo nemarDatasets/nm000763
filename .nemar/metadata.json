@@ -1,0 +1,97 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Goodrick, Michelle": {
+      "orcid": "0000-0001-8953-4161",
+      "affiliations": [
+        {
+          "name": "Karmuka Yoga"
+        }
+      ]
+    },
+    "Limón Cano, Daniel Eduardo": {
+      "orcid": "0009-0006-1212-837X",
+      "affiliations": [
+        {
+          "name": "Autonomous University of San Luis Potosí",
+          "identifier": "https://ror.org/000917t60",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Guevara, Edgar": {
+      "orcid": "0000-0002-2313-2810",
+      "affiliations": [
+        {
+          "name": "Autonomous University of San Luis Potosí",
+          "identifier": "https://ror.org/000917t60",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.20560768",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000763",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000763",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "3.01 GB (254 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 57 healthy adults (18-35 years) taking part in a 30-day yoga intervention, with a control group for comparison. Recordings are organized by group, time point and task (breathing, image viewing with IAPS stimuli, and resting state). They were collected as raw continuous-wave intensity at 757 and 843 nm and are accompanied by participant demographics. The data accompany a multimodal study that also covers biochemical, postural and subjective outcomes.",
+  "methods_description": "Continuous-wave fNIRS recordings at 757 and 843 nm were acquired in SNIRF format during breathing, IAPS image presentation and resting-state tasks, before and after a yoga intervention or control period. This copy was converted to BIDS-NIRS without filtering, resampling or rescaling of the signals.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Yoga",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015013"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "intervention"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "emotional image viewing"
+    },
+    {
+      "term": "breathing task"
+    }
+  ],
+  "source_hash": "b03ce5505636117d94df698d3c830daa7f23c91e841b0096da14e5f0ec50f95e"
+}
