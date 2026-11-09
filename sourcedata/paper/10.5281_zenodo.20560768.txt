@@ -1,0 +1,92 @@
+# Plain text of the repository record: Goodrick, Michelle (first author) (2026). Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes. https://doi.org/10.5281/zenodo.20560768
+# Source of this copy: https://api.datacite.org/dois/10.5281%2Fzenodo.20560768 (1.0.0), retrieved 2026-11-08T15:37:43Z; source sha256 fe589c38c10f60b6fa041453899ee3b09885cf3fdcbcfe26e0022fd108ec5cc5.
+# Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+
+## record
+
+Title: Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes
+
+Creators: Goodrick, Michelle; Limón Cano, Daniel Eduardo; Guevara, Edgar
+
+Publisher: Zenodo; publication year 2026; DOI 10.5281/zenodo.20560768; version 1.0.0
+
+## record > rights
+
+Rights: Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/legalcode
+
+## record > description (Abstract)
+
+This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga Intervention: Neural (fNIRS), Biochemical, Postural, and Subjective Outcomes. It contains fNIRS (functional Near-Infrared Spectroscopy) recordings organized by group, time point, and task, including intervention and control folders with pre/post resting-state, breath-hold, and affective image paradigms. Participant metadata, IAPS stimulus-order files, optode MNI (Montreal Neurological Institute) coordinates, protocol documents, and manuscript files are also included. The fNIRS recordings are organized in subject-level nirs folders and stored in SNIRF (Shared Near Infrared File Format) format (Brain Imaging Data Structure BIDS-compatible). The dataset supports analyses of prefrontal hemodynamic responses, resting-state functional connectivity, and intervention-related neural changes in the context of multimodal yoga research.
+
+Folder Short description
+
+Post_Ctrl_Breath Post-control breath-hold fNIRS subset with 18 recordings across 36 folders, 212 MB. It contains the standardized 250 s breath-hold paradigm with five 20 s breath holds followed by 25–30 s recovery periods.
+
+Post_Ctrl_Images Post-control affective image-viewing fNIRS subset with 18 recordings across 36 folders, 397 MB. Stimulus markers encode positive, negative, and neutral IAPS categories, with timing and labels provided in the IAPS CSV file.
+
+Post_Ctrl_RestingState Post-control resting-state fNIRS subset with 18 recordings across 36 folders, 123 MB. It contains 360 s passive resting-state acquisitions without stimulus files.
+
+Pre_Ctrl_Breath Pre-control breath-hold fNIRS subset with 31 recordings across 62 folders, 294 MB. The task used a guided 250 s respiratory modulation protocol with five breath-hold cycles.
+
+Pre_Ctrl_Images Pre-control affective image-viewing fNIRS subset with 31 recordings across 62 folders, 607 MB. It includes IAPS-based positive, negative, and neutral stimulus markers, with stimulus order and timing documented in the IAPS CSV file.
+
+Pre_Ctrl_RestingState Pre-control resting-state fNIRS subset with 31 recordings across 62 folders, 204 MB. It contains 360 s passive resting-state recordings and no stimulus-related files.
+
+Post_Interv_Breath Post-intervention breath-hold fNIRS subset with 26 recordings across 52 folders, 272 MB. It contains the standardized 250 s breath-hold task, guided by PowerPoint cues.
+
+Post_Interv_Images Post-intervention affective image-viewing fNIRS subset with 26 recordings across 52 folders, 546 MB. Stimulus timing, order, and category labels are provided in the IAPS CSV file.
+
+Post_Interv_RestingState Post-intervention resting-state fNIRS subset with 26 recordings across 52 folders, 163 MB. It contains 360 s passive resting-state acquisitions after the 30-day yoga intervention.
+
+Pre_Interv_Breath Pre-intervention breath-hold fNIRS subset with 26 recordings across 52 folders, 293 MB. The task consisted of five 20 s breath holds followed by 25–30 s normal-breathing periods.
+
+Pre_Interv_Images Pre-intervention affective image-viewing fNIRS subset with 26 recordings across 52 folders, 563 MB. Two presentation sequences were used to reduce habituation, with participant assignments stored in participants.tsv.
+
+Pre_Interv_RestingState Pre-intervention resting-state fNIRS subset with 26 recordings across 52 folders, 183 MB. It contains 360 s resting-state recordings before the yoga intervention, with participant metadata and optode localization files provided separately.
+
+## record > related identifiers
+
+IsVersionOf DOI 10.5281/zenodo.20560767
+
+## record > subjects
+
+Subject: Yoga
+
+Subject: fNIRS
+
+Subject: Prefrontal Cortex
+
+Subject: Interoception
+
+Subject: Postural Balance
+
+Subject: Biomarkers
+
+Subject: Hispanic or Latino
+
+Subject: Mixed methods research
+
+--- attached document protocol.pdf > protocol.pdf page 1 ---
+
+PROTOCOL
+
+This dataset contains multimodal measurements from participants enrolled in a structured 30-day yoga intervention study, including both an intervention group (n = 26) and a control group. The study was designed to evaluate neural, physiological, postural, and subjective outcomes. Data were collected at two time points (pre- and post-condition), yielding repeated measures across experimental conditions.
+
+Functional near -infrared spectroscopy (fNIRS) recordings were acquired during a standardized three-task experimental protocol: (i) resting -state (360 s), (ii) affective image viewing (548 s), and (iii) breath-hold task (250 s). The affective task consisted of 181 power point slides which included 90 images from the International Affective Picture System (IAPS; balanced across positive, neutral, and negative valence) and 91 fixation intervals of a black screen with a white cross in the middle, with variable duration of (2–6 s). The breathhold task included a power point guided measurement of five cycles of 20 s breath -holding followed by 25–30 s of normal breathing.
+
+Two different image presentation sequences were used for the affective task to control for practice effects. The specific presentation group assigned to each participant is documented in the participants.tsv file. The detailed stimulus order, timing, and c ategory labels are provided in the file IAPS_Presentation_Order_Categories_Grp1_2.csv, where stimulus onset events are encoded as ‘P’ (positive), ‘N’ (negative), and ‘K’ (neutral).
+
+The dataset is organized into condition-specific directories. For the intervention group, data are structured as: Pre_ Interv_RestingState, Pre_Interv_Images, Pre_Interv_Breath, Post_Interv_RestingState, Post_Interv_Images, and Post_Interv_Breath. For the control group, data are structured as: Pre_ Ctrl_RestingState, Pre_Ctrl_Images, Pre_Ctrl_Breath, Post_Ctrl_RestingState, Post_Ctrl_Images, and Post_Ctrl_Breath.
+
+For each participant, six conditions are available: pre- and post-condition recordings for each task (resting, images, breath -hold). The intervention group (n = 26) includes complete pre - and post -intervention measurements. The control group includes 31 pa rticipants at pre condition; however, due to data exclusion and attrition, only 18 participants are available at post-condition.
+
+It is important to note that the control group includes only fNIRS measurements and did not undergo additional biological, biochemical, or postural assessments.
+
+--- attached document protocol.pdf > protocol.pdf page 2 ---
+
+Participant-level metadata are stored in a participants.tsv file, containing demographic, anthropometric, and clinical variables, as well as group assignment and IAPS presentation group information.
+
+Optode spatial configuration and channel localization are included in the file optodes_MNI_coordinates.csv, containing coordinate information for all measurement channels.
+
+The dataset is structured to facilitate multimodal analysis of longitudinal changes in prefrontal hemodynamic responses, enabling comparisons between intervention and control groups.

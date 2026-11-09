@@ -1,3 +1,7 @@
+1.0.3
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 858cb5adec9a; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.5281_zenodo.20560768.txt, LICENSE.txt (CC-BY).
+
 1.0.2
   - sourcedata/zenodo_20560768/ unchanged (17 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
