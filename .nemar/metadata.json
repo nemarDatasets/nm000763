@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS before and after a 30-day yoga intervention (Goodrick et al. 2026)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from healthy adults (18-35 years, 57 participants) collected before and after a 30-day yoga intervention, with a control group for comparison. Recordings are organized by group, time point, and task (breathing, image viewing with IAPS stimuli, and resting state) and stored in BIDS-NIRS/SNIRF format. It is a BIDS conversion of a public Zenodo release that also includes biochemical, postural, and subjective outcomes.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm during breathing, image presentation (IAPS categories), and resting-state tasks, before and after the intervention. Raw CW intensity SNIRF files were converted to BIDS without filtering or resampling, with events exported to events.tsv.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 57 healthy adults (18-35 years) before and after a 30-day yoga intervention, with an intervention group and a control group. Recordings cover resting state, affective image viewing (IAPS) and breath-hold tasks, and are provided in BIDS-NIRS format (SNIRF) with events and participant information. It is a BIDS conversion of the public Zenodo release of a multimodal study that also assessed biochemical, postural and subjective outcomes.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm with 10 sources and 8 detectors (24 channel pairs) at 25 or 75 Hz. Participants in the yoga and control groups were measured pre and post intervention during resting state, an IAPS affective image task, and a breath-hold task. Raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -52,10 +52,13 @@
       "term": "resting state"
     },
     {
-      "term": "emotional image processing"
+      "term": "affective images"
     },
     {
-      "term": "breathing"
+      "term": "breath-hold"
+    },
+    {
+      "term": "intervention study"
     }
   ],
   "related_identifiers": [
@@ -96,5 +99,15 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "cbcd688a4459babd56c690ece395fd1200116bffac0434f814deff3834a84737"
+  "funding_references": [
+    {
+      "funder_name": "Consejo Nacional de Humanidades, Ciencias y Tecnologías",
+      "award_number": "20884"
+    },
+    {
+      "funder_name": "Consejo Nacional de Humanidades, Ciencias y Tecnologías",
+      "award_number": "1241565"
+    }
+  ],
+  "source_hash": "9a4c7367610ab982680432dc06e561cbae00a9727bb84ae5ac53daf2f7837fd4"
 }
