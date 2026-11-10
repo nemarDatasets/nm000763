@@ -25,5 +25,9 @@
       "URL": "https://doi.org/10.5281/zenodo.20560768"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "Funding": [
+    "Consejo Nacional de Humanidades, Ciencias y Tecnologías, 20884",
+    "Consejo Nacional de Humanidades, Ciencias y Tecnologías, 1241565"
+  ]
 }
