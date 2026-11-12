@@ -1,3 +1,6 @@
+1.0.5
+  - README Known issues: the stored 2-D layout positions give source-detector distances far below head scale, so a Beer-Lambert conversion from them inflates HbO/HbR (observed scale stated; positions, units and signals unchanged).
+
 1.0.4
   - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the DataCite record of the source dataset (doi:10.5281/zenodo.20560768).

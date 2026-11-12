@@ -74,3 +74,7 @@ This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga I
 - Agrees (1): participants.n (57).
 - Filled in from the repository record (0): no BIDS metadata field.
 - Disagrees (0): nothing.
+
+## Known issues
+
+- Source-detector distances (OmniNIRS deposit check, 2026-11-12): the optode positions in the SNIRF files are the flat 2-D probe layout of the source files (see Optode positions); with their LengthUnit (mm) they give a source-detector distance of 3 mm in all 253 recordings. A modified Beer-Lambert conversion that takes the distance from these positions scales HbO/HbR by the ratio of the true to the stored distance (about 10 for optodes 30 mm apart): with the stored distances (MNE-Python 1.13: optical_density, then beer_lambert_law with ppf 6; 0.01 Hz high-pass) the median per-channel HbO SD is 5.04 µM in those recordings. Use the source-detector distance of the release or paper instead. Positions, units and signals are kept as released.
