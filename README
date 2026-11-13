@@ -69,7 +69,7 @@ This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga I
 
 - Repository record: Goodrick, Michelle (first author) (2026). Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes. https://doi.org/10.5281/zenodo.20560768
 - Association with this dataset: no-paper (data statement: Zenodo record 10.5281/zenodo.20560768 'Multimodal Dataset of a 30-Day Yoga Intervention' with protocol.pdf / deposit ReferencesAndLinks https:// [...]; N: intervention group 26; control group 31 at pre (18 at post) / deposit 57 sub-* folders (group Interv 26, Ctrl 31), 93 sessions, 253 snirf; task: pre/post resting state, affective images (IAPS), breath-hold / deposit TaskName RestingState, Images, Breath; device: not described in the record / deposit 25 or 75 Hz; 10 sources, 8 detectors, 24 pairs; 757/843; authors: Goodrick, Limón Cano, Guevara (Zenodo creators) / deposit Authors: Goodrick, Michelle; Limón Cano, Daniel Eduardo; Guevara, Edgar).
-- Checked against this deposit at commit 858cb5adec9a (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit 858cb5adec9a (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.5281_zenodo.20560768.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (1): participants.n (57).
 - Filled in from the repository record (0): no BIDS metadata field.

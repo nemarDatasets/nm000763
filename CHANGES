@@ -1,3 +1,6 @@
+1.0.6
+  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+
 1.0.5
   - README Known issues: the stored 2-D layout positions give source-detector distances far below head scale, so a Beer-Lambert conversion from them inflates HbO/HbR (observed scale stated; positions, units and signals unchanged).
 
