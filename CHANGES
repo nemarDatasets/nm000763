@@ -1,3 +1,8 @@
+1.0.7
+  - Name changed to "fNIRS during rest, affective pictures and breath holds before and after yoga practice in adults (Goodrick et al. 2026)" (was "fNIRS before and after a 30-day yoga intervention (Goodrick et al. 2026)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - participants.tsv: handedness column added in BIDS codes (R/L) from the release participant tables (column hand_dominance, which is kept)
+
 1.0.6
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 

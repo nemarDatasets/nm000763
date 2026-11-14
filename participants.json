@@ -33,6 +33,13 @@
   "hand_dominance": {
     "Description": "hand_dominance as given in the source per-subject table or folder layout"
   },
+  "handedness": {
+    "Description": "Handedness of the participant in BIDS codes, from the release files sourcedata/zenodo_20560768/participants_control.tsv and participants_intervention.tsv (column 'hand_dominance': Right-handed -> R, Left-handed -> L; 'not_applicable' there is n/a here). The source column is kept as hand_dominance.",
+    "Levels": {
+      "R": "right (source term Right-handed)",
+      "L": "left (source term Left-handed)"
+    }
+  },
   "practice_sport": {
     "Description": "practice_sport as given in the source per-subject table or folder layout"
   },
