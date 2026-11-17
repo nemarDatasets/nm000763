@@ -1,3 +1,6 @@
+1.0.8
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.7
   - Name changed to "fNIRS during rest, affective pictures and breath holds before and after yoga practice in adults (Goodrick et al. 2026)" (was "fNIRS before and after a 30-day yoga intervention (Goodrick et al. 2026)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
