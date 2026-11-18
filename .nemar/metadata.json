@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during rest, affective pictures and breath holds before and after yoga practice in adults (Goodrick et al. 2026)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 57 healthy adults (18-35 years) in a 30-day yoga intervention study, with an intervention group and a control group. Recordings were made before and after the intervention during resting state, affective picture viewing (IAPS), and breath-hold tasks. Data are provided in BIDS-NIRS format (SNIRF), converted from the original Zenodo release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm with 10 sources and 8 detectors (24 source-detector pairs) at 25 or 75 Hz. Tasks were resting state, viewing of IAPS affective images, and breath holds, recorded pre and post intervention. Files were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 57 healthy adults (18-35 years) in a 30-day yoga intervention study, with an intervention group and a control group. Recordings were made before and after the intervention during resting state, viewing of affective pictures (IAPS), and breath-hold tasks. Data are provided in BIDS-NIRS format (SNIRF) with continuous-wave intensity signals at 757 and 843 nm.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm with 8 sources and 10 detectors (24 channel pairs) at 25 or 75 Hz. Participants completed resting-state, IAPS affective image, and breath-hold tasks at pre- and post-intervention sessions. Source recordings were converted to BIDS-NIRS without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -44,23 +44,18 @@
       "term": "yoga"
     },
     {
-      "term": "resting state"
-    },
-    {
       "term": "affective pictures"
     },
     {
       "term": "breath holding"
     },
     {
+      "term": "resting state"
+    },
+    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Yoga",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015013"
     }
   ],
   "related_identifiers": [
@@ -111,5 +106,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "9146c97f76abd93cf6abac540420d39f638e9a4de37b5a8680c688d3af6905d6"
+  "source_hash": "4e9d5bcfe96f86173a7d956c6befa1d9ba3567a3dc9fd6933c7e5eec6804b1b3"
 }
