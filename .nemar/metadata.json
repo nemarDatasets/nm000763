@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from healthy adults (18-35 years) taking part in a 30-day yoga intervention, with an intervention group and a control group. Recordings were made before and after the intervention during resting state, viewing of affective pictures (IAPS), and breath-hold tasks. The data are provided as BIDS-NIRS (SNIRF) files for 57 participants, converted from the original Zenodo release.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm with 8 sources and 10 detectors (24 channels). Sampling was at 25 or 75 Hz. Sessions were pre- and post-intervention for the yoga and control groups. Tasks were resting state, IAPS affective image presentation, and breath holds. Source files were converted to BIDS-NIRS with the signals left unaltered.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 57 healthy adults (18-35 years) who took part in a 30-day yoga intervention, with an intervention group and a control group. Recordings were acquired before and after the intervention during resting state, viewing of affective pictures (IAPS), and breath-hold tasks. It is converted to BIDS-NIRS (SNIRF) and accompanies a multimodal assessment of neural, biochemical, postural, and subjective outcomes.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm with 8 sources and 10 detectors (24 channels) at 25 or 75 Hz. Tasks were pre/post resting state, an affective image viewing task (IAPS), and breath-hold. Intervention and control groups were compared across pre and post time points.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -44,13 +44,10 @@
       "term": "yoga"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
-    },
-    {
       "term": "affective pictures"
     },
     {
-      "term": "breath holding"
+      "term": "breath hold"
     },
     {
       "term": "resting state"
@@ -108,5 +105,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "6aef311fa4ba3ef83347a831255dbe8ea8f0c51660b018c681edd766789125c9"
+  "source_hash": "25b4089d1598a9ef594e0961903161129b73424e573b44528cda2d5cf0b695f3"
 }
