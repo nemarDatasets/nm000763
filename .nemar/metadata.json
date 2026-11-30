@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 57 healthy adults (18-35 years) who took part in a 30-day yoga intervention, with an intervention group and a control group. Recordings were acquired before and after the intervention during resting state, viewing of affective pictures (IAPS), and breath-hold tasks. It is converted to BIDS-NIRS (SNIRF) and accompanies a multimodal assessment of neural, biochemical, postural, and subjective outcomes.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm with 8 sources and 10 detectors (24 channels) at 25 or 75 Hz. Tasks were pre/post resting state, an affective image viewing task (IAPS), and breath-hold. Intervention and control groups were compared across pre and post time points.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a 30-day yoga intervention study with an intervention group and a control group, recorded before and after the intervention. Tasks include resting state, affective image viewing (IAPS), and a breath-hold task. It was originally released alongside biochemical, postural, and subjective outcome measures and is provided here converted to BIDS-NIRS (SNIRF format).",
+  "methods_description": "fNIRS was recorded with 10 sources and 8 detectors (24 channel pairs) at 757 and 843 nm, using continuous-wave intensity. Participants (57 in total, 26 intervention and 31 control) completed pre/post sessions of resting state, IAPS affective images, and breath-hold tasks. Files were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -44,16 +44,21 @@
       "term": "yoga"
     },
     {
-      "term": "affective pictures"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "breath hold"
+      "term": "affective images"
+    },
+    {
+      "term": "breath-hold"
     },
     {
       "term": "resting state"
     },
     {
-      "term": "intervention"
+      "term": "intervention study"
     }
   ],
   "related_identifiers": [
@@ -105,5 +110,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "25b4089d1598a9ef594e0961903161129b73424e573b44528cda2d5cf0b695f3"
+  "source_hash": "e1372f869ff31fa5c313f00d8ee5aab650900098ef37b597ced308202c1a7a6e"
 }
