@@ -6,6 +6,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga Intervention: Neural (fNIRS), Biochemical, Postural, and Subjective Outcomes. It contains fNIRS (functional Near-Infrared Spectroscopy) recordings organized by group, time point, and task, including intervention and [...]
 
+
+## Citation and contact
+
+Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes". https://doi.org/10.5281/zenodo.20560768. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: zenodo (zenodo:20560768)
@@ -14,6 +19,17 @@ This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga I
 - Creators (repository metadata): Goodrick, Michelle; Limón Cano, Daniel Eduardo; Guevara, Edgar
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: Research Ethics Committee of the Universidad Autónoma de San Luis Potosí (CEI-UASLP/04–2023).
+
+
+## At a glance
+
+- 57 participant(s); 2 session(s); 253 SNIRF recording(s); task(s): Breath, Images, RestingState; sampling 75.0002 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
@@ -59,7 +75,7 @@ This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga I
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/zenodo_20560768/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/zenodo_20560768/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 55 outlier recordings.

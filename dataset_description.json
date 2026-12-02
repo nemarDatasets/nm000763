@@ -21,16 +21,16 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.20560768",
+      "DOI": "10.5281/zenodo.20560768",
       "URL": "https://doi.org/10.5281/zenodo.20560768"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "HowToAcknowledge": "Please cite Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. \"Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes\". https://doi.org/10.5281/zenodo.20560768, and this NEMAR deposit.",
   "Funding": [
     "Consejo Nacional de Humanidades, Ciencias y Tecnologías, 20884",
     "Consejo Nacional de Humanidades, Ciencias y Tecnologías, 1241565"
   ],
-  "Version": "1.0.13",
+  "Version": "1.0.14",
   "EthicsApprovals": [
     "Research Ethics Committee of the Universidad Autónoma de San Luis Potosí (CEI-UASLP/04–2023)"
   ]
