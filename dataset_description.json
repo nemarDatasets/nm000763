@@ -5,7 +5,7 @@
   "License": "CC-BY-4.0",
   "Authors": [
     "Goodrick, Michelle",
-    "Limón Cano, Daniel Eduardo",
+    "Lim\u00f3n Cano, Daniel Eduardo",
     "Guevara, Edgar"
   ],
   "ReferencesAndLinks": [
@@ -22,16 +22,17 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.20560768",
-      "URL": "https://doi.org/10.5281/zenodo.20560768"
+      "URL": "https://doi.org/10.5281/zenodo.20560768",
+      "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. \"Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes\". https://doi.org/10.5281/zenodo.20560768, and this NEMAR deposit.",
+  "HowToAcknowledge": "Please cite Goodrick, Michelle, Lim\u00f3n Cano, Daniel Eduardo, Guevara, Edgar. \"Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes\". https://doi.org/10.5281/zenodo.20560768, and this NEMAR deposit.",
   "Funding": [
-    "Consejo Nacional de Humanidades, Ciencias y Tecnologías, 20884",
-    "Consejo Nacional de Humanidades, Ciencias y Tecnologías, 1241565"
+    "Consejo Nacional de Humanidades, Ciencias y Tecnolog\u00edas, 20884",
+    "Consejo Nacional de Humanidades, Ciencias y Tecnolog\u00edas, 1241565"
   ],
   "Version": "1.0.14",
   "EthicsApprovals": [
-    "Research Ethics Committee of the Universidad Autónoma de San Luis Potosí (CEI-UASLP/04–2023)"
+    "Research Ethics Committee of the Universidad Aut\u00f3noma de San Luis Potos\u00ed (CEI-UASLP/04\u20132023)"
   ]
 }

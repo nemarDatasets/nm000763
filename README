@@ -9,7 +9,7 @@ This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga I
 
 ## Citation and contact
 
-Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes". https://doi.org/10.5281/zenodo.20560768. This deposit is a signal-identical BIDS conversion of that release.
+Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes". https://doi.org/10.5281/zenodo.20560768. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -29,7 +29,7 @@ Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. "Multimodal Dat
 
 ## At a glance
 
-- 57 participant(s); 2 session(s); 253 SNIRF recording(s); task(s): Breath, Images, RestingState; sampling 75.0002 Hz (conversion is signal-identical; details in Conversion below).
+- 57 participant(s); 2 session(s); 253 SNIRF recording(s); task(s): Breath, Images, RestingState; sampling 75.0002 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
