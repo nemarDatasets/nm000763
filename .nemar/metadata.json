@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a 30-day yoga intervention study. Participants in an intervention group and a control group were recorded before and after the intervention during resting state, affective image viewing (IAPS) and breath-hold tasks. The data are converted to BIDS-NIRS (SNIRF) from the original public Zenodo release, which also covers biochemical, postural and subjective outcomes.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm with 8 sources and 10 detectors (24 channels), sampled at about 75 Hz. The tasks were resting state, viewing of IAPS affective images, and breath-hold, recorded at pre and post time points for yoga intervention and control groups. The SNIRF files were converted to BIDS without filtering or resampling the signals.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 57 healthy adults (26 in a yoga intervention group, 31 controls) collected before and after a 30-day yoga intervention. Recordings cover resting state, affective image viewing (IAPS) and breath-hold tasks. The data accompany a multimodal assessment that also covers biochemical, postural and subjective outcomes. This copy is converted to BIDS-NIRS with SNIRF files.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm with 8 sources and 8 detectors (24 channels), sampled at 25 or 75 Hz. Participants were measured at pre and post time points during resting state, an affective image task (IAPS) and a breath-hold task. The data were converted to BIDS-NIRS (SNIRF) without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -41,15 +41,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "Yoga",
+      "term": "yoga"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015013"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "intervention"
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "resting state"
@@ -59,6 +57,9 @@
     },
     {
       "term": "breath-hold"
+    },
+    {
+      "term": "intervention study"
     }
   ],
   "related_identifiers": [
@@ -98,6 +99,7 @@
   ],
   "formats": [
     ".csv",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -108,5 +110,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "fca6ceae642df460313e97914fedcb44fd94935b172d967d67620f54708f5b57"
+  "source_hash": "10ad5d7115eeb0618fad9990ece6a127bbd6b81c27f93b861f40c57786b85c55"
 }
