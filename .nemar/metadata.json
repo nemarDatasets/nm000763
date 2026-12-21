@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes",
-  "description": "This dataset contains fNIRS recordings from a 30-day yoga intervention study in healthy adults aged 18-35. Participants were split into an intervention group (n=26) and a control group (n=31) and recorded before and after the intervention (pre/post sessions) during Breath, Images, and RestingState tasks. The recordings are provided in BIDS-NIRS format as SNIRF files. The study also covers biochemical, postural, and subjective outcomes.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 24 source-detector pairs at 757 and 843 nm (48 channels), sampled at 25 Hz or 75 Hz. Sessions were pre- and post-intervention across Breath, Images (IAPS image presentation), and RestingState tasks. Source SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "This dataset contains fNIRS recordings from a 30-day yoga intervention study. Recordings are organized by group (intervention and control), time point (pre and post), and task (Breath, Images, RestingState). It covers 57 healthy participants aged 18-35 years and is released in BIDS-NIRS (SNIRF) format. The original release also accompanies biochemical, postural, and subjective outcome measures.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 24 source-detector pairs at 757 and 843 nm, at sampling rates of 25 Hz or 75 Hz. Participants performed breathing, image-viewing (IAPS), and resting-state tasks before and after a 30-day yoga intervention, with a control group for comparison. SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -56,10 +56,7 @@
       "term": "resting state"
     },
     {
-      "term": "breathing"
-    },
-    {
-      "term": "posture"
+      "term": "emotional image processing"
     }
   ],
   "related_identifiers": [
@@ -110,5 +107,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "a5909844d231b5c456d81b3b0643d46edc20357feccf7776171e7bf2e398a437"
+  "source_hash": "ef2c3564a1dc77a16cdd084da0e469964a2e5a57986379b05af2a24964b310db"
 }
