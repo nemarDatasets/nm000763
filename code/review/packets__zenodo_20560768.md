@@ -109,7 +109,7 @@
     {
       "Name": "fnirs_bids converter",
       "Version": "69461bf88c",
-      "CodeURL": "https://github.com/bruAristimunha/fnirs_bids/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "",
       "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR BIDS dataset"
     }
   ],
@@ -210,11 +210,11 @@ sub-31	2	Bachelors	21	F	1.53	55	no	not_applicable	yes	Righ
 ```
 # Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes
 
-NEMAR BIDS dataset of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR BIDS dataset of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
-This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga Intervention: Neural (fNIRS), Biochemical, Postural, and Subjective Outcomes. It contains fNIRS (functional Near-Infrared Spectroscopy) recordings organized by group, time point, and task, including intervention and [...]
+This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga Intervention: Neural (fNIRS), Biochemical, Postural, and Subjective Outcomes. It contains fNIRS (functional Near-Infrared Spectroscopy) recordings organized by group, time point, and task, including intervention and 
 
 ## Source
 

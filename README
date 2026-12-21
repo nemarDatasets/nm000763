@@ -4,7 +4,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Original description (repository metadata, shortened)
 
-This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga Intervention: Neural (fNIRS), Biochemical, Postural, and Subjective Outcomes. It contains fNIRS (functional Near-Infrared Spectroscopy) recordings organized by group, time point, and task, including intervention and [...]
+This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga Intervention: Neural (fNIRS), Biochemical, Postural, and Subjective Outcomes. It contains fNIRS (functional Near-Infrared Spectroscopy) recordings organized by group, time point, and task, including intervention and control cohorts before and after a 30-day yoga intervention.
 
 
 ## Citation and contact
@@ -36,12 +36,10 @@ Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. "Multimodal Dat
 - Recordings converted: 253 of 253 selected (snirf files in the release); subjects: 57; total duration: 27.345 h.
 - fNIRS recording files found by the census, by format: {'snirf': 251, 'added_from_listing': 2}. Only the snirf files were converted.
 - 2 snirf files missing from the census inventory (same name and size as another file but different content) were found in the archive listing and converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'ini': 618, 'yaml': 24, 'csv': 18, 'pdf': 1}. They stay available from the source repository.
-- optodes_MNI_coordinates.csv (channel-level MNI coordinates and atlas labels), IAPS_Presentation_Order_Categories_Grp1_2.csv (image order per presentation group) and protocol.pdf stay available from the source repository.
+- Other files in the release (not converted to BIDS root): unpacked CSV and YAML metadata tables (including `optodes_MNI_coordinates.csv` and `IAPS_Presentation_Order_Categories_Grp1_2.csv`) are retained under `sourcedata/zenodo_20560768/`; Windows `desktop.ini` files and `protocol.pdf` remain at the Zenodo source repository.
 - Tasks (BIDS task labels): Breath, Images, RestingState.
 - Wavelengths (census, nm): 757; 843.
-- Signal type (census): BIDS channels.tsv units: V; raw CW intensity (SNIRF dataType 1).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 12144}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+- Signal type: raw CW intensity (SNIRF `dataType` 1, BIDS channel type `NIRSCWAMPLITUDE`, 12,144 channel rows across 253 runs); `channels.tsv` units are `n/a` where the source SNIRF omits `dataUnit`, or `V` when declared.
 
 ## Participants
 
@@ -82,7 +80,7 @@ Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. "Multimodal Dat
 ## Directory layout
 
 - `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-Breath_events.json`, `task-Images_events.json`
-- `sub-02/` .. `sub-73/` (57 subject directories containing 93 `ses-pre`/`ses-post` session folders and 253 `nirs/` SNIRF runs, each with 48 channels at 25 Hz or 75 Hz)
+- `sub-02/` .. `sub-73/` (57 subject directories containing 93 `ses-pre`/`ses-post` session folders and 253 `nirs/` SNIRF runs, each with `*_nirs.snirf`, `*_nirs.json`, `*_channels.tsv` [48 channels at 25 Hz or 75 Hz], `*_optodes.tsv`, `*_coordsystem.json`, and `*_events.tsv` on the 173 `Breath`/`Images` runs)
 - `derivatives/neuralreport/`: `dataset_description.json`, `README.md`, `report.html`, `summary.json`
 - `sourcedata/`: `README`, `LICENCE-source.txt`, `paper/` (`10.5281_zenodo.20560768.txt`, `LICENSE.txt`), and `zenodo_20560768/` (12 unpacked upstream directories + `MANIFEST.tsv` + `EXCLUDED.tsv`)
 - `code/`: conversion, processing, paper-match, and QC scripts/reports
@@ -90,7 +88,7 @@ Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. "Multimodal Dat
 ## Paper and verification
 
 - Repository record: Goodrick, Michelle (first author) (2026). Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes. https://doi.org/10.5281/zenodo.20560768
-- Association with this dataset: no-paper (data statement: Zenodo record 10.5281/zenodo.20560768 'Multimodal Dataset of a 30-Day Yoga Intervention' with protocol.pdf / deposit ReferencesAndLinks https:// [...]; N: intervention group 26; control group 31 at pre (18 at post) / deposit 57 sub-* folders (group Interv 26, Ctrl 31), 93 sessions, 253 snirf; task: pre/post resting state, affective images (IAPS), breath-hold / deposit TaskName RestingState, Images, Breath; device: not described in the record / deposit 25 or 75 Hz; 10 sources, 8 detectors, 24 pairs; 757/843; authors: Goodrick, Limón Cano, Guevara (Zenodo creators) / deposit Authors: Goodrick, Michelle; Limón Cano, Daniel Eduardo; Guevara, Edgar).
+- Association with this dataset: no-paper (data statement: Zenodo record 10.5281/zenodo.20560768 'Multimodal Dataset of a 30-Day Yoga Intervention' with protocol.pdf / deposit ReferencesAndLinks https://doi.org/10.5281/zenodo.20560768; N: intervention group 26; control group 31 at pre (18 at post) / deposit 57 sub-* folders (group Interv 26, Ctrl 31), 93 sessions, 253 snirf; task: pre/post resting state, affective images (IAPS), breath-hold / deposit TaskName RestingState, Images, Breath; device: not described in the record / deposit 25 or 75 Hz; 10 sources, 8 detectors, 24 pairs; 757/843; authors: Goodrick, Limón Cano, Guevara (Zenodo creators) / deposit Authors: Goodrick, Michelle; Limón Cano, Daniel Eduardo; Guevara, Edgar).
 - Checked against this deposit at commit 858cb5adec9a (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.5281_zenodo.20560768.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (1): participants.n (57).
