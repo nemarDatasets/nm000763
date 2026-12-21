@@ -1,0 +1,191 @@
+files:
+- README.md
+- dataset_description.json
+- derivatives/Pre_Breath15/desktop.ini
+- derivatives/Pre_Breath15/nirs/desktop.ini
+- derivatives/Pre_Breath16/desktop.ini
+- derivatives/Pre_Breath16/nirs/desktop.ini
+- derivatives/Pre_Breath2/desktop.ini
+- derivatives/Pre_Breath2/nirs/desktop.ini
+- derivatives/Pre_Breath22/desktop.ini
+- derivatives/Pre_Breath22/nirs/desktop.ini
+- derivatives/Pre_Breath30/desktop.ini
+- derivatives/Pre_Breath30/nirs/desktop.ini
+- derivatives/Pre_Breath31/desktop.ini
+- derivatives/Pre_Breath31/nirs/desktop.ini
+- derivatives/Pre_Breath41/desktop.ini
+- derivatives/Pre_Breath41/nirs/desktop.ini
+- derivatives/Pre_Breath42/desktop.ini
+- derivatives/Pre_Breath42/nirs/desktop.ini
+- derivatives/Pre_Breath43/desktop.ini
+- derivatives/Pre_Breath43/nirs/desktop.ini
+- derivatives/Pre_Breath44/desktop.ini
+- derivatives/Pre_Breath44/nirs/desktop.ini
+- derivatives/Pre_Breath45/desktop.ini
+- derivatives/Pre_Breath45/nirs/desktop.ini
+- derivatives/Pre_Breath46/desktop.ini
+- derivatives/Pre_Breath46/nirs/desktop.ini
+- derivatives/Pre_Breath47/desktop.ini
+- derivatives/Pre_Breath47/nirs/desktop.ini
+- derivatives/Pre_Breath48/desktop.ini
+- derivatives/Pre_Breath48/nirs/desktop.ini
+- derivatives/Pre_Breath49/desktop.ini
+- derivatives/Pre_Breath49/nirs/desktop.ini
+- derivatives/Pre_Breath50/desktop.ini
+- derivatives/Pre_Breath50/nirs/desktop.ini
+- derivatives/Pre_Breath53/desktop.ini
+- derivatives/Pre_Breath53/nirs/53_CGBreath1.snirf
+- derivatives/Pre_Breath53/nirs/desktop.ini
+- derivatives/Pre_Breath54/desktop.ini
+- derivatives/Pre_Breath54/nirs/54_CGBreath_1.snirf
+- derivatives/Pre_Breath54/nirs/desktop.ini
+- derivatives/Pre_Breath55/desktop.ini
+- derivatives/Pre_Breath55/nirs/55_CGBreath1.snirf
+- derivatives/Pre_Breath55/nirs/desktop.ini
+- derivatives/Pre_Breath57/desktop.ini
+- derivatives/Pre_Breath57/nirs/57_CGBreath_1.snirf
+- derivatives/Pre_Breath57/nirs/desktop.ini
+- derivatives/Pre_Breath59/desktop.ini
+- derivatives/Pre_Breath59/nirs/59_CGBreath_1.snirf
+- derivatives/Pre_Breath59/nirs/desktop.ini
+- derivatives/Pre_Breath61/desktop.ini
+- derivatives/Pre_Breath61/nirs/61_CGBreath_1.snirf
+- derivatives/Pre_Breath61/nirs/desktop.ini
+- derivatives/Pre_Breath64/desktop.ini
+- derivatives/Pre_Breath64/nirs/64_CGBreath_1.snirf
+- derivatives/Pre_Breath64/nirs/desktop.ini
+- derivatives/Pre_Breath66/desktop.ini
+- derivatives/Pre_Breath66/nirs/66_CGBreath_1.snirf
+- derivatives/Pre_Breath66/nirs/desktop.ini
+- derivatives/Pre_Breath67/desktop.ini
+- derivatives/Pre_Breath67/nirs/67_CGBreath_1.snirf
+- derivatives/Pre_Breath67/nirs/desktop.ini
+- derivatives/Pre_Breath69/desktop.ini
+- derivatives/Pre_Breath69/nirs/69_CGBreath_1.snirf
+- derivatives/Pre_Breath69/nirs/desktop.ini
+- derivatives/Pre_Breath7/desktop.ini
+- derivatives/Pre_Breath7/nirs/desktop.ini
+- derivatives/Pre_Breath70/desktop.ini
+- derivatives/Pre_Breath70/nirs/70_Breath_1.snirf
+- derivatives/Pre_Breath70/nirs/desktop.ini
+- derivatives/Pre_Breath71/desktop.ini
+- derivatives/Pre_Breath71/nirs/71_CGBreath1.snirf
+- derivatives/Pre_Breath71/nirs/desktop.ini
+- derivatives/Pre_Breath73/desktop.ini
+- derivatives/Pre_Breath73/nirs/73_CGBreath_1.snirf
+- derivatives/Pre_Breath73/nirs/desktop.ini
+- derivatives/Pre_Breath9/desktop.ini
+- derivatives/Pre_Breath9/nirs/desktop.ini
+- derivatives/README.txt
+- derivatives/desktop.ini
+- derivatives/optodes_MNI_coordinates.csv
+- derivatives/participants.tsv
+- participants.tsv
+- sub-1/nirs/sub-1_task-breathhold_nirs.snirf
+- sub-1/nirs/sub-1_task-breathhold_nirs_nirs.json
+- sub-10/nirs/sub-10_coordsystem.json
+- sub-10/nirs/sub-10_task-breathhold_nirs.snirf
+- sub-10/nirs/sub-10_task-breathhold_nirs_channels.tsv
+- sub-10/nirs/sub-10_task-breathhold_nirs_nirs.json
+- sub-10/nirs/sub-10_task-breathhold_nirs_optodes.tsv
+- sub-11/nirs/sub-11_coordsystem.json
+- sub-11/nirs/sub-11_task-breathhold_nirs.snirf
+- sub-11/nirs/sub-11_task-breathhold_nirs_channels.tsv
+- sub-11/nirs/sub-11_task-breathhold_nirs_nirs.json
+- sub-11/nirs/sub-11_task-breathhold_nirs_optodes.tsv
+- sub-12/nirs/sub-12_coordsystem.json
+- sub-12/nirs/sub-12_task-breathhold_nirs.snirf
+- sub-12/nirs/sub-12_task-breathhold_nirs_channels.tsv
+- sub-12/nirs/sub-12_task-breathhold_nirs_nirs.json
+- sub-12/nirs/sub-12_task-breathhold_nirs_optodes.tsv
+- sub-13/nirs/sub-13_coordsystem.json
+- sub-13/nirs/sub-13_task-breathhold_nirs.snirf
+- sub-13/nirs/sub-13_task-breathhold_nirs_channels.tsv
+- sub-13/nirs/sub-13_task-breathhold_nirs_nirs.json
+- sub-13/nirs/sub-13_task-breathhold_nirs_optodes.tsv
+- sub-14/nirs/sub-14_coordsystem.json
+- sub-14/nirs/sub-14_task-breathhold_nirs.snirf
+- sub-14/nirs/sub-14_task-breathhold_nirs_channels.tsv
+- sub-14/nirs/sub-14_task-breathhold_nirs_nirs.json
+- sub-14/nirs/sub-14_task-breathhold_nirs_optodes.tsv
+- sub-15/nirs/sub-15_coordsystem.json
+- sub-15/nirs/sub-15_task-breathhold_nirs.snirf
+- sub-15/nirs/sub-15_task-breathhold_nirs_channels.tsv
+- sub-15/nirs/sub-15_task-breathhold_nirs_nirs.json
+- sub-15/nirs/sub-15_task-breathhold_nirs_optodes.tsv
+- sub-16/nirs/sub-16_coordsystem.json
+- sub-16/nirs/sub-16_task-breathhold_nirs.snirf
+- sub-16/nirs/sub-16_task-breathhold_nirs_channels.tsv
+- sub-16/nirs/sub-16_task-breathhold_nirs_nirs.json
+- sub-16/nirs/sub-16_task-breathhold_nirs_optodes.tsv
+- sub-17/nirs/sub-17_coordsystem.json
+- sub-17/nirs/sub-17_task-breathhold_nirs.snirf
+- sub-17/nirs/sub-17_task-breathhold_nirs_channels.tsv
+- sub-17/nirs/sub-17_task-breathhold_nirs_nirs.json
+- sub-17/nirs/sub-17_task-breathhold_nirs_optodes.tsv
+- sub-18/nirs/sub-18_coordsystem.json
+- sub-18/nirs/sub-18_task-breathhold_nirs.snirf
+- sub-18/nirs/sub-18_task-breathhold_nirs_channels.tsv
+- sub-18/nirs/sub-18_task-breathhold_nirs_nirs.json
+- sub-18/nirs/sub-18_task-breathhold_nirs_optodes.tsv
+- sub-2/nirs/sub-2_task-breathhold_nirs.snirf
+- sub-2/nirs/sub-2_task-breathhold_nirs_nirs.json
+- sub-3/nirs/sub-3_task-breathhold_nirs.snirf
+- sub-3/nirs/sub-3_task-breathhold_nirs_nirs.json
+- sub-4/nirs/sub-4_task-breathhold_nirs.snirf
+- sub-4/nirs/sub-4_task-breathhold_nirs_nirs.json
+- sub-5/nirs/sub-5_task-breathhold_nirs.snirf
+- sub-5/nirs/sub-5_task-breathhold_nirs_nirs.json
+- sub-6/nirs/sub-6_task-breathhold_nirs.snirf
+- sub-6/nirs/sub-6_task-breathhold_nirs_nirs.json
+- sub-7/nirs/sub-7_task-breathhold_nirs.snirf
+- sub-7/nirs/sub-7_task-breathhold_nirs_nirs.json
+- sub-8/nirs/sub-8_task-breathhold_nirs.snirf
+- sub-8/nirs/sub-8_task-breathhold_nirs_nirs.json
+- sub-9/nirs/sub-9_coordsystem.json
+- sub-9/nirs/sub-9_task-breathhold_nirs.snirf
+- sub-9/nirs/sub-9_task-breathhold_nirs_channels.tsv
+- sub-9/nirs/sub-9_task-breathhold_nirs_nirs.json
+- sub-9/nirs/sub-9_task-breathhold_nirs_optodes.tsv
+total_files: 148
+tree: "bids_compatible/\n├── derivatives/\n│   ├── Pre_Breath15/\n│   │   ├── nirs/\n\
+  │   │   └── desktop.ini\n│   ├── Pre_Breath16/\n│   │   ├── nirs/\n│   │   └── desktop.ini\n\
+  │   ├── Pre_Breath2/\n│   │   ├── nirs/\n│   │   └── desktop.ini\n│   ├── Pre_Breath22/\n\
+  │   │   ├── nirs/\n│   │   └── desktop.ini\n│   ├── Pre_Breath30/\n│   │   ├── nirs/\n\
+  │   │   └── desktop.ini\n│   ├── Pre_Breath31/\n│   │   ├── nirs/\n│   │   └── desktop.ini\n\
+  │   ├── Pre_Breath41/\n│   │   ├── nirs/\n│   │   └── desktop.ini\n│   └── Pre_Breath42/\n\
+  │       ├── nirs/\n│       └── desktop.ini\n├── sub-1/\n│   └── nirs/\n│       ├──\
+  \ sub-1_task-breathhold_nirs.snirf\n│       └── sub-1_task-breathhold_nirs_nirs.json\n\
+  ├── sub-10/\n│   └── nirs/\n│       ├── sub-10_coordsystem.json\n│       ├── sub-10_task-breathhold_nirs.snirf\n\
+  │       ├── sub-10_task-breathhold_nirs_channels.tsv\n│       ├── sub-10_task-breathhold_nirs_nirs.json\n\
+  │       └── sub-10_task-breathhold_nirs_optodes.tsv\n├── sub-11/\n│   └── nirs/\n\
+  │       ├── sub-11_coordsystem.json\n│       ├── sub-11_task-breathhold_nirs.snirf\n\
+  │       ├── sub-11_task-breathhold_nirs_channels.tsv\n│       ├── sub-11_task-breathhold_nirs_nirs.json\n\
+  │       └── sub-11_task-breathhold_nirs_optodes.tsv\n├── sub-12/\n│   └── nirs/\n\
+  │       ├── sub-12_coordsystem.json\n│       ├── sub-12_task-breathhold_nirs.snirf\n\
+  │       ├── sub-12_task-breathhold_nirs_channels.tsv\n│       ├── sub-12_task-breathhold_nirs_nirs.json\n\
+  │       └── sub-12_task-breathhold_nirs_optodes.tsv\n├── sub-13/\n│   └── nirs/\n\
+  │       ├── sub-13_coordsystem.json\n│       ├── sub-13_task-breathhold_nirs.snirf\n\
+  │       ├── sub-13_task-breathhold_nirs_channels.tsv\n│       ├── sub-13_task-breathhold_nirs_nirs.json\n\
+  │       └── sub-13_task-breathhold_nirs_optodes.tsv\n├── sub-14/\n│   └── nirs/\n\
+  │       ├── sub-14_coordsystem.json\n│       ├── sub-14_task-breathhold_nirs.snirf\n\
+  │       ├── sub-14_task-breathhold_nirs_channels.tsv\n│       ├── sub-14_task-breathhold_nirs_nirs.json\n\
+  │       └── sub-14_task-breathhold_nirs_optodes.tsv\n├── sub-15/\n│   └── nirs/\n\
+  │       ├── sub-15_coordsystem.json\n│       ├── sub-15_task-breathhold_nirs.snirf\n\
+  │       ├── sub-15_task-breathhold_nirs_channels.tsv\n│       ├── sub-15_task-breathhold_nirs_nirs.json\n\
+  │       └── sub-15_task-breathhold_nirs_optodes.tsv\n├── sub-16/\n│   └── nirs/\n\
+  │       ├── sub-16_coordsystem.json\n│       ├── sub-16_task-breathhold_nirs.snirf\n\
+  │       ├── sub-16_task-breathhold_nirs_channels.tsv\n│       ├── sub-16_task-breathhold_nirs_nirs.json\n\
+  │       └── sub-16_task-breathhold_nirs_optodes.tsv\n├── sub-17/\n│   └── nirs/\n\
+  │       ├── sub-17_coordsystem.json\n│       ├── sub-17_task-breathhold_nirs.snirf\n\
+  │       ├── sub-17_task-breathhold_nirs_channels.tsv\n│       ├── sub-17_task-breathhold_nirs_nirs.json\n\
+  │       └── sub-17_task-breathhold_nirs_optodes.tsv\n├── sub-18/\n│   └── nirs/\n\
+  │       ├── sub-18_coordsystem.json\n│       ├── sub-18_task-breathhold_nirs.snirf\n\
+  │       ├── sub-18_task-breathhold_nirs_channels.tsv\n│       ├── sub-18_task-breathhold_nirs_nirs.json\n\
+  │       └── sub-18_task-breathhold_nirs_optodes.tsv\n├── sub-2/\n│   └── nirs/\n\
+  │       ├── sub-2_task-breathhold_nirs.snirf\n│       └── sub-2_task-breathhold_nirs_nirs.json\n\
+  ├── sub-3/\n│   └── nirs/\n│       ├── sub-3_task-breathhold_nirs.snirf\n│     \
+  \  └── sub-3_task-breathhold_nirs_nirs.json\n├── sub-4/\n│   └── nirs/\n│      \
+  \ ├── sub-4_task-breathhold_nirs.snirf\n│       └── sub-4_task-breathhold_nirs_nirs.json\n\
+  └── sub-5/\n    └── nirs/\n        ├── sub-5_task-breathhold_nirs.snirf\n      \
+  \  └── sub-5_task-breathhold_nirs_nirs.json"

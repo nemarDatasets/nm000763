@@ -1,7 +1,7 @@
 # Plain text of the repository record: Goodrick, Michelle (first author) (2026). Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes. https://doi.org/10.5281/zenodo.20560768
 # Source of this copy: https://api.datacite.org/dois/10.5281%2Fzenodo.20560768 (1.0.0), retrieved 2026-11-08T15:37:43Z; source sha256 fe589c38c10f60b6fa041453899ee3b09885cf3fdcbcfe26e0022fd108ec5cc5.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text from repository metadata (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 ## record
 

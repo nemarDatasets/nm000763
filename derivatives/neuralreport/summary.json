@@ -1,4 +1,22 @@
 {
   "dataset_id": "nm000763",
-  "status": "ok"
+  "name": "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes",
+  "status": "ok",
+  "qc_passed": true,
+  "subjects": 57,
+  "sessions": 93,
+  "recordings": 253,
+  "datatypes": [
+    "nirs"
+  ],
+  "formats": {
+    ".snirf": 253
+  },
+  "channel_counts_per_recording": [
+    48
+  ],
+  "sampling_rates_hz": [
+    25.0,
+    75.0
+  ]
 }

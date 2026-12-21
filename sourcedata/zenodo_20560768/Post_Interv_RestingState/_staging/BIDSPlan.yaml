@@ -1,0 +1,229 @@
+assignment_rules:
+- match:
+  - '*Post_RestingState03*'
+  - '*Post_RestingState_03*'
+  original: Post_RestingState03
+  subject: '3'
+- match:
+  - '*Post_RestingState04*'
+  - '*Post_Test_04_RestingState_2*'
+  original: Post_RestingState04
+  subject: '4'
+- match:
+  - '*Post_RestingState05*'
+  - '*Post_RestingState_05*'
+  original: Post_RestingState05
+  subject: '5'
+- match:
+  - '*Post_RestingState06*'
+  - '*Post_RestingState_06*'
+  original: Post_RestingState06
+  subject: '6'
+- match:
+  - '*Post_RestingState10*'
+  - '*Post_RestingState_10*'
+  original: Post_RestingState10
+  subject: '10'
+- match:
+  - '*Post_RestingState12*'
+  - '*Post_RestingState_12_2*'
+  original: Post_RestingState12
+  subject: '12'
+- match:
+  - '*Post_RestingState13*'
+  - '*Post_RestingState_13*'
+  original: Post_RestingState13
+  subject: '13'
+- match:
+  - '*Post_RestingState14*'
+  - '*Post_RestingState_14*'
+  original: Post_RestingState14
+  subject: '14'
+- match:
+  - '*Post_RestingState18*'
+  - '*Post_RestingState_18*'
+  original: Post_RestingState18
+  subject: '18'
+- match:
+  - '*Post_RestingState19*'
+  - '*Post_RestingState_19*'
+  original: Post_RestingState19
+  subject: '19'
+- match:
+  - '*Post_RestingState20*'
+  - '*Post_Test_RestingState_20*'
+  original: Post_RestingState20
+  subject: '20'
+- match:
+  - '*Post_RestingState21*'
+  - '*Post_RestingState_21*'
+  original: Post_RestingState21
+  subject: '21'
+- match:
+  - '*Post_RestingState23*'
+  - '*Post_RestingState_23*'
+  original: Post_RestingState23
+  subject: '23'
+- match:
+  - '*Post_RestingState24*'
+  - '*Post_Test_RestingState_24*'
+  original: Post_RestingState24
+  subject: '24'
+- match:
+  - '*Post_RestingState25*'
+  - '*Post_Test_25_RestingState_2*'
+  original: Post_RestingState25
+  subject: '25'
+- match:
+  - '*Post_RestingState26*'
+  - '*Post_RestingState_26*'
+  original: Post_RestingState26
+  subject: '26'
+- match:
+  - '*Post_RestingState27*'
+  - '*Post_RestingState_27*'
+  original: Post_RestingState27
+  subject: '27'
+- match:
+  - '*Post_RestingState28*'
+  - '*Post_Test_RestingState_28_2*'
+  original: Post_RestingState28
+  subject: '28'
+- match:
+  - '*Post_RestingState29*'
+  - '*Post_RestingState_29*'
+  original: Post_RestingState29
+  subject: '29'
+- match:
+  - '*Post_RestingState32*'
+  - '*Post_RestingState_32*'
+  original: Post_RestingState32
+  subject: '32'
+- match:
+  - '*Post_RestingState33*'
+  - '*Post_Test_33_RestingState_2*'
+  original: Post_RestingState33
+  subject: '33'
+- match:
+  - '*Post_RestingState34*'
+  - '*Post_Test_34_RestingState_2*'
+  original: Post_RestingState34
+  subject: '34'
+- match:
+  - '*Post_RestingState36*'
+  - '*Post_RestingState_36_2*'
+  original: Post_RestingState36
+  subject: '36'
+- match:
+  - '*Post_RestingState37*'
+  - '*Post_RestingState_37*'
+  original: Post_RestingState37
+  subject: '37'
+- match:
+  - '*Post_RestingState38*'
+  - '*Post_RestingState_38_2*'
+  original: Post_RestingState38
+  subject: '38'
+- match:
+  - '*Post_RestingState39*'
+  - '*Post_RestingState_39*'
+  original: Post_RestingState39
+  subject: '39'
+mappings:
+- convert_to: none
+  exclude: []
+  filename_rules:
+  - bids_template: sub-X_task-rest_nirs.snirf
+    match_pattern: .*RestingState.*
+  format_ready: true
+  match:
+  - '**/*.snirf'
+  modality: nirs
+metadata:
+  generated_at: '2026-06-05T12:15:11.527284'
+  id_strategy: auto
+  model: gpt-5.4
+participant_metadata:
+  '10':
+    original_id: Post_RestingState10
+  '12':
+    original_id: Post_RestingState12
+  '13':
+    original_id: Post_RestingState13
+  '14':
+    original_id: Post_RestingState14
+  '18':
+    original_id: Post_RestingState18
+  '19':
+    original_id: Post_RestingState19
+  '20':
+    original_id: Post_RestingState20
+  '21':
+    original_id: Post_RestingState21
+  '23':
+    original_id: Post_RestingState23
+  '24':
+    original_id: Post_RestingState24
+  '25':
+    original_id: Post_RestingState25
+  '26':
+    original_id: Post_RestingState26
+  '27':
+    original_id: Post_RestingState27
+  '28':
+    original_id: Post_RestingState28
+  '29':
+    original_id: Post_RestingState29
+  '3':
+    original_id: Post_RestingState03
+  '32':
+    original_id: Post_RestingState32
+  '33':
+    original_id: Post_RestingState33
+  '34':
+    original_id: Post_RestingState34
+  '36':
+    original_id: Post_RestingState36
+  '37':
+    original_id: Post_RestingState37
+  '38':
+    original_id: Post_RestingState38
+  '39':
+    original_id: Post_RestingState39
+  '4':
+    original_id: Post_RestingState04
+  '5':
+    original_id: Post_RestingState05
+  '6':
+    original_id: Post_RestingState06
+subjects:
+  count: 18
+  id_strategy: numeric
+  labels:
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '10'
+  - '12'
+  - '13'
+  - '14'
+  - '18'
+  - '19'
+  - '20'
+  - '21'
+  - '23'
+  - '24'
+  - '25'
+  - '26'
+  - '27'
+  - '28'
+  - '29'
+  - '32'
+  - '33'
+  - '34'
+  - '36'
+  - '37'
+  - '38'
+  - '39'
+  source: llm_analysis

@@ -9,7 +9,7 @@ This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga I
 
 ## Citation and contact
 
-Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes". https://doi.org/10.5281/zenodo.20560768. This deposit is a converted from upstream recordings BIDS conversion of that release.
+Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes". https://doi.org/10.5281/zenodo.20560768. This deposit is a signal-identical BIDS-NIRS conversion of that release.
 
 ## Source
 
@@ -29,7 +29,7 @@ Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. "Multimodal Dat
 
 ## At a glance
 
-- 57 participant(s); 2 session(s); 253 SNIRF recording(s); task(s): Breath, Images, RestingState; sampling 75.0002 Hz (conversion is converted from upstream recordings; details in Conversion below).
+- **57 participants** (`sub-02`..`sub-73`, retaining the 57 upstream numeric participant codes across Intervention n=26 and Control n=31); **93 session directories** (`ses-pre` and `ses-post` across participants); **253 SNIRF recordings**; **48 BIDS channels per recording** (24 source-detector pairs x 2 wavelengths at 757/843 nm; 12,144 channel rows across all 253 runs); sampling rates **25 Hz** and **75 Hz** (`75.0002 Hz`); tasks `Breath`, `Images`, and `RestingState` (details in Conversion below).
 
 ## Contents of this copy
 
@@ -52,7 +52,7 @@ Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. "Multimodal Dat
 ## Conversion
 
 - SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. BIDS participant labels directly preserve the plain upstream participant codes (no separate crosswalk table is distributed).
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 253 of 253 converted files open with mne.io.read_raw_snirf (MNE-Python).
 
@@ -73,12 +73,19 @@ Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. "Multimodal Dat
 - no associated paper identified.
 - 5 recordings stored under sub-unknown in the release (Pre_Ctrl Images/RestingState, Pre_Interv Breath/Images/RestingState) were not converted: their participant cannot be identified..
 
-## Source data, code and quality checks (version 1.0.2)
+## Source data, code and quality checks
 
-- sourcedata/zenodo_20560768/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 55 outlier recordings.
+- `sourcedata/` (1070 files total): `sourcedata/zenodo_20560768/` contains all 12 upstream group/timepoint/task archives (`Pre_Ctrl_*`, `Post_Ctrl_*`, `Pre_Interv_*`, `Post_Interv_*` for `Breath`, `Images`, and `RestingState`) unpacked in place so all SNIRF, CSV, TSV, JSON, and YAML files are directly readable and screened (with Windows `desktop.ini` debris removed and SNIRF `MeasurementDate` coarsened to year-month), plus `MANIFEST.tsv`, `EXCLUDED.tsv`, `LICENCE-source.txt`, and `sourcedata/paper/` (`10.5281_zenodo.20560768.txt`, `LICENSE.txt`).
+- `code/`: conversion scripts, configs, `run.sh`, `code/processing/` (`config.py`, `fnirs_pipeline.py`), `code/qc/`, `code/paper_match/`, and compacted `code/review/` verification reports.
+- `derivatives/neuralreport/`: automated QC report (`dataset_description.json`, `README.md`, `report.html`, `summary.json`).
+
+## Directory layout
+
+- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-Breath_events.json`, `task-Images_events.json`
+- `sub-02/` .. `sub-73/` (57 subject directories containing 93 `ses-pre`/`ses-post` session folders and 253 `nirs/` SNIRF runs, each with 48 channels at 25 Hz or 75 Hz)
+- `derivatives/neuralreport/`: `dataset_description.json`, `README.md`, `report.html`, `summary.json`
+- `sourcedata/`: `README`, `LICENCE-source.txt`, `paper/` (`10.5281_zenodo.20560768.txt`, `LICENSE.txt`), and `zenodo_20560768/` (12 unpacked upstream directories + `MANIFEST.tsv` + `EXCLUDED.tsv`)
+- `code/`: conversion, processing, paper-match, and QC scripts/reports
 
 ## Paper and verification
 

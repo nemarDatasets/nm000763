@@ -1,0 +1,216 @@
+files:
+- README.md
+- dataset_description.json
+- derivatives/IAPS_Presentation_Order_Categories_Grp1_2.csv
+- derivatives/Pre_Image15/desktop.ini
+- derivatives/Pre_Image15/nirs/desktop.ini
+- derivatives/Pre_Image16/desktop.ini
+- derivatives/Pre_Image16/nirs/desktop.ini
+- derivatives/Pre_Image2/desktop.ini
+- derivatives/Pre_Image2/nirs/desktop.ini
+- derivatives/Pre_Image22/desktop.ini
+- derivatives/Pre_Image22/nirs/desktop.ini
+- derivatives/Pre_Image30/desktop.ini
+- derivatives/Pre_Image30/nirs/desktop.ini
+- derivatives/Pre_Image31/desktop.ini
+- derivatives/Pre_Image31/nirs/desktop.ini
+- derivatives/Pre_Image41/desktop.ini
+- derivatives/Pre_Image41/nirs/desktop.ini
+- derivatives/Pre_Image42/desktop.ini
+- derivatives/Pre_Image42/nirs/desktop.ini
+- derivatives/Pre_Image43/desktop.ini
+- derivatives/Pre_Image43/nirs/desktop.ini
+- derivatives/Pre_Image44/desktop.ini
+- derivatives/Pre_Image44/nirs/desktop.ini
+- derivatives/Pre_Image45/desktop.ini
+- derivatives/Pre_Image45/nirs/desktop.ini
+- derivatives/Pre_Image46/desktop.ini
+- derivatives/Pre_Image46/nirs/desktop.ini
+- derivatives/Pre_Image47/desktop.ini
+- derivatives/Pre_Image47/nirs/desktop.ini
+- derivatives/Pre_Image48/desktop.ini
+- derivatives/Pre_Image48/nirs/desktop.ini
+- derivatives/Pre_Image49/desktop.ini
+- derivatives/Pre_Image49/nirs/desktop.ini
+- derivatives/Pre_Image50/desktop.ini
+- derivatives/Pre_Image50/nirs/desktop.ini
+- derivatives/Pre_Image53/desktop.ini
+- derivatives/Pre_Image53/nirs/desktop.ini
+- derivatives/Pre_Image54/desktop.ini
+- derivatives/Pre_Image54/nirs/desktop.ini
+- derivatives/Pre_Image55/desktop.ini
+- derivatives/Pre_Image55/nirs/desktop.ini
+- derivatives/Pre_Image57/desktop.ini
+- derivatives/Pre_Image57/nirs/desktop.ini
+- derivatives/Pre_Image59/desktop.ini
+- derivatives/Pre_Image59/nirs/desktop.ini
+- derivatives/Pre_Image61/desktop.ini
+- derivatives/Pre_Image61/nirs/desktop.ini
+- derivatives/Pre_Image64/desktop.ini
+- derivatives/Pre_Image64/nirs/desktop.ini
+- derivatives/Pre_Image66/desktop.ini
+- derivatives/Pre_Image66/nirs/desktop.ini
+- derivatives/Pre_Image67/desktop.ini
+- derivatives/Pre_Image67/nirs/desktop.ini
+- derivatives/Pre_Image69/desktop.ini
+- derivatives/Pre_Image69/nirs/desktop.ini
+- derivatives/Pre_Image7/desktop.ini
+- derivatives/Pre_Image7/nirs/desktop.ini
+- derivatives/Pre_Image70/desktop.ini
+- derivatives/Pre_Image70/nirs/desktop.ini
+- derivatives/Pre_Image71/desktop.ini
+- derivatives/Pre_Image71/nirs/desktop.ini
+- derivatives/Pre_Image73/desktop.ini
+- derivatives/Pre_Image73/nirs/desktop.ini
+- derivatives/Pre_Image9/desktop.ini
+- derivatives/Pre_Image9/nirs/desktop.ini
+- derivatives/README.txt
+- derivatives/desktop.ini
+- derivatives/optodes_MNI_coordinates.csv
+- derivatives/participants.tsv
+- participants.tsv
+- sub-15/nirs/sub-15_coordsystem.json
+- sub-15/nirs/sub-15_task-images_nirs.snirf
+- sub-15/nirs/sub-15_task-images_nirs_channels.tsv
+- sub-15/nirs/sub-15_task-images_nirs_nirs.json
+- sub-15/nirs/sub-15_task-images_nirs_optodes.tsv
+- sub-16/nirs/sub-16_coordsystem.json
+- sub-16/nirs/sub-16_task-images_nirs.snirf
+- sub-16/nirs/sub-16_task-images_nirs_channels.tsv
+- sub-16/nirs/sub-16_task-images_nirs_nirs.json
+- sub-16/nirs/sub-16_task-images_nirs_optodes.tsv
+- sub-2/nirs/sub-2_coordsystem.json
+- sub-2/nirs/sub-2_task-images_nirs.snirf
+- sub-2/nirs/sub-2_task-images_nirs_channels.tsv
+- sub-2/nirs/sub-2_task-images_nirs_nirs.json
+- sub-2/nirs/sub-2_task-images_nirs_optodes.tsv
+- sub-22/nirs/sub-22_coordsystem.json
+- sub-22/nirs/sub-22_task-images_nirs.snirf
+- sub-22/nirs/sub-22_task-images_nirs_channels.tsv
+- sub-22/nirs/sub-22_task-images_nirs_nirs.json
+- sub-22/nirs/sub-22_task-images_nirs_optodes.tsv
+- sub-30/nirs/sub-30_coordsystem.json
+- sub-30/nirs/sub-30_task-images_nirs.snirf
+- sub-30/nirs/sub-30_task-images_nirs_channels.tsv
+- sub-30/nirs/sub-30_task-images_nirs_nirs.json
+- sub-30/nirs/sub-30_task-images_nirs_optodes.tsv
+- sub-31/nirs/sub-31_coordsystem.json
+- sub-31/nirs/sub-31_task-images_nirs.snirf
+- sub-31/nirs/sub-31_task-images_nirs_channels.tsv
+- sub-31/nirs/sub-31_task-images_nirs_nirs.json
+- sub-31/nirs/sub-31_task-images_nirs_optodes.tsv
+- sub-41/nirs/sub-41_coordsystem.json
+- sub-41/nirs/sub-41_task-images_nirs.snirf
+- sub-41/nirs/sub-41_task-images_nirs_channels.tsv
+- sub-41/nirs/sub-41_task-images_nirs_nirs.json
+- sub-41/nirs/sub-41_task-images_nirs_optodes.tsv
+- sub-42/nirs/sub-42_coordsystem.json
+- sub-42/nirs/sub-42_task-images_nirs.snirf
+- sub-42/nirs/sub-42_task-images_nirs_channels.tsv
+- sub-42/nirs/sub-42_task-images_nirs_nirs.json
+- sub-42/nirs/sub-42_task-images_nirs_optodes.tsv
+- sub-43/nirs/sub-43_coordsystem.json
+- sub-43/nirs/sub-43_task-images_nirs.snirf
+- sub-43/nirs/sub-43_task-images_nirs_channels.tsv
+- sub-43/nirs/sub-43_task-images_nirs_nirs.json
+- sub-43/nirs/sub-43_task-images_nirs_optodes.tsv
+- sub-44/nirs/sub-44_coordsystem.json
+- sub-44/nirs/sub-44_task-images_nirs.snirf
+- sub-44/nirs/sub-44_task-images_nirs_channels.tsv
+- sub-44/nirs/sub-44_task-images_nirs_nirs.json
+- sub-44/nirs/sub-44_task-images_nirs_optodes.tsv
+- sub-45/nirs/sub-45_coordsystem.json
+- sub-45/nirs/sub-45_task-images_nirs.snirf
+- sub-45/nirs/sub-45_task-images_nirs_channels.tsv
+- sub-45/nirs/sub-45_task-images_nirs_nirs.json
+- sub-45/nirs/sub-45_task-images_nirs_optodes.tsv
+- sub-46/nirs/sub-46_coordsystem.json
+- sub-46/nirs/sub-46_task-images_nirs.snirf
+- sub-46/nirs/sub-46_task-images_nirs_channels.tsv
+- sub-46/nirs/sub-46_task-images_nirs_nirs.json
+- sub-46/nirs/sub-46_task-images_nirs_optodes.tsv
+- sub-47/nirs/sub-47_coordsystem.json
+- sub-47/nirs/sub-47_task-images_nirs.snirf
+- sub-47/nirs/sub-47_task-images_nirs_channels.tsv
+- sub-47/nirs/sub-47_task-images_nirs_nirs.json
+- sub-47/nirs/sub-47_task-images_nirs_optodes.tsv
+- sub-48/nirs/sub-48_coordsystem.json
+- sub-48/nirs/sub-48_task-images_nirs.snirf
+- sub-48/nirs/sub-48_task-images_nirs_channels.tsv
+- sub-48/nirs/sub-48_task-images_nirs_nirs.json
+- sub-48/nirs/sub-48_task-images_nirs_optodes.tsv
+- sub-49/nirs/sub-49_coordsystem.json
+- sub-49/nirs/sub-49_task-images_nirs.snirf
+- sub-49/nirs/sub-49_task-images_nirs_channels.tsv
+- sub-49/nirs/sub-49_task-images_nirs_nirs.json
+- sub-49/nirs/sub-49_task-images_nirs_optodes.tsv
+- sub-50/nirs/sub-50_coordsystem.json
+- sub-50/nirs/sub-50_task-images_nirs.snirf
+- sub-50/nirs/sub-50_task-images_nirs_channels.tsv
+- sub-50/nirs/sub-50_task-images_nirs_nirs.json
+- sub-50/nirs/sub-50_task-images_nirs_optodes.tsv
+- sub-7/nirs/sub-7_coordsystem.json
+- sub-7/nirs/sub-7_task-images_nirs.snirf
+- sub-7/nirs/sub-7_task-images_nirs_channels.tsv
+- sub-7/nirs/sub-7_task-images_nirs_nirs.json
+- sub-7/nirs/sub-7_task-images_nirs_optodes.tsv
+- sub-9/nirs/sub-9_coordsystem.json
+- sub-9/nirs/sub-9_task-images_nirs.snirf
+- sub-9/nirs/sub-9_task-images_nirs_channels.tsv
+- sub-9/nirs/sub-9_task-images_nirs_nirs.json
+- sub-9/nirs/sub-9_task-images_nirs_optodes.tsv
+- sub-unknown/nirs/sub-unknown_coordsystem.json
+- sub-unknown/nirs/sub-unknown_task-images_nirs.snirf
+- sub-unknown/nirs/sub-unknown_task-images_nirs_channels.tsv
+- sub-unknown/nirs/sub-unknown_task-images_nirs_nirs.json
+- sub-unknown/nirs/sub-unknown_task-images_nirs_optodes.tsv
+total_files: 165
+tree: "bids_compatible/\n├── derivatives/\n│   ├── Pre_Image15/\n│   │   ├── nirs/\n\
+  │   │   └── desktop.ini\n│   ├── Pre_Image16/\n│   │   ├── nirs/\n│   │   └── desktop.ini\n\
+  │   ├── Pre_Image2/\n│   │   ├── nirs/\n│   │   └── desktop.ini\n│   ├── Pre_Image22/\n\
+  │   │   ├── nirs/\n│   │   └── desktop.ini\n│   ├── Pre_Image30/\n│   │   ├── nirs/\n\
+  │   │   └── desktop.ini\n│   ├── Pre_Image31/\n│   │   ├── nirs/\n│   │   └── desktop.ini\n\
+  │   ├── Pre_Image41/\n│   │   ├── nirs/\n│   │   └── desktop.ini\n│   └── Pre_Image42/\n\
+  │       ├── nirs/\n│       └── desktop.ini\n├── sub-15/\n│   └── nirs/\n│      \
+  \ ├── sub-15_coordsystem.json\n│       ├── sub-15_task-images_nirs.snirf\n│    \
+  \   ├── sub-15_task-images_nirs_channels.tsv\n│       ├── sub-15_task-images_nirs_nirs.json\n\
+  │       └── sub-15_task-images_nirs_optodes.tsv\n├── sub-16/\n│   └── nirs/\n│ \
+  \      ├── sub-16_coordsystem.json\n│       ├── sub-16_task-images_nirs.snirf\n\
+  │       ├── sub-16_task-images_nirs_channels.tsv\n│       ├── sub-16_task-images_nirs_nirs.json\n\
+  │       └── sub-16_task-images_nirs_optodes.tsv\n├── sub-2/\n│   └── nirs/\n│  \
+  \     ├── sub-2_coordsystem.json\n│       ├── sub-2_task-images_nirs.snirf\n│  \
+  \     ├── sub-2_task-images_nirs_channels.tsv\n│       ├── sub-2_task-images_nirs_nirs.json\n\
+  │       └── sub-2_task-images_nirs_optodes.tsv\n├── sub-22/\n│   └── nirs/\n│  \
+  \     ├── sub-22_coordsystem.json\n│       ├── sub-22_task-images_nirs.snirf\n│\
+  \       ├── sub-22_task-images_nirs_channels.tsv\n│       ├── sub-22_task-images_nirs_nirs.json\n\
+  │       └── sub-22_task-images_nirs_optodes.tsv\n├── sub-30/\n│   └── nirs/\n│ \
+  \      ├── sub-30_coordsystem.json\n│       ├── sub-30_task-images_nirs.snirf\n\
+  │       ├── sub-30_task-images_nirs_channels.tsv\n│       ├── sub-30_task-images_nirs_nirs.json\n\
+  │       └── sub-30_task-images_nirs_optodes.tsv\n├── sub-31/\n│   └── nirs/\n│ \
+  \      ├── sub-31_coordsystem.json\n│       ├── sub-31_task-images_nirs.snirf\n\
+  │       ├── sub-31_task-images_nirs_channels.tsv\n│       ├── sub-31_task-images_nirs_nirs.json\n\
+  │       └── sub-31_task-images_nirs_optodes.tsv\n├── sub-41/\n│   └── nirs/\n│ \
+  \      ├── sub-41_coordsystem.json\n│       ├── sub-41_task-images_nirs.snirf\n\
+  │       ├── sub-41_task-images_nirs_channels.tsv\n│       ├── sub-41_task-images_nirs_nirs.json\n\
+  │       └── sub-41_task-images_nirs_optodes.tsv\n├── sub-42/\n│   └── nirs/\n│ \
+  \      ├── sub-42_coordsystem.json\n│       ├── sub-42_task-images_nirs.snirf\n\
+  │       ├── sub-42_task-images_nirs_channels.tsv\n│       ├── sub-42_task-images_nirs_nirs.json\n\
+  │       └── sub-42_task-images_nirs_optodes.tsv\n├── sub-43/\n│   └── nirs/\n│ \
+  \      ├── sub-43_coordsystem.json\n│       ├── sub-43_task-images_nirs.snirf\n\
+  │       ├── sub-43_task-images_nirs_channels.tsv\n│       ├── sub-43_task-images_nirs_nirs.json\n\
+  │       └── sub-43_task-images_nirs_optodes.tsv\n├── sub-44/\n│   └── nirs/\n│ \
+  \      ├── sub-44_coordsystem.json\n│       ├── sub-44_task-images_nirs.snirf\n\
+  │       ├── sub-44_task-images_nirs_channels.tsv\n│       ├── sub-44_task-images_nirs_nirs.json\n\
+  │       └── sub-44_task-images_nirs_optodes.tsv\n├── sub-45/\n│   └── nirs/\n│ \
+  \      ├── sub-45_coordsystem.json\n│       ├── sub-45_task-images_nirs.snirf\n\
+  │       ├── sub-45_task-images_nirs_channels.tsv\n│       ├── sub-45_task-images_nirs_nirs.json\n\
+  │       └── sub-45_task-images_nirs_optodes.tsv\n├── sub-46/\n│   └── nirs/\n│ \
+  \      ├── sub-46_coordsystem.json\n│       ├── sub-46_task-images_nirs.snirf\n\
+  │       ├── sub-46_task-images_nirs_channels.tsv\n│       ├── sub-46_task-images_nirs_nirs.json\n\
+  │       └── sub-46_task-images_nirs_optodes.tsv\n├── sub-47/\n│   └── nirs/\n│ \
+  \      ├── sub-47_coordsystem.json\n│       ├── sub-47_task-images_nirs.snirf\n\
+  │       ├── sub-47_task-images_nirs_channels.tsv\n│       ├── sub-47_task-images_nirs_nirs.json\n\
+  │       └── sub-47_task-images_nirs_optodes.tsv\n└── sub-48/\n    └── nirs/\n  \
+  \      ├── sub-48_coordsystem.json\n        ├── sub-48_task-images_nirs.snirf\n\
+  \        ├── sub-48_task-images_nirs_channels.tsv\n        ├── sub-48_task-images_nirs_nirs.json\n\
+  \        └── sub-48_task-images_nirs_optodes.tsv"

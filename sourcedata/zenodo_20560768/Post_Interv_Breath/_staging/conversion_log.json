@@ -1,0 +1,184 @@
+[
+  {
+    "source": "Post_Breath03/nirs/Post_Breath_03.snirf",
+    "destination": "sub-3/nirs/sub-3_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath04/nirs/Post_Breath_04.snirf",
+    "destination": "sub-4/nirs/sub-4_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath05/nirs/Post_Breath_05.snirf",
+    "destination": "sub-5/nirs/sub-5_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath06/nirs/Post_Breath_06.snirf",
+    "destination": "sub-6/nirs/sub-6_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath10/nirs/Post_Breath_10.snirf",
+    "destination": "sub-10/nirs/sub-10_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath12/nirs/Post_Breath_12.snirf",
+    "destination": "sub-12/nirs/sub-12_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath13/nirs/Post_Breath_13.snirf",
+    "destination": "sub-13/nirs/sub-13_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath14/nirs/Post_Breath_14.snirf",
+    "destination": "sub-14/nirs/sub-14_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath18/nirs/Post_Breath_18.snirf",
+    "destination": "sub-18/nirs/sub-18_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath19/nirs/Post_Breath_19.snirf",
+    "destination": "sub-19/nirs/sub-19_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath20/nirs/Post_Breath_20.snirf",
+    "destination": "sub-20/nirs/sub-20_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath21/nirs/Post_Breath_21.snirf",
+    "destination": "sub-21/nirs/sub-21_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath23/nirs/Post_Breath_23.snirf",
+    "destination": "sub-23/nirs/sub-23_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath24/nirs/Post_Breath_24.snirf",
+    "destination": "sub-24/nirs/sub-24_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath25/nirs/Post_Breath_25.snirf",
+    "destination": "sub-25/nirs/sub-25_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath26/nirs/Post_Breath_26.snirf",
+    "destination": "sub-26/nirs/sub-26_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath27/nirs/Post_Breath_27.snirf",
+    "destination": "sub-27/nirs/sub-27_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath28/nirs/Post_Breath_28.snirf",
+    "destination": "sub-28/nirs/sub-28_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath29/nirs/Post_Breath_29.snirf",
+    "destination": "sub-29/nirs/sub-29_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath32/nirs/Post_Breath_32.snirf",
+    "destination": "sub-32/nirs/sub-32_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath33/nirs/Post_Breath_33.snirf",
+    "destination": "sub-33/nirs/sub-33_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath34/nirs/Post_Breath_34.snirf",
+    "destination": "sub-34/nirs/sub-34_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath36/nirs/Post_Breath_36.snirf",
+    "destination": "sub-36/nirs/sub-36_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath37/nirs/Post_Breath_37.snirf",
+    "destination": "sub-37/nirs/sub-37_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath38/nirs/Post_Breath_38.snirf",
+    "destination": "sub-38/nirs/sub-38_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Breath39/nirs/Post_Breath_39.snirf",
+    "destination": "sub-39/nirs/sub-39_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  }
+]

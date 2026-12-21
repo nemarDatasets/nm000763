@@ -61,7 +61,7 @@
   {
    "file": "sub-02/ses-Pre/nirs/sub-02_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-02_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-02_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.72\nweight"
    ],
@@ -144,7 +144,7 @@
   {
    "file": "sub-03/ses-Post/nirs/sub-03_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-03_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-03_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.71\nweight_k"
    ],
@@ -228,7 +228,7 @@
   {
    "file": "sub-03/ses-Pre/nirs/sub-03_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-03_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-03_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.71\nweight_k"
    ],
@@ -311,7 +311,7 @@
   {
    "file": "sub-04/ses-Post/nirs/sub-04_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-04_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-04_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.58\nweight_k"
    ],
@@ -395,7 +395,7 @@
   {
    "file": "sub-04/ses-Pre/nirs/sub-04_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-04_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-04_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.58\nweight_k"
    ],
@@ -478,7 +478,7 @@
   {
    "file": "sub-05/ses-Post/nirs/sub-05_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-05_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-05_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 160\nweight_kg"
    ],
@@ -562,7 +562,7 @@
   {
    "file": "sub-05/ses-Pre/nirs/sub-05_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-05_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-05_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 160\nweight_kg"
    ],
@@ -645,7 +645,7 @@
   {
    "file": "sub-06/ses-Post/nirs/sub-06_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-06_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-06_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.63\nweight"
    ],
@@ -729,7 +729,7 @@
   {
    "file": "sub-06/ses-Pre/nirs/sub-06_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-06_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-06_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.63\nweight"
    ],
@@ -813,7 +813,7 @@
   {
    "file": "sub-07/ses-Pre/nirs/sub-07_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-07_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-07_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorade\nheight_meters: 1.76\nweight"
    ],
@@ -897,7 +897,7 @@
   {
    "file": "sub-09/ses-Pre/nirs/sub-09_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-09_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-09_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.56\nweight"
    ],
@@ -980,7 +980,7 @@
   {
    "file": "sub-10/ses-Post/nirs/sub-10_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-10_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-10_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.63\nweight_k"
    ],
@@ -1063,7 +1063,7 @@
   {
    "file": "sub-10/ses-Pre/nirs/sub-10_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-10_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-10_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.63\nweight_k"
    ],
@@ -1146,7 +1146,7 @@
   {
    "file": "sub-12/ses-Post/nirs/sub-12_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-12_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-12_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.7\nweight_"
    ],
@@ -1230,7 +1230,7 @@
   {
    "file": "sub-12/ses-Pre/nirs/sub-12_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-12_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-12_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.7\nweight_"
    ],
@@ -1313,7 +1313,7 @@
   {
    "file": "sub-13/ses-Post/nirs/sub-13_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-13_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-13_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.61\nweight_k"
    ],
@@ -1397,7 +1397,7 @@
   {
    "file": "sub-13/ses-Pre/nirs/sub-13_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-13_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-13_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.61\nweight_k"
    ],
@@ -1480,7 +1480,7 @@
   {
    "file": "sub-14/ses-Post/nirs/sub-14_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-14_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-14_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.59\nweight_k"
    ],
@@ -1564,7 +1564,7 @@
   {
    "file": "sub-14/ses-Pre/nirs/sub-14_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-14_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-14_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.59\nweight_k"
    ],
@@ -1648,7 +1648,7 @@
   {
    "file": "sub-15/ses-Pre/nirs/sub-15_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-15_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-15_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.59\nweight"
    ],
@@ -1732,7 +1732,7 @@
   {
    "file": "sub-16/ses-Pre/nirs/sub-16_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-16_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-16_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.68\nweight"
    ],
@@ -1815,7 +1815,7 @@
   {
    "file": "sub-18/ses-Post/nirs/sub-18_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-18_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-18_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.6\nweight_"
    ],
@@ -1898,7 +1898,7 @@
   {
    "file": "sub-18/ses-Pre/nirs/sub-18_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-18_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-18_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.6\nweight_"
    ],
@@ -1981,7 +1981,7 @@
   {
    "file": "sub-19/ses-Post/nirs/sub-19_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-19_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-19_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.57\nweight"
    ],
@@ -2065,7 +2065,7 @@
   {
    "file": "sub-19/ses-Pre/nirs/sub-19_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-19_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-19_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.57\nweight"
    ],
@@ -2148,7 +2148,7 @@
   {
    "file": "sub-20/ses-Post/nirs/sub-20_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-20_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-20_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.61\nweight"
    ],
@@ -2232,7 +2232,7 @@
   {
    "file": "sub-20/ses-Pre/nirs/sub-20_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-20_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-20_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.61\nweight"
    ],
@@ -2315,7 +2315,7 @@
   {
    "file": "sub-21/ses-Post/nirs/sub-21_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-21_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-21_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.52\nweight_k"
    ],
@@ -2399,7 +2399,7 @@
   {
    "file": "sub-21/ses-Pre/nirs/sub-21_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-21_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-21_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.52\nweight_k"
    ],
@@ -2483,7 +2483,7 @@
   {
    "file": "sub-22/ses-Pre/nirs/sub-22_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-22_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-22_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.52\nweight"
    ],
@@ -2566,7 +2566,7 @@
   {
    "file": "sub-23/ses-Post/nirs/sub-23_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-23_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-23_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
    ],
@@ -2650,7 +2650,7 @@
   {
    "file": "sub-23/ses-Pre/nirs/sub-23_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-23_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-23_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
    ],
@@ -2733,7 +2733,7 @@
   {
    "file": "sub-24/ses-Post/nirs/sub-24_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-24_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-24_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.76\nweight_k"
    ],
@@ -2817,7 +2817,7 @@
   {
    "file": "sub-24/ses-Pre/nirs/sub-24_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-24_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-24_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.76\nweight_k"
    ],
@@ -2900,7 +2900,7 @@
   {
    "file": "sub-25/ses-Post/nirs/sub-25_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-25_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-25_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
    ],
@@ -2984,7 +2984,7 @@
   {
    "file": "sub-25/ses-Pre/nirs/sub-25_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-25_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-25_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
    ],
@@ -3067,7 +3067,7 @@
   {
    "file": "sub-26/ses-Post/nirs/sub-26_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-26_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-26_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.72\nweight"
    ],
@@ -3151,7 +3151,7 @@
   {
    "file": "sub-26/ses-Pre/nirs/sub-26_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-26_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-26_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.72\nweight"
    ],
@@ -3234,7 +3234,7 @@
   {
    "file": "sub-27/ses-Post/nirs/sub-27_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-27_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-27_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
    ],
@@ -3318,7 +3318,7 @@
   {
    "file": "sub-27/ses-Pre/nirs/sub-27_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-27_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-27_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.6\nweight_kg"
    ],
@@ -3401,7 +3401,7 @@
   {
    "file": "sub-28/ses-Post/nirs/sub-28_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-28_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-28_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.52\nweight"
    ],
@@ -3485,7 +3485,7 @@
   {
    "file": "sub-28/ses-Pre/nirs/sub-28_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-28_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-28_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.52\nweight"
    ],
@@ -3568,7 +3568,7 @@
   {
    "file": "sub-29/ses-Post/nirs/sub-29_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-29_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-29_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.69\nweight"
    ],
@@ -3651,7 +3651,7 @@
   {
    "file": "sub-30/ses-Post/nirs/sub-30_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-30_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-30_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.67\nweight_k"
    ],
@@ -3735,7 +3735,7 @@
   {
    "file": "sub-30/ses-Pre/nirs/sub-30_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-30_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-30_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.67\nweight_k"
    ],
@@ -3819,7 +3819,7 @@
   {
    "file": "sub-31/ses-Pre/nirs/sub-31_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-31_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-31_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.53\nweight"
    ],
@@ -3902,7 +3902,7 @@
   {
    "file": "sub-32/ses-Post/nirs/sub-32_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-32_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-32_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.77\nweight_k"
    ],
@@ -3985,7 +3985,7 @@
   {
    "file": "sub-33/ses-Post/nirs/sub-33_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-33_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-33_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.65\nweight"
    ],
@@ -4068,7 +4068,7 @@
   {
    "file": "sub-34/ses-Post/nirs/sub-34_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-34_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-34_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Doctorate\nheight_meters: 1.64\nweight"
    ],
@@ -4151,7 +4151,7 @@
   {
    "file": "sub-36/ses-Post/nirs/sub-36_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-36_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-36_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Doctorate\nheight_meters: 1.52\nweight"
    ],
@@ -4234,7 +4234,7 @@
   {
    "file": "sub-37/ses-Post/nirs/sub-37_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-37_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-37_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Masters\nheight_meters: 1.5\nweight_kg"
    ],
@@ -4317,7 +4317,7 @@
   {
    "file": "sub-38/ses-Post/nirs/sub-38_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-38_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-38_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.53\nweight_k"
    ],
@@ -4400,7 +4400,7 @@
   {
    "file": "sub-39/ses-Post/nirs/sub-39_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-39_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-39_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Masters\nheight_meters: 1.75\nweight_k"
    ],
@@ -4483,7 +4483,7 @@
   {
    "file": "sub-41/ses-Post/nirs/sub-41_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-41_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-41_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.75\nweight"
    ],
@@ -4566,7 +4566,7 @@
   {
    "file": "sub-41/ses-Pre/nirs/sub-41_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-41_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-41_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.75\nweight"
    ],
@@ -4649,7 +4649,7 @@
   {
    "file": "sub-42/ses-Post/nirs/sub-42_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-42_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-42_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.78\nweight"
    ],
@@ -4732,7 +4732,7 @@
   {
    "file": "sub-42/ses-Pre/nirs/sub-42_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-42_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-42_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.78\nweight"
    ],
@@ -4815,7 +4815,7 @@
   {
    "file": "sub-43/ses-Post/nirs/sub-43_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-43_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-43_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
    ],
@@ -4898,7 +4898,7 @@
   {
    "file": "sub-43/ses-Pre/nirs/sub-43_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-43_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-43_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
    ],
@@ -4981,7 +4981,7 @@
   {
    "file": "sub-44/ses-Post/nirs/sub-44_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-44_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-44_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.58\nweight"
    ],
@@ -5064,7 +5064,7 @@
   {
    "file": "sub-44/ses-Pre/nirs/sub-44_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-44_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-44_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.58\nweight"
    ],
@@ -5147,7 +5147,7 @@
   {
    "file": "sub-45/ses-Pre/nirs/sub-45_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-45_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-45_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.6\nweight_"
    ],
@@ -5230,7 +5230,7 @@
   {
    "file": "sub-46/ses-Post/nirs/sub-46_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-46_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-46_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.63\nweight"
    ],
@@ -5313,7 +5313,7 @@
   {
    "file": "sub-46/ses-Pre/nirs/sub-46_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-46_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-46_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.63\nweight"
    ],
@@ -5396,7 +5396,7 @@
   {
    "file": "sub-47/ses-Post/nirs/sub-47_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-47_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-47_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
    ],
@@ -5479,7 +5479,7 @@
   {
    "file": "sub-47/ses-Pre/nirs/sub-47_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-47_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-47_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.67\nweight"
    ],
@@ -5562,7 +5562,7 @@
   {
    "file": "sub-48/ses-Post/nirs/sub-48_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-48_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-48_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.58\nweight"
    ],
@@ -5645,7 +5645,7 @@
   {
    "file": "sub-48/ses-Pre/nirs/sub-48_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-48_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-48_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.58\nweight"
    ],
@@ -5728,7 +5728,7 @@
   {
    "file": "sub-49/ses-Post/nirs/sub-49_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-49_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-49_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
    ],
@@ -5811,7 +5811,7 @@
   {
    "file": "sub-49/ses-Pre/nirs/sub-49_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-49_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-49_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.79\nweight"
    ],
@@ -5894,7 +5894,7 @@
   {
    "file": "sub-50/ses-Post/nirs/sub-50_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-50_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-50_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.57\nweight"
    ],
@@ -5977,7 +5977,7 @@
   {
    "file": "sub-50/ses-Pre/nirs/sub-50_ses-Pre_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-50_ses-Pre_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/gr",
+    "Did not find any events.tsv associated with sub-50_ses-Pre_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.57\nweight"
    ],
@@ -6168,7 +6168,7 @@
   {
    "file": "sub-59/ses-Post/nirs/sub-59_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-59_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-59_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.55\nweight"
    ],
@@ -6278,7 +6278,7 @@
   {
    "file": "sub-61/ses-Post/nirs/sub-61_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-61_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-61_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.55\nweight"
    ],
@@ -6388,7 +6388,7 @@
   {
    "file": "sub-64/ses-Post/nirs/sub-64_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-64_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-64_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.59\nweight"
    ],
@@ -6498,7 +6498,7 @@
   {
    "file": "sub-66/ses-Post/nirs/sub-66_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-66_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-66_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.62\nweight"
    ],
@@ -6608,7 +6608,7 @@
   {
    "file": "sub-67/ses-Post/nirs/sub-67_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-67_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-67_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.73\nweight"
    ],
@@ -6745,7 +6745,7 @@
   {
    "file": "sub-70/ses-Post/nirs/sub-70_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-70_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-70_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.73\nweight"
    ],
@@ -6855,7 +6855,7 @@
   {
    "file": "sub-71/ses-Post/nirs/sub-71_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-71_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-71_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 1\neducation: Bachelors\nheight_meters: 1.8\nweight_"
    ],
@@ -6965,7 +6965,7 @@
   {
    "file": "sub-73/ses-Post/nirs/sub-73_ses-Post_task-RestingState_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-73_ses-Post_task-RestingState.\n\nThe search strings were:\n/voyager/ceph/g",
+    "Did not find any events.tsv associated with sub-73_ses-Post_task-RestingState.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "The data only contains 2D location information for the optode positions. It is highly recommended that data is used whic",
     "Unable to map the following column(s) to MNE:\nIAPS_Presentation_Group: 2\neducation: Bachelors\nheight_meters: 1.72\nweight"
    ],

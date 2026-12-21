@@ -1,0 +1,183 @@
+assignment_rules:
+- match:
+  - '*Post_Control_RestingState_30*'
+  - '*Post_Ctrl_RestingState30*'
+  original: Post_Control_RestingState_30
+  subject: '30'
+- match:
+  - '*Post_Control_RestingState_41*'
+  - '*Post_Ctrl_RestingState41*'
+  original: Post_Control_RestingState_41
+  subject: '41'
+- match:
+  - '*Post_Control_RestingState_42*'
+  - '*Post_Ctrl_RestingState42*'
+  original: Post_Control_RestingState_42
+  subject: '42'
+- match:
+  - '*Post_Control_RestingState_43*'
+  - '*Post_Ctrl_RestingState43*'
+  original: Post_Control_RestingState_43
+  subject: '43'
+- match:
+  - '*Post_Control_RestingState_44*'
+  - '*Post_Ctrl_RestingState44*'
+  original: Post_Control_RestingState_44
+  subject: '44'
+- match:
+  - '*Post_Control_RestingState_46*'
+  - '*Post_Ctrl_RestingState46*'
+  original: Post_Control_RestingState_46
+  subject: '46'
+- match:
+  - '*Post_Control_RestingState_47*'
+  - '*Post_Ctrl_RestingState47*'
+  original: Post_Control_RestingState_47
+  subject: '47'
+- match:
+  - '*Post_Control_RestingState_48*'
+  - '*Post_Ctrl_RestingState48*'
+  original: Post_Control_RestingState_48
+  subject: '48'
+- match:
+  - '*Post_Control_RestingState_49*'
+  - '*Post_Ctrl_RestingState49*'
+  original: Post_Control_RestingState_49
+  subject: '49'
+- match:
+  - '*Post_Control_RestingState_50*'
+  - '*Post_Ctrl_RestingState50*'
+  original: Post_Control_RestingState_50
+  subject: '50'
+- match:
+  - '*Post_Control_RestingState_59*'
+  - '*Post_Ctrl_RestingState59*'
+  original: Post_Control_RestingState_59
+  subject: '59'
+- match:
+  - '*Post_Control_RestingState_61*'
+  - '*Post_Ctrl_RestingState61*'
+  original: Post_Control_RestingState_61
+  subject: '61'
+- match:
+  - '*Post_Control_RestingState_64*'
+  - '*Post_Ctrl_RestingState64*'
+  original: Post_Control_RestingState_64
+  subject: '64'
+- match:
+  - '*Post_Control_RestingState_66*'
+  - '*Post_Ctrl_RestingState66*'
+  original: Post_Control_RestingState_66
+  subject: '66'
+- match:
+  - '*Post_Control_RestingState_67*'
+  - '*Post_Ctrl_RestingState67*'
+  original: Post_Control_RestingState_67
+  subject: '67'
+- match:
+  - '*Post_Control_RestingState_70*'
+  - '*Post_Ctrl_RestingState70*'
+  original: Post_Control_RestingState_70
+  subject: '70'
+- match:
+  - '*Post_Control_RestingState_71*'
+  - '*Post_Ctrl_RestingState71*'
+  original: Post_Control_RestingState_71
+  subject: '71'
+- match:
+  - '*Post_Control_RestingState_73*'
+  - '*Post_Ctrl_RestingState73*'
+  original: Post_Control_RestingState_73
+  subject: '73'
+mappings:
+- convert_to: none
+  exclude: []
+  filename_rules:
+  - bids_template: sub-X_task-rest_nirs.snirf
+    match_pattern: .*RestingState.*
+  format_ready: true
+  match:
+  - '**/*.snirf'
+  modality: nirs
+metadata:
+  generated_at: '2026-06-05T11:44:00.796516'
+  id_strategy: auto
+  model: gpt-5.4
+participant_metadata:
+  '30':
+    group: control
+    original_id: Post_Control_RestingState_30
+  '41':
+    group: control
+    original_id: Post_Control_RestingState_41
+  '42':
+    group: control
+    original_id: Post_Control_RestingState_42
+  '43':
+    group: control
+    original_id: Post_Control_RestingState_43
+  '44':
+    group: control
+    original_id: Post_Control_RestingState_44
+  '46':
+    group: control
+    original_id: Post_Control_RestingState_46
+  '47':
+    group: control
+    original_id: Post_Control_RestingState_47
+  '48':
+    group: control
+    original_id: Post_Control_RestingState_48
+  '49':
+    group: control
+    original_id: Post_Control_RestingState_49
+  '50':
+    group: control
+    original_id: Post_Control_RestingState_50
+  '59':
+    group: control
+    original_id: Post_Control_RestingState_59
+  '61':
+    group: control
+    original_id: Post_Control_RestingState_61
+  '64':
+    group: control
+    original_id: Post_Control_RestingState_64
+  '66':
+    group: control
+    original_id: Post_Control_RestingState_66
+  '67':
+    group: control
+    original_id: Post_Control_RestingState_67
+  '70':
+    group: control
+    original_id: Post_Control_RestingState_70
+  '71':
+    group: control
+    original_id: Post_Control_RestingState_71
+  '73':
+    group: control
+    original_id: Post_Control_RestingState_73
+subjects:
+  count: 18
+  id_strategy: semantic
+  labels:
+  - '30'
+  - '41'
+  - '42'
+  - '43'
+  - '44'
+  - '46'
+  - '47'
+  - '48'
+  - '49'
+  - '50'
+  - '59'
+  - '61'
+  - '64'
+  - '66'
+  - '67'
+  - '70'
+  - '71'
+  - '73'
+  source: llm_analysis

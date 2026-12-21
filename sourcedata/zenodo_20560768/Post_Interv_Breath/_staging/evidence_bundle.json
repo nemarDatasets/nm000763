@@ -1,0 +1,1146 @@
+{
+  "root": "D:\\Edgar\\Asana\\data\\BIDSsource\\INTERVENTION\\Post_Interv_Breath",
+  "counts_by_ext": {
+    ".ini": 53,
+    ".csv": 1,
+    ".tsv": 1,
+    ".txt": 1,
+    ".snirf": 26
+  },
+  "samples": [
+    {
+      "relpath": "desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "Post_Breath03/desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "Post_Breath04/desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "Post_Breath05/desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "Post_Breath06/desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "optodes_MNI_coordinates.csv",
+      "size": 1675,
+      "suffix": ".csv",
+      "kind": "table",
+      "sha1_head": "1ed6c345bfdda856",
+      "table_head": {
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "MNI coordinates",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Channels",
+            "Source",
+            "Detector",
+            "X",
+            "Y",
+            "Z",
+            "label name",
+            "Brain Region Full Name"
+          ],
+          [
+            "1",
+            "1",
+            "1",
+            "63",
+            "24",
+            "17",
+            "Frontal_Inf_Tri_R",
+            "Right Inferior Frontal Gyrus, Triangular Part"
+          ],
+          [
+            "2",
+            "1",
+            "2",
+            "48",
+            "41",
+            "14",
+            "Frontal_Inf_Tri_R",
+            "Right Inferior Frontal Gyrus, Triangular Part"
+          ],
+          [
+            "3",
+            "2",
+            "2",
+            "20",
+            "56",
+            "14",
+            "Frontal_Sup_Medial_R",
+            "Right Superior Medial Frontal Gyrus,"
+          ],
+          [
+            "4",
+            "2",
+            "4",
+            "8",
+            "50",
+            "24",
+            "Frontal_Sup_Medial_R",
+            "Right Superior Medial Frontal Gyrus,"
+          ]
+        ]
+      }
+    },
+    {
+      "relpath": "participants.tsv",
+      "size": 2077,
+      "suffix": ".tsv",
+      "kind": "user_trio",
+      "sha1_head": "189c163699000f1a"
+    },
+    {
+      "relpath": "README.txt",
+      "size": 662,
+      "suffix": ".txt",
+      "kind": "text_doc",
+      "sha1_head": "a70eba49dfd0f55c",
+      "has_full_content": true,
+      "content_length": 660
+    },
+    {
+      "relpath": "Post_Breath03/nirs/Post_Breath_03.snirf",
+      "size": 13299296,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "8db80af4a08502bd",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": "unknown",
+          "LengthUnit": "mm",
+          "MeasurementDate": "2024-05-24",
+          "MeasurementTime": "17:05:17",
+          "SubjectID": "default",
+          "TimeUnit": "s"
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 20549,
+          "n_channels": 48,
+          "duration_s": 273.973,
+          "sampling_rate_hz": 75.0
+        }
+      }
+    },
+    {
+      "relpath": "Post_Breath04/nirs/Post_Breath_04.snirf",
+      "size": 13204496,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "b32d6facaaebf6c1",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": "unknown",
+          "LengthUnit": "mm",
+          "MeasurementDate": "2024-05-21",
+          "MeasurementTime": "13:05:30",
+          "SubjectID": "default",
+          "TimeUnit": "s"
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 20391,
+          "n_channels": 48,
+          "duration_s": 271.866,
+          "sampling_rate_hz": 75.0
+        }
+      }
+    },
+    {
+      "relpath": "Post_Breath05/nirs/Post_Breath_05.snirf",
+      "size": 13092416,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "7d02dc1fea917870",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": "unknown",
+          "LengthUnit": "mm",
+          "MeasurementDate": "2024-05-24",
+          "MeasurementTime": "18:05:19",
+          "SubjectID": "default",
+          "TimeUnit": "s"
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 20226,
+          "n_channels": 48,
+          "duration_s": 269.666,
+          "sampling_rate_hz": 75.0
+        }
+      }
+    },
+    {
+      "relpath": "Post_Breath06/nirs/Post_Breath_06.snirf",
+      "size": 13453496,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "f83baee6b09a1646",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": "unknown",
+          "LengthUnit": "mm",
+          "MeasurementDate": "2024-05-24",
+          "MeasurementTime": "18:05:50",
+          "SubjectID": "default",
+          "TimeUnit": "s"
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 20806,
+          "n_channels": 48,
+          "duration_s": 277.399,
+          "sampling_rate_hz": 75.0
+        }
+      }
+    },
+    {
+      "relpath": "Post_Breath10/nirs/Post_Breath_10.snirf",
+      "size": 13528496,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "dd83ccf6cb3e8bb1",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": "unknown",
+          "LengthUnit": "mm",
+          "MeasurementDate": "2024-05-23",
+          "MeasurementTime": "17:05:50",
+          "SubjectID": "default",
+          "TimeUnit": "s"
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 20931,
+          "n_channels": 48,
+          "duration_s": 279.066,
+          "sampling_rate_hz": 75.0
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "relpath": "README.txt",
+      "filename": "README.txt",
+      "type": ".txt",
+      "size": 662,
+      "content": "This subset corresponds to the Post_Interv_Breath condition, acquired after completion of the intervention period. It includes 26 fNIRS recordings organized across 52 folders, with a total size of 272 MB. Recordings were obtained during the same standardized breath-hold paradigm (~250 s), consisting of five cycles of 20 s breath-holding followed by 25–30 s of normal breathing, guided via a PowerPoint-based protocol. Participant-level metadata are provided in the participants.tsv file, and spatial configuration of optodes and channel localization are detailed in the optodes_MNI_coordinates.csv file. No stimulus-related files are included in this subset.",
+      "purpose": "experimental_protocol_or_metadata"
+    }
+  ],
+  "all_files": [
+    "desktop.ini",
+    "optodes_MNI_coordinates.csv",
+    "participants.tsv",
+    "README.txt",
+    "Post_Breath03/desktop.ini",
+    "Post_Breath04/desktop.ini",
+    "Post_Breath05/desktop.ini",
+    "Post_Breath06/desktop.ini",
+    "Post_Breath10/desktop.ini",
+    "Post_Breath12/desktop.ini",
+    "Post_Breath13/desktop.ini",
+    "Post_Breath14/desktop.ini",
+    "Post_Breath18/desktop.ini",
+    "Post_Breath19/desktop.ini",
+    "Post_Breath20/desktop.ini",
+    "Post_Breath21/desktop.ini",
+    "Post_Breath23/desktop.ini",
+    "Post_Breath24/desktop.ini",
+    "Post_Breath25/desktop.ini",
+    "Post_Breath26/desktop.ini",
+    "Post_Breath27/desktop.ini",
+    "Post_Breath28/desktop.ini",
+    "Post_Breath29/desktop.ini",
+    "Post_Breath32/desktop.ini",
+    "Post_Breath33/desktop.ini",
+    "Post_Breath34/desktop.ini",
+    "Post_Breath36/desktop.ini",
+    "Post_Breath37/desktop.ini",
+    "Post_Breath38/desktop.ini",
+    "Post_Breath39/desktop.ini",
+    "Post_Breath03/nirs/desktop.ini",
+    "Post_Breath03/nirs/Post_Breath_03.snirf",
+    "Post_Breath04/nirs/desktop.ini",
+    "Post_Breath04/nirs/Post_Breath_04.snirf",
+    "Post_Breath05/nirs/desktop.ini",
+    "Post_Breath05/nirs/Post_Breath_05.snirf",
+    "Post_Breath06/nirs/desktop.ini",
+    "Post_Breath06/nirs/Post_Breath_06.snirf",
+    "Post_Breath10/nirs/desktop.ini",
+    "Post_Breath10/nirs/Post_Breath_10.snirf",
+    "Post_Breath12/nirs/desktop.ini",
+    "Post_Breath12/nirs/Post_Breath_12.snirf",
+    "Post_Breath13/nirs/desktop.ini",
+    "Post_Breath13/nirs/Post_Breath_13.snirf",
+    "Post_Breath14/nirs/desktop.ini",
+    "Post_Breath14/nirs/Post_Breath_14.snirf",
+    "Post_Breath18/nirs/desktop.ini",
+    "Post_Breath18/nirs/Post_Breath_18.snirf",
+    "Post_Breath19/nirs/desktop.ini",
+    "Post_Breath19/nirs/Post_Breath_19.snirf",
+    "Post_Breath20/nirs/desktop.ini",
+    "Post_Breath20/nirs/Post_Breath_20.snirf",
+    "Post_Breath21/nirs/desktop.ini",
+    "Post_Breath21/nirs/Post_Breath_21.snirf",
+    "Post_Breath23/nirs/desktop.ini",
+    "Post_Breath23/nirs/Post_Breath_23.snirf",
+    "Post_Breath24/nirs/desktop.ini",
+    "Post_Breath24/nirs/Post_Breath_24.snirf",
+    "Post_Breath25/nirs/desktop.ini",
+    "Post_Breath25/nirs/Post_Breath_25.snirf",
+    "Post_Breath26/nirs/desktop.ini",
+    "Post_Breath26/nirs/Post_Breath_26.snirf",
+    "Post_Breath27/nirs/desktop.ini",
+    "Post_Breath27/nirs/Post_Breath_27.snirf",
+    "Post_Breath28/nirs/desktop.ini",
+    "Post_Breath28/nirs/Post_Breath_28.snirf",
+    "Post_Breath29/nirs/desktop.ini",
+    "Post_Breath29/nirs/Post_Breath_29.snirf",
+    "Post_Breath32/nirs/desktop.ini",
+    "Post_Breath32/nirs/Post_Breath_32.snirf",
+    "Post_Breath33/nirs/desktop.ini",
+    "Post_Breath33/nirs/Post_Breath_33.snirf",
+    "Post_Breath34/nirs/desktop.ini",
+    "Post_Breath34/nirs/Post_Breath_34.snirf",
+    "Post_Breath36/nirs/desktop.ini",
+    "Post_Breath36/nirs/Post_Breath_36.snirf",
+    "Post_Breath37/nirs/desktop.ini",
+    "Post_Breath37/nirs/Post_Breath_37.snirf",
+    "Post_Breath38/nirs/desktop.ini",
+    "Post_Breath38/nirs/Post_Breath_38.snirf",
+    "Post_Breath39/nirs/desktop.ini",
+    "Post_Breath39/nirs/Post_Breath_39.snirf"
+  ],
+  "trio_found": {
+    "dataset_description.json": false,
+    "participants.tsv": true,
+    "readme.md": false
+  },
+  "structure_analysis": {
+    "directory_structure": {
+      "max_depth": 2,
+      "depth_distribution": {
+        "0": 4,
+        "1": 26,
+        "2": 52
+      },
+      "unique_dir_names": [
+        "Post_Breath03",
+        "Post_Breath04",
+        "Post_Breath05",
+        "Post_Breath06",
+        "Post_Breath10",
+        "Post_Breath12",
+        "Post_Breath13",
+        "Post_Breath14",
+        "Post_Breath18",
+        "Post_Breath19",
+        "Post_Breath20",
+        "Post_Breath21",
+        "Post_Breath23",
+        "Post_Breath24",
+        "Post_Breath25",
+        "Post_Breath26",
+        "Post_Breath27",
+        "Post_Breath28",
+        "Post_Breath29",
+        "Post_Breath32",
+        "Post_Breath33",
+        "Post_Breath34",
+        "Post_Breath36",
+        "Post_Breath37",
+        "Post_Breath38",
+        "Post_Breath39",
+        "nirs"
+      ],
+      "dir_level_patterns": {
+        "0": [
+          "Post_Breath03",
+          "Post_Breath04",
+          "Post_Breath05",
+          "Post_Breath06",
+          "Post_Breath10",
+          "Post_Breath12",
+          "Post_Breath13",
+          "Post_Breath14",
+          "Post_Breath18",
+          "Post_Breath19",
+          "Post_Breath20",
+          "Post_Breath21",
+          "Post_Breath23",
+          "Post_Breath24",
+          "Post_Breath25",
+          "Post_Breath26",
+          "Post_Breath27",
+          "Post_Breath28",
+          "Post_Breath29",
+          "Post_Breath32"
+        ],
+        "1": [
+          "nirs"
+        ]
+      },
+      "total_unique_dirs": 27,
+      "structure_template": "custom_2_levels"
+    },
+    "subject_detection": {
+      "candidates": [],
+      "best_candidate": null,
+      "confidence": "none",
+      "total_candidates_evaluated": 0
+    },
+    "duplicate_files": {
+      "desktop.ini": [
+        "desktop.ini",
+        "Post_Breath03/desktop.ini",
+        "Post_Breath04/desktop.ini",
+        "Post_Breath05/desktop.ini",
+        "Post_Breath06/desktop.ini",
+        "Post_Breath10/desktop.ini",
+        "Post_Breath12/desktop.ini",
+        "Post_Breath13/desktop.ini",
+        "Post_Breath14/desktop.ini",
+        "Post_Breath18/desktop.ini",
+        "Post_Breath19/desktop.ini",
+        "Post_Breath20/desktop.ini",
+        "Post_Breath21/desktop.ini",
+        "Post_Breath23/desktop.ini",
+        "Post_Breath24/desktop.ini",
+        "Post_Breath25/desktop.ini",
+        "Post_Breath26/desktop.ini",
+        "Post_Breath27/desktop.ini",
+        "Post_Breath28/desktop.ini",
+        "Post_Breath29/desktop.ini",
+        "Post_Breath32/desktop.ini",
+        "Post_Breath33/desktop.ini",
+        "Post_Breath34/desktop.ini",
+        "Post_Breath36/desktop.ini",
+        "Post_Breath37/desktop.ini",
+        "Post_Breath38/desktop.ini",
+        "Post_Breath39/desktop.ini",
+        "Post_Breath03/nirs/desktop.ini",
+        "Post_Breath04/nirs/desktop.ini",
+        "Post_Breath05/nirs/desktop.ini",
+        "Post_Breath06/nirs/desktop.ini",
+        "Post_Breath10/nirs/desktop.ini",
+        "Post_Breath12/nirs/desktop.ini",
+        "Post_Breath13/nirs/desktop.ini",
+        "Post_Breath14/nirs/desktop.ini",
+        "Post_Breath18/nirs/desktop.ini",
+        "Post_Breath19/nirs/desktop.ini",
+        "Post_Breath20/nirs/desktop.ini",
+        "Post_Breath21/nirs/desktop.ini",
+        "Post_Breath23/nirs/desktop.ini",
+        "Post_Breath24/nirs/desktop.ini",
+        "Post_Breath25/nirs/desktop.ini",
+        "Post_Breath26/nirs/desktop.ini",
+        "Post_Breath27/nirs/desktop.ini",
+        "Post_Breath28/nirs/desktop.ini",
+        "Post_Breath29/nirs/desktop.ini",
+        "Post_Breath32/nirs/desktop.ini",
+        "Post_Breath33/nirs/desktop.ini",
+        "Post_Breath34/nirs/desktop.ini",
+        "Post_Breath36/nirs/desktop.ini",
+        "Post_Breath37/nirs/desktop.ini",
+        "Post_Breath38/nirs/desktop.ini",
+        "Post_Breath39/nirs/desktop.ini"
+      ]
+    },
+    "tree_summary_for_llm": {
+      "subject_structure_samples": {
+        "Post_Breath03": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath04": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath05": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath06": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath10": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath12": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath13": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath14": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath18": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath19": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath20": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath21": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath23": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath24": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath25": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath26": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath27": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath28": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath29": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath32": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath33": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath34": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath36": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath37": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath38": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Post_Breath39": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "Post_Breath_N.snirf",
+            "desktop.ini"
+          ]
+        }
+      },
+      "total_subjects_detected": 26,
+      "sampled_subjects": 26
+    },
+    "analyzer_confidence": "none"
+  },
+  "filename_analysis": {
+    "python_statistics": {
+      "total_files": 82,
+      "token_frequency": {
+        "desktop": 53,
+        "Post": 26,
+        "Breath": 26,
+        "optodes": 1,
+        "MNI": 1,
+        "coordinates": 1,
+        "participants": 1,
+        "README": 1,
+        "03": 1,
+        "04": 1,
+        "05": 1,
+        "06": 1,
+        "10": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "28": 1,
+        "29": 1,
+        "32": 1,
+        "33": 1,
+        "34": 1,
+        "36": 1,
+        "37": 1,
+        "38": 1,
+        "39": 1
+      },
+      "prefix_frequency": {
+        "desktop": 53,
+        "Post": 26,
+        "optodes": 1,
+        "participants": 1,
+        "README": 1
+      },
+      "dominant_prefixes": [
+        {
+          "prefix": "desktop",
+          "count": 53,
+          "percentage": 64.6
+        },
+        {
+          "prefix": "Post",
+          "count": 26,
+          "percentage": 31.7
+        }
+      ],
+      "token_positions": {
+        "0": {
+          "desktop": 53,
+          "Post": 26,
+          "optodes": 1,
+          "participants": 1,
+          "README": 1
+        },
+        "1": {
+          "Breath": 26,
+          "MNI": 1
+        },
+        "2": {
+          "coordinates": 1,
+          "03": 1,
+          "04": 1,
+          "05": 1,
+          "06": 1,
+          "10": 1,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "18": 1
+        }
+      },
+      "insights": [
+        "Two major prefixes detected: 'desktop' (64.6%) and 'Post' (31.7%)",
+        "Most frequent tokens: 'desktop' (53), 'Post' (26), 'Breath' (26)"
+      ],
+      "unique_token_count": 34,
+      "unique_prefix_count": 5
+    },
+    "llm_payload": {
+      "task": "subject_identification",
+      "statistics": {
+        "total_files": 82,
+        "token_frequency": {
+          "desktop": 53,
+          "Post": 26,
+          "Breath": 26,
+          "optodes": 1,
+          "MNI": 1,
+          "coordinates": 1,
+          "participants": 1,
+          "README": 1,
+          "03": 1,
+          "04": 1,
+          "05": 1,
+          "06": 1,
+          "10": 1,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "18": 1,
+          "19": 1,
+          "20": 1,
+          "21": 1,
+          "23": 1,
+          "24": 1,
+          "25": 1,
+          "26": 1,
+          "27": 1,
+          "28": 1,
+          "29": 1,
+          "32": 1,
+          "33": 1,
+          "34": 1,
+          "36": 1,
+          "37": 1,
+          "38": 1,
+          "39": 1
+        },
+        "prefix_frequency": {
+          "desktop": 53,
+          "Post": 26,
+          "optodes": 1,
+          "participants": 1,
+          "README": 1
+        },
+        "dominant_prefixes": [
+          {
+            "prefix": "desktop",
+            "count": 53,
+            "percentage": 64.6
+          },
+          {
+            "prefix": "Post",
+            "count": 26,
+            "percentage": 31.7
+          }
+        ],
+        "token_positions": {
+          "0": {
+            "desktop": 53,
+            "Post": 26,
+            "optodes": 1,
+            "participants": 1,
+            "README": 1
+          },
+          "1": {
+            "Breath": 26,
+            "MNI": 1
+          },
+          "2": {
+            "coordinates": 1,
+            "03": 1,
+            "04": 1,
+            "05": 1,
+            "06": 1,
+            "10": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "18": 1
+          }
+        },
+        "insights": [
+          "Two major prefixes detected: 'desktop' (64.6%) and 'Post' (31.7%)",
+          "Most frequent tokens: 'desktop' (53), 'Post' (26), 'Breath' (26)"
+        ],
+        "unique_token_count": 34,
+        "unique_prefix_count": 5
+      },
+      "filename_samples": [
+        "Post_Breath_03.snirf",
+        "Post_Breath_04.snirf",
+        "Post_Breath_05.snirf",
+        "Post_Breath_06.snirf",
+        "Post_Breath_10.snirf",
+        "Post_Breath_12.snirf",
+        "README.txt",
+        "desktop.ini",
+        "desktop.ini",
+        "desktop.ini",
+        "desktop.ini",
+        "desktop.ini",
+        "desktop.ini",
+        "optodes_MNI_coordinates.csv",
+        "participants.tsv"
+      ],
+      "user_hints": {
+        "n_subjects": 18,
+        "user_text": "This subset corresponds to the Post_Interv_Breath condition, acquired after completion of the intervention period. It includes 26 fNIRS recordings organized across 52 folders, with a total size of 272 MB. Recordings were obtained during the same standardized breath-hold paradigm (~250 s), consisting of five cycles of 20 s breath-holding followed by 25-30 s of normal breathing, guided via a PowerPoint-based protocol. Participant-level metadata are provided in the participants.tsv file, and spatial configuration of optodes and channel localization are detailed in the optodes_MNI_coordinates.csv file. No stimulus-related files are included in this subset.. License Creative Commons Attribution 4.0 International (CC-BY)"
+      },
+      "instructions": "Analyze the filename token statistics and samples. Determine how to group files by subject. The 'dominant_prefixes' may indicate subject identifiers. The 'insights' provide observations. User hint 'n_subjects' can help validate your hypothesis."
+    },
+    "confidence": "medium",
+    "recommendation": "MEDIUM CONFIDENCE: Detected 2 potential subject groups. Will send to LLM for validation."
+  },
+  "participant_metadata_evidence": {
+    "explicit_metadata_files": {
+      "found": true,
+      "count": 1,
+      "files": [
+        {
+          "filename": "participants.tsv",
+          "path": "participants.tsv",
+          "extension": ".tsv",
+          "size_bytes": 2077
+        }
+      ],
+      "note": "These files may contain participant demographics"
+    },
+    "dicom_headers": {
+      "found": false
+    },
+    "filename_semantic_patterns": {
+      "found": true,
+      "patterns": {
+        "gender_keywords": [],
+        "age_patterns": [],
+        "group_keywords": [
+          {
+            "keyword": "pt",
+            "filename": "optodes_mni_coordinates.csv"
+          }
+        ]
+      },
+      "note": "Filenames may contain demographic keywords"
+    },
+    "document_demographic_keywords": {
+      "found": true,
+      "documents_with_keywords": 1,
+      "details": [
+        {
+          "document": "README.txt",
+          "found_terms": [
+            {
+              "term": "participants",
+              "context_snippet": "l breathing, guided via a powerpoint-based protocol. participant-level metadata are provided in the participants.tsv file, and spatial configuration of optodes and channel localization are detailed in"
+            }
+          ]
+        }
+      ],
+      "note": "Documents mention demographic terms"
+    },
+    "balanced_prefix_distribution": {
+      "found": false
+    },
+    "summary": {
+      "total_evidence_types_found": 3,
+      "evidence_types": [
+        "explicit_metadata_files",
+        "filename_semantic_patterns",
+        "document_demographic_keywords"
+      ]
+    }
+  },
+  "user_hints": {
+    "n_subjects": 18,
+    "modality_hint": "nirs",
+    "user_text": "This subset corresponds to the Post_Interv_Breath condition, acquired after completion of the intervention period. It includes 26 fNIRS recordings organized across 52 folders, with a total size of 272 MB. Recordings were obtained during the same standardized breath-hold paradigm (~250 s), consisting of five cycles of 20 s breath-holding followed by 25-30 s of normal breathing, guided via a PowerPoint-based protocol. Participant-level metadata are provided in the participants.tsv file, and spatial configuration of optodes and channel localization are detailed in the optodes_MNI_coordinates.csv file. No stimulus-related files are included in this subset.. License Creative Commons Attribution 4.0 International (CC-BY)"
+  },
+  "subject_detection": {
+    "method": "hybrid_analysis",
+    "path_based_count": 0,
+    "path_based_confidence": "none",
+    "filename_based_count": 2,
+    "filename_based_confidence": "medium",
+    "final_count": 18,
+    "count_source": "user_provided",
+    "best_pattern": "none"
+  },
+  "document_summary": {
+    "total_documents": 1,
+    "document_types": [
+      ".txt"
+    ],
+    "total_text_length": 660
+  },
+  "sampling_strategy": {
+    "method": "pattern_based",
+    "target_per_ext": 5,
+    "total_patterns_detected": 5,
+    "pattern_summary": {
+      ".ini": {
+        "total_patterns": 1,
+        "total_files": 53,
+        "sampled_files": 5,
+        "patterns": [
+          {
+            "pattern": "desktop.ini",
+            "total_files": 53,
+            "sampled": 5,
+            "example_files": [
+              "desktop.ini",
+              "desktop.ini"
+            ]
+          }
+        ]
+      },
+      ".csv": {
+        "total_patterns": 1,
+        "total_files": 1,
+        "sampled_files": 1,
+        "patterns": [
+          {
+            "pattern": "optodes_MNI_coordinates.csv",
+            "total_files": 1,
+            "sampled": 1,
+            "example_files": [
+              "optodes_MNI_coordinates.csv"
+            ]
+          }
+        ]
+      },
+      ".tsv": {
+        "total_patterns": 1,
+        "total_files": 1,
+        "sampled_files": 1,
+        "patterns": [
+          {
+            "pattern": "participants.tsv",
+            "total_files": 1,
+            "sampled": 1,
+            "example_files": [
+              "participants.tsv"
+            ]
+          }
+        ]
+      },
+      ".txt": {
+        "total_patterns": 1,
+        "total_files": 1,
+        "sampled_files": 1,
+        "patterns": [
+          {
+            "pattern": "README.txt",
+            "total_files": 1,
+            "sampled": 1,
+            "example_files": [
+              "README.txt"
+            ]
+          }
+        ]
+      },
+      ".snirf": {
+        "total_patterns": 1,
+        "total_files": 26,
+        "sampled_files": 5,
+        "patterns": [
+          {
+            "pattern": "Post_Breath_N.snirf",
+            "total_files": 26,
+            "sampled": 5,
+            "example_files": [
+              "Post_Breath_03.snirf",
+              "Post_Breath_04.snirf"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "trio_promoted": {
+    "dataset_description": [],
+    "readme": [
+      "README.txt"
+    ],
+    "participants": [
+      "participants.tsv"
+    ]
+  },
+  "data_source": {
+    "type": "directory",
+    "original_path": "D:\\Edgar\\Asana\\data\\BIDSsource\\INTERVENTION\\Post_Interv_Breath",
+    "actual_path": "D:\\Edgar\\Asana\\data\\BIDSsource\\INTERVENTION\\Post_Interv_Breath"
+  }
+}

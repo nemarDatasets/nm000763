@@ -1,0 +1,201 @@
+assignment_rules:
+- match:
+  - '*Pre_Image2/*'
+  - '*02_CGImageP1_1.snirf'
+  - '*02_*'
+  original: '02'
+  subject: '2'
+- match:
+  - '*Pre_Image7/*'
+  - '*07_CGImagesP1_1.snirf'
+  - '*07_*'
+  original: '07'
+  subject: '7'
+- match:
+  - '*Pre_Image9/*'
+  - '*09_CGImagesP2_1.snirf'
+  - '*09_*'
+  original: 09
+  subject: '9'
+- match:
+  - '*Pre_Image15/*'
+  - '*15_CGImagesP2_1.snirf'
+  - '*15_*'
+  original: '15'
+  subject: '15'
+- match:
+  - '*Pre_Image16/*'
+  - '*16_CGImagesP2_1.snirf'
+  - '*16_*'
+  original: '16'
+  subject: '16'
+- match:
+  - '*Pre_Image22/*'
+  - '*22_CGImagesP1_1.snirf'
+  - '*22_*'
+  original: '22'
+  subject: '22'
+- match:
+  - '*Pre_Image30/*'
+  - '*30_CGImagesP1_1.snirf'
+  - '*30_*'
+  original: '30'
+  subject: '30'
+- match:
+  - '*Pre_Image31/*'
+  - '*31_CGImagesP2_1.snirf'
+  - '*31_*'
+  original: '31'
+  subject: '31'
+- match:
+  - '*Pre_Image41/*'
+  - '*41_CGImagesP2_1.snirf'
+  - '*41_*'
+  original: '41'
+  subject: '41'
+- match:
+  - '*Pre_Image42/*'
+  - '*42_CGImagesP1_1.snirf'
+  - '*42_*'
+  original: '42'
+  subject: '42'
+- match:
+  - '*Pre_Image43/*'
+  - '*43_CGImagesP2_1.snirf'
+  - '*43_*'
+  original: '43'
+  subject: '43'
+- match:
+  - '*Pre_Image44/*'
+  - '*44_CGImagesP1_1.snirf'
+  - '*44_*'
+  original: '44'
+  subject: '44'
+- match:
+  - '*Pre_Image45/*'
+  - '*45_CGImagesP1_1.snirf'
+  - '*45_*'
+  original: '45'
+  subject: '45'
+- match:
+  - '*Pre_Image46/*'
+  - '*46_CGImagesP2_1.snirf'
+  - '*46_*'
+  original: '46'
+  subject: '46'
+- match:
+  - '*Pre_Image47/*'
+  - '*47_CGImages_P2_1.snirf'
+  - '*47_*'
+  original: '47'
+  subject: '47'
+- match:
+  - '*Pre_Image48/*'
+  - '*48_CGImagesP2_1.snirf'
+  - '*48_*'
+  original: '48'
+  subject: '48'
+- match:
+  - '*Pre_Image49/*'
+  - '*49_CGImagesP2_1.snirf'
+  - '*49_*'
+  original: '49'
+  subject: '49'
+- match:
+  - '*Pre_Image50/*'
+  - '*50_CGImagesP1_1.snirf'
+  - '*50_*'
+  original: '50'
+  subject: '50'
+mappings:
+- convert_to: none
+  exclude: []
+  filename_rules:
+  - bids_template: sub-X_task-images_nirs.snirf
+    match_pattern: .*
+  format_ready: true
+  match:
+  - '**/*.snirf'
+  modality: nirs
+metadata:
+  generated_at: '2026-06-05T11:49:21.334814'
+  id_strategy: auto
+  model: gpt-5.4
+participant_metadata:
+  '15':
+    group: control
+    original_id: '15'
+  '16':
+    group: control
+    original_id: '16'
+  '2':
+    group: control
+    original_id: '02'
+  '22':
+    group: control
+    original_id: '22'
+  '30':
+    group: control
+    original_id: '30'
+  '31':
+    group: control
+    original_id: '31'
+  '41':
+    group: control
+    original_id: '41'
+  '42':
+    group: control
+    original_id: '42'
+  '43':
+    group: control
+    original_id: '43'
+  '44':
+    group: control
+    original_id: '44'
+  '45':
+    group: control
+    original_id: '45'
+  '46':
+    group: control
+    original_id: '46'
+  '47':
+    group: control
+    original_id: '47'
+  '48':
+    group: control
+    original_id: '48'
+  '49':
+    group: control
+    original_id: '49'
+  '50':
+    group: control
+    original_id: '50'
+  '7':
+    group: control
+    original_id: '07'
+  '9':
+    group: control
+    original_id: 09
+subjects:
+  count: 18
+  id_strategy: semantic
+  labels:
+  - '2'
+  - '7'
+  - '9'
+  - '15'
+  - '16'
+  - '22'
+  - '30'
+  - '31'
+  - '41'
+  - '42'
+  - '43'
+  - '44'
+  - '45'
+  - '46'
+  - '47'
+  - '48'
+  - '49'
+  - '50'
+  source: llm_analysis

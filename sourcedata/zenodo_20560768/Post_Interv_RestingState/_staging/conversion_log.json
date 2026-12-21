@@ -1,0 +1,184 @@
+[
+  {
+    "source": "Post_RestingState03/nirs/Post_RestingState_03.snirf",
+    "destination": "sub-3/nirs/sub-3_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState04/nirs/Post_Test_04_RestingState_2.snirf",
+    "destination": "sub-4/nirs/sub-4_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState05/nirs/Post_RestingState_05.snirf",
+    "destination": "sub-5/nirs/sub-5_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState06/nirs/Post_RestingState_06.snirf",
+    "destination": "sub-6/nirs/sub-6_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState10/nirs/Post_RestingState_10.snirf",
+    "destination": "sub-10/nirs/sub-10_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState12/nirs/Post_RestingState_12_2.snirf",
+    "destination": "sub-12/nirs/sub-12_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState13/nirs/Post_RestingState_13.snirf",
+    "destination": "sub-13/nirs/sub-13_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState14/nirs/Post_RestingState_14.snirf",
+    "destination": "sub-14/nirs/sub-14_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState18/nirs/Post_RestingState_18.snirf",
+    "destination": "sub-18/nirs/sub-18_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState19/nirs/Post_RestingState_19.snirf",
+    "destination": "sub-19/nirs/sub-19_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState20/nirs/Post_Test_RestingState_20.snirf",
+    "destination": "sub-20/nirs/sub-20_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState21/nirs/Post_RestingState_21.snirf",
+    "destination": "sub-21/nirs/sub-21_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState23/nirs/Post_RestingState_23.snirf",
+    "destination": "sub-23/nirs/sub-23_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState24/nirs/Post_Test_RestingState_24.snirf",
+    "destination": "sub-24/nirs/sub-24_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState25/nirs/Post_Test_25_RestingState_2.snirf",
+    "destination": "sub-25/nirs/sub-25_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState26/nirs/Post_RestingState_26.snirf",
+    "destination": "sub-26/nirs/sub-26_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState27/nirs/Post_RestingState_27.snirf",
+    "destination": "sub-27/nirs/sub-27_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState28/nirs/Post_Test_RestingState_28_2.snirf",
+    "destination": "sub-28/nirs/sub-28_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState29/nirs/Post_RestingState_29.snirf",
+    "destination": "sub-29/nirs/sub-29_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState32/nirs/Post_RestingState_32.snirf",
+    "destination": "sub-32/nirs/sub-32_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState33/nirs/Post_Test_33_RestingState_2.snirf",
+    "destination": "sub-33/nirs/sub-33_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState34/nirs/Post_Test_34_RestingState_2.snirf",
+    "destination": "sub-34/nirs/sub-34_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState36/nirs/Post_RestingState_36_2.snirf",
+    "destination": "sub-36/nirs/sub-36_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState37/nirs/Post_RestingState_37.snirf",
+    "destination": "sub-37/nirs/sub-37_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState38/nirs/Post_RestingState_38_2.snirf",
+    "destination": "sub-38/nirs/sub-38_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_RestingState39/nirs/Post_RestingState_39.snirf",
+    "destination": "sub-39/nirs/sub-39_task-rest_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  }
+]

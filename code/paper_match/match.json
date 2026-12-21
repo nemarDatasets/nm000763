@@ -16,13 +16,13 @@
   "title": "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes",
   "source_kind": "repository record (DataCite / repository API + attached release documents)",
   "source_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.20560768",
-  "indexed_text": "text/nm000763__9.txt",
+  "indexed_text": "upstream metadata record",
   "kind": "repository-record",
   "first_author": "Goodrick, Michelle",
   "year": 2026,
   "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
-  "plain_text": "text/nm000763.txt",
-  "meta": "text/nm000763.meta.json"
+  "plain_text": "upstream metadata record",
+  "meta": "upstream metadata record"
  },
  "association": {
   "verdict": "no-paper",
@@ -33,7 +33,7 @@
     "deposit": "ReferencesAndLinks https://doi.org/10.5281/zenodo.20560768",
     "quote": "This dataset contains multimodal measurements from participants enrolled in a structured 30-day yoga intervention study",
     "location": "attached document protocol.pdf > protocol.pdf page 1",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20560768 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.20560768; attached document protocol.pdf > protocol.pdf page 1, paragraph 28 of text/nm000763__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20560768 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.20560768; attached document protocol.pdf > protocol.pdf page 1, paragraph 28 of upstream metadata record]"
    },
    {
     "what": "N",
@@ -41,7 +41,7 @@
     "deposit": "57 sub-* folders (group Interv 26, Ctrl 31), 93 sessions, 253 snirf",
     "quote": "including both an intervention group (n = 26) and a control group",
     "location": "attached document protocol.pdf > protocol.pdf page 1",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20560768 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.20560768; attached document protocol.pdf > protocol.pdf page 1, paragraph 28 of text/nm000763__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20560768 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.20560768; attached document protocol.pdf > protocol.pdf page 1, paragraph 28 of upstream metadata record]"
    },
    {
     "what": "task",
@@ -49,7 +49,7 @@
     "deposit": "TaskName RestingState, Images, Breath",
     "quote": "For each participant, six conditions are available: pre- and post-condition recordings for each task (resting, images, breath -hold).",
     "location": "attached document protocol.pdf > protocol.pdf page 1",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20560768 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.20560768; attached document protocol.pdf > protocol.pdf page 1, paragraph 32 of text/nm000763__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20560768 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.20560768; attached document protocol.pdf > protocol.pdf page 1, paragraph 32 of upstream metadata record]"
    },
    {
     "what": "device",
@@ -75,7 +75,7 @@
     "value": 57,
     "quote": "including both an intervention group (n = 26) and a control group || The control group includes 31 pa rticipants at pre condition",
     "location": "attached document protocol.pdf > protocol.pdf page 1",
-    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20560768 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.20560768; attached document protocol.pdf > protocol.pdf page 1, paragraph 28 of text/nm000763__9.txt] ; https://api.datacite.org/dois/10.5281%2Fzenodo.20560768 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.20560768; attached document protocol.pdf > protocol.pdf page 1, paragraph 32 of text/nm000763__9.txt]"
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.20560768 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.20560768; attached document protocol.pdf > protocol.pdf page 1, paragraph 28 of upstream metadata record] ; https://api.datacite.org/dois/10.5281%2Fzenodo.20560768 [repository record (DataCite / repository API + attached release documents); paper doi:10.5281/zenodo.20560768; attached document protocol.pdf > protocol.pdf page 1, paragraph 32 of upstream metadata record]"
    },
    "verdict": "agree",
    "note": "26 intervention + 31 control at pre; only 18 controls at post (exclusion and attrition)"

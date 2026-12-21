@@ -1,0 +1,229 @@
+assignment_rules:
+- match:
+  - '*Post_Breath03*'
+  - '*Post_Breath_03*'
+  original: Post_Breath_03
+  subject: '3'
+- match:
+  - '*Post_Breath04*'
+  - '*Post_Breath_04*'
+  original: Post_Breath_04
+  subject: '4'
+- match:
+  - '*Post_Breath05*'
+  - '*Post_Breath_05*'
+  original: Post_Breath_05
+  subject: '5'
+- match:
+  - '*Post_Breath06*'
+  - '*Post_Breath_06*'
+  original: Post_Breath_06
+  subject: '6'
+- match:
+  - '*Post_Breath10*'
+  - '*Post_Breath_10*'
+  original: Post_Breath_10
+  subject: '10'
+- match:
+  - '*Post_Breath12*'
+  - '*Post_Breath_12*'
+  original: Post_Breath_12
+  subject: '12'
+- match:
+  - '*Post_Breath13*'
+  - '*Post_Breath_13*'
+  original: Post_Breath_13
+  subject: '13'
+- match:
+  - '*Post_Breath14*'
+  - '*Post_Breath_14*'
+  original: Post_Breath_14
+  subject: '14'
+- match:
+  - '*Post_Breath18*'
+  - '*Post_Breath_18*'
+  original: Post_Breath_18
+  subject: '18'
+- match:
+  - '*Post_Breath19*'
+  - '*Post_Breath_19*'
+  original: Post_Breath_19
+  subject: '19'
+- match:
+  - '*Post_Breath20*'
+  - '*Post_Breath_20*'
+  original: Post_Breath_20
+  subject: '20'
+- match:
+  - '*Post_Breath21*'
+  - '*Post_Breath_21*'
+  original: Post_Breath_21
+  subject: '21'
+- match:
+  - '*Post_Breath23*'
+  - '*Post_Breath_23*'
+  original: Post_Breath_23
+  subject: '23'
+- match:
+  - '*Post_Breath24*'
+  - '*Post_Breath_24*'
+  original: Post_Breath_24
+  subject: '24'
+- match:
+  - '*Post_Breath25*'
+  - '*Post_Breath_25*'
+  original: Post_Breath_25
+  subject: '25'
+- match:
+  - '*Post_Breath26*'
+  - '*Post_Breath_26*'
+  original: Post_Breath_26
+  subject: '26'
+- match:
+  - '*Post_Breath27*'
+  - '*Post_Breath_27*'
+  original: Post_Breath_27
+  subject: '27'
+- match:
+  - '*Post_Breath28*'
+  - '*Post_Breath_28*'
+  original: Post_Breath_28
+  subject: '28'
+- match:
+  - '*Post_Breath29*'
+  - '*Post_Breath_29*'
+  original: Post_Breath_29
+  subject: '29'
+- match:
+  - '*Post_Breath32*'
+  - '*Post_Breath_32*'
+  original: Post_Breath_32
+  subject: '32'
+- match:
+  - '*Post_Breath33*'
+  - '*Post_Breath_33*'
+  original: Post_Breath_33
+  subject: '33'
+- match:
+  - '*Post_Breath34*'
+  - '*Post_Breath_34*'
+  original: Post_Breath_34
+  subject: '34'
+- match:
+  - '*Post_Breath36*'
+  - '*Post_Breath_36*'
+  original: Post_Breath_36
+  subject: '36'
+- match:
+  - '*Post_Breath37*'
+  - '*Post_Breath_37*'
+  original: Post_Breath_37
+  subject: '37'
+- match:
+  - '*Post_Breath38*'
+  - '*Post_Breath_38*'
+  original: Post_Breath_38
+  subject: '38'
+- match:
+  - '*Post_Breath39*'
+  - '*Post_Breath_39*'
+  original: Post_Breath_39
+  subject: '39'
+mappings:
+- convert_to: none
+  exclude: []
+  filename_rules:
+  - bids_template: sub-X_task-breathhold_nirs.snirf
+    match_pattern: .*
+  format_ready: true
+  match:
+  - '**/*.snirf'
+  modality: nirs
+metadata:
+  generated_at: '2026-06-05T12:05:13.130583'
+  id_strategy: auto
+  model: gpt-5.4
+participant_metadata:
+  '10':
+    original_id: Post_Breath_10
+  '12':
+    original_id: Post_Breath_12
+  '13':
+    original_id: Post_Breath_13
+  '14':
+    original_id: Post_Breath_14
+  '18':
+    original_id: Post_Breath_18
+  '19':
+    original_id: Post_Breath_19
+  '20':
+    original_id: Post_Breath_20
+  '21':
+    original_id: Post_Breath_21
+  '23':
+    original_id: Post_Breath_23
+  '24':
+    original_id: Post_Breath_24
+  '25':
+    original_id: Post_Breath_25
+  '26':
+    original_id: Post_Breath_26
+  '27':
+    original_id: Post_Breath_27
+  '28':
+    original_id: Post_Breath_28
+  '29':
+    original_id: Post_Breath_29
+  '3':
+    original_id: Post_Breath_03
+  '32':
+    original_id: Post_Breath_32
+  '33':
+    original_id: Post_Breath_33
+  '34':
+    original_id: Post_Breath_34
+  '36':
+    original_id: Post_Breath_36
+  '37':
+    original_id: Post_Breath_37
+  '38':
+    original_id: Post_Breath_38
+  '39':
+    original_id: Post_Breath_39
+  '4':
+    original_id: Post_Breath_04
+  '5':
+    original_id: Post_Breath_05
+  '6':
+    original_id: Post_Breath_06
+subjects:
+  count: 18
+  id_strategy: semantic
+  labels:
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '10'
+  - '12'
+  - '13'
+  - '14'
+  - '18'
+  - '19'
+  - '20'
+  - '21'
+  - '23'
+  - '24'
+  - '25'
+  - '26'
+  - '27'
+  - '28'
+  - '29'
+  - '32'
+  - '33'
+  - '34'
+  - '36'
+  - '37'
+  - '38'
+  - '39'
+  source: llm_analysis

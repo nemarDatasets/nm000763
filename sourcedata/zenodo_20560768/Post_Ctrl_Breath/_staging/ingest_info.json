@@ -1,0 +1,10 @@
+{
+  "step": "ingest",
+  "timestamp": "2026-06-05T11:35:42.961388",
+  "input_path": "D:\\Edgar\\Asana\\data\\BIDSsource\\CONTROL\\Post_Ctrl_Breath",
+  "input_type": "directory",
+  "output_dir": "D:\\Edgar\\Asana\\data\\BIDStarget\\Post_Ctrl_Breath",
+  "staging_dir": null,
+  "actual_data_path": "D:\\Edgar\\Asana\\data\\BIDSsource\\CONTROL\\Post_Ctrl_Breath",
+  "status": "complete"
+}

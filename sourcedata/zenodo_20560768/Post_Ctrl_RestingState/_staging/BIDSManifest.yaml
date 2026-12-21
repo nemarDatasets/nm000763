@@ -1,0 +1,109 @@
+files:
+- README.md
+- dataset_description.json
+- derivatives/Post_Ctrl_RestingState30/desktop.ini
+- derivatives/Post_Ctrl_RestingState30/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState41/desktop.ini
+- derivatives/Post_Ctrl_RestingState41/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState42/desktop.ini
+- derivatives/Post_Ctrl_RestingState42/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState43/desktop.ini
+- derivatives/Post_Ctrl_RestingState43/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState44/desktop.ini
+- derivatives/Post_Ctrl_RestingState44/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState46/desktop.ini
+- derivatives/Post_Ctrl_RestingState46/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState47/desktop.ini
+- derivatives/Post_Ctrl_RestingState47/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState48/desktop.ini
+- derivatives/Post_Ctrl_RestingState48/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState49/desktop.ini
+- derivatives/Post_Ctrl_RestingState49/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState50/desktop.ini
+- derivatives/Post_Ctrl_RestingState50/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState59/desktop.ini
+- derivatives/Post_Ctrl_RestingState59/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState61/desktop.ini
+- derivatives/Post_Ctrl_RestingState61/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState64/desktop.ini
+- derivatives/Post_Ctrl_RestingState64/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState66/desktop.ini
+- derivatives/Post_Ctrl_RestingState66/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState67/desktop.ini
+- derivatives/Post_Ctrl_RestingState67/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState70/desktop.ini
+- derivatives/Post_Ctrl_RestingState70/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState71/desktop.ini
+- derivatives/Post_Ctrl_RestingState71/nirs/desktop.ini
+- derivatives/Post_Ctrl_RestingState73/desktop.ini
+- derivatives/Post_Ctrl_RestingState73/nirs/desktop.ini
+- derivatives/README.txt
+- derivatives/desktop.ini
+- derivatives/optodes_MNI_coordinates.csv
+- derivatives/participants.tsv
+- participants.tsv
+- sub-30/nirs/sub-30_task-rest_nirs.snirf
+- sub-30/nirs/sub-30_task-rest_nirs_nirs.json
+- sub-41/nirs/sub-41_task-rest_nirs.snirf
+- sub-41/nirs/sub-41_task-rest_nirs_nirs.json
+- sub-42/nirs/sub-42_task-rest_nirs.snirf
+- sub-42/nirs/sub-42_task-rest_nirs_nirs.json
+- sub-43/nirs/sub-43_task-rest_nirs.snirf
+- sub-43/nirs/sub-43_task-rest_nirs_nirs.json
+- sub-44/nirs/sub-44_task-rest_nirs.snirf
+- sub-44/nirs/sub-44_task-rest_nirs_nirs.json
+- sub-46/nirs/sub-46_task-rest_nirs.snirf
+- sub-46/nirs/sub-46_task-rest_nirs_nirs.json
+- sub-47/nirs/sub-47_task-rest_nirs.snirf
+- sub-47/nirs/sub-47_task-rest_nirs_nirs.json
+- sub-48/nirs/sub-48_task-rest_nirs.snirf
+- sub-48/nirs/sub-48_task-rest_nirs_nirs.json
+- sub-49/nirs/sub-49_task-rest_nirs.snirf
+- sub-49/nirs/sub-49_task-rest_nirs_nirs.json
+- sub-50/nirs/sub-50_task-rest_nirs.snirf
+- sub-50/nirs/sub-50_task-rest_nirs_nirs.json
+- sub-59/nirs/sub-59_task-rest_nirs.snirf
+- sub-59/nirs/sub-59_task-rest_nirs_nirs.json
+- sub-61/nirs/sub-61_task-rest_nirs.snirf
+- sub-61/nirs/sub-61_task-rest_nirs_nirs.json
+- sub-64/nirs/sub-64_task-rest_nirs.snirf
+- sub-64/nirs/sub-64_task-rest_nirs_nirs.json
+- sub-66/nirs/sub-66_task-rest_nirs.snirf
+- sub-66/nirs/sub-66_task-rest_nirs_nirs.json
+- sub-67/nirs/sub-67_task-rest_nirs.snirf
+- sub-67/nirs/sub-67_task-rest_nirs_nirs.json
+- sub-70/nirs/sub-70_task-rest_nirs.snirf
+- sub-70/nirs/sub-70_task-rest_nirs_nirs.json
+- sub-71/nirs/sub-71_task-rest_nirs.snirf
+- sub-71/nirs/sub-71_task-rest_nirs_nirs.json
+- sub-73/nirs/sub-73_task-rest_nirs.snirf
+- sub-73/nirs/sub-73_task-rest_nirs_nirs.json
+total_files: 79
+tree: "bids_compatible/\n├── derivatives/\n│   ├── Post_Ctrl_RestingState30/\n│  \
+  \ │   ├── nirs/\n│   │   └── desktop.ini\n│   ├── Post_Ctrl_RestingState41/\n│ \
+  \  │   ├── nirs/\n│   │   └── desktop.ini\n│   ├── Post_Ctrl_RestingState42/\n│\
+  \   │   ├── nirs/\n│   │   └── desktop.ini\n│   ├── Post_Ctrl_RestingState43/\n\
+  │   │   ├── nirs/\n│   │   └── desktop.ini\n│   ├── Post_Ctrl_RestingState44/\n\
+  │   │   ├── nirs/\n│   │   └── desktop.ini\n│   ├── Post_Ctrl_RestingState46/\n\
+  │   │   ├── nirs/\n│   │   └── desktop.ini\n│   ├── Post_Ctrl_RestingState47/\n\
+  │   │   ├── nirs/\n│   │   └── desktop.ini\n│   └── Post_Ctrl_RestingState48/\n\
+  │       ├── nirs/\n│       └── desktop.ini\n├── sub-30/\n│   └── nirs/\n│      \
+  \ ├── sub-30_task-rest_nirs.snirf\n│       └── sub-30_task-rest_nirs_nirs.json\n\
+  ├── sub-41/\n│   └── nirs/\n│       ├── sub-41_task-rest_nirs.snirf\n│       └──\
+  \ sub-41_task-rest_nirs_nirs.json\n├── sub-42/\n│   └── nirs/\n│       ├── sub-42_task-rest_nirs.snirf\n\
+  │       └── sub-42_task-rest_nirs_nirs.json\n├── sub-43/\n│   └── nirs/\n│     \
+  \  ├── sub-43_task-rest_nirs.snirf\n│       └── sub-43_task-rest_nirs_nirs.json\n\
+  ├── sub-44/\n│   └── nirs/\n│       ├── sub-44_task-rest_nirs.snirf\n│       └──\
+  \ sub-44_task-rest_nirs_nirs.json\n├── sub-46/\n│   └── nirs/\n│       ├── sub-46_task-rest_nirs.snirf\n\
+  │       └── sub-46_task-rest_nirs_nirs.json\n├── sub-47/\n│   └── nirs/\n│     \
+  \  ├── sub-47_task-rest_nirs.snirf\n│       └── sub-47_task-rest_nirs_nirs.json\n\
+  ├── sub-48/\n│   └── nirs/\n│       ├── sub-48_task-rest_nirs.snirf\n│       └──\
+  \ sub-48_task-rest_nirs_nirs.json\n├── sub-49/\n│   └── nirs/\n│       ├── sub-49_task-rest_nirs.snirf\n\
+  │       └── sub-49_task-rest_nirs_nirs.json\n├── sub-50/\n│   └── nirs/\n│     \
+  \  ├── sub-50_task-rest_nirs.snirf\n│       └── sub-50_task-rest_nirs_nirs.json\n\
+  ├── sub-59/\n│   └── nirs/\n│       ├── sub-59_task-rest_nirs.snirf\n│       └──\
+  \ sub-59_task-rest_nirs_nirs.json\n├── sub-61/\n│   └── nirs/\n│       ├── sub-61_task-rest_nirs.snirf\n\
+  │       └── sub-61_task-rest_nirs_nirs.json\n├── sub-64/\n│   └── nirs/\n│     \
+  \  ├── sub-64_task-rest_nirs.snirf\n│       └── sub-64_task-rest_nirs_nirs.json\n\
+  └── sub-66/\n    └── nirs/\n        ├── sub-66_task-rest_nirs.snirf\n        └──\
+  \ sub-66_task-rest_nirs_nirs.json"

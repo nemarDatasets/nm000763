@@ -1,0 +1,1251 @@
+{
+  "root": "D:\\Edgar\\Asana\\data\\BIDSsource\\INTERVENTION\\Pre_Interv_RestingState",
+  "counts_by_ext": {
+    ".ini": 53,
+    ".csv": 1,
+    ".tsv": 1,
+    ".txt": 1,
+    ".snirf": 26
+  },
+  "samples": [
+    {
+      "relpath": "desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "Pre_RestingState10/desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "Pre_RestingState12/desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "Pre_RestingState13/desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "Pre_RestingState14/desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "optodes_MNI_coordinates.csv",
+      "size": 1675,
+      "suffix": ".csv",
+      "kind": "table",
+      "sha1_head": "1ed6c345bfdda856",
+      "table_head": {
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "MNI coordinates",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Channels",
+            "Source",
+            "Detector",
+            "X",
+            "Y",
+            "Z",
+            "label name",
+            "Brain Region Full Name"
+          ],
+          [
+            "1",
+            "1",
+            "1",
+            "63",
+            "24",
+            "17",
+            "Frontal_Inf_Tri_R",
+            "Right Inferior Frontal Gyrus, Triangular Part"
+          ],
+          [
+            "2",
+            "1",
+            "2",
+            "48",
+            "41",
+            "14",
+            "Frontal_Inf_Tri_R",
+            "Right Inferior Frontal Gyrus, Triangular Part"
+          ],
+          [
+            "3",
+            "2",
+            "2",
+            "20",
+            "56",
+            "14",
+            "Frontal_Sup_Medial_R",
+            "Right Superior Medial Frontal Gyrus,"
+          ],
+          [
+            "4",
+            "2",
+            "4",
+            "8",
+            "50",
+            "24",
+            "Frontal_Sup_Medial_R",
+            "Right Superior Medial Frontal Gyrus,"
+          ]
+        ]
+      }
+    },
+    {
+      "relpath": "participants.tsv",
+      "size": 2077,
+      "suffix": ".tsv",
+      "kind": "user_trio",
+      "sha1_head": "189c163699000f1a"
+    },
+    {
+      "relpath": "README.txt",
+      "size": 750,
+      "suffix": ".txt",
+      "kind": "text_doc",
+      "sha1_head": "f1be0630b37afa59",
+      "has_full_content": true,
+      "content_length": 750
+    },
+    {
+      "relpath": "Pre_RestingState10/nirs/10_Pre_RestingState_1.snirf",
+      "size": 6538596,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "3242ce703a97a3b7",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": [
+            "unknown"
+          ],
+          "LengthUnit": [
+            "mm"
+          ],
+          "MeasurementDate": [
+            "2024-02-16"
+          ],
+          "MeasurementTime": [
+            "14:02:40"
+          ],
+          "SubjectID": [
+            "default"
+          ],
+          "TimeUnit": [
+            "s"
+          ]
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 8992,
+          "n_channels": 48,
+          "duration_s": 359.64,
+          "sampling_rate_hz": 25.0
+        }
+      }
+    },
+    {
+      "relpath": "Pre_RestingState12/nirs/12_Pre_RestingState_1.snirf",
+      "size": 6548196,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "b37a88f06e48f744",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": [
+            "unknown"
+          ],
+          "LengthUnit": [
+            "mm"
+          ],
+          "MeasurementDate": [
+            "2024-02-22"
+          ],
+          "MeasurementTime": [
+            "14:02:03"
+          ],
+          "SubjectID": [
+            "default"
+          ],
+          "TimeUnit": [
+            "s"
+          ]
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 9008,
+          "n_channels": 48,
+          "duration_s": 360.28,
+          "sampling_rate_hz": 25.0
+        }
+      }
+    },
+    {
+      "relpath": "Pre_RestingState13/nirs/13_Pre_RestingState_1.snirf",
+      "size": 6543996,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "55d1c5d55cba2c61",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": [
+            "unknown"
+          ],
+          "LengthUnit": [
+            "mm"
+          ],
+          "MeasurementDate": [
+            "2024-02-16"
+          ],
+          "MeasurementTime": [
+            "13:02:55"
+          ],
+          "SubjectID": [
+            "default"
+          ],
+          "TimeUnit": [
+            "s"
+          ]
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 9001,
+          "n_channels": 48,
+          "duration_s": 360.0,
+          "sampling_rate_hz": 25.0
+        }
+      }
+    },
+    {
+      "relpath": "Pre_RestingState14/nirs/14_Pre_RestingState_1.snirf",
+      "size": 6530796,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "5993e8bfab77237c",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": [
+            "unknown"
+          ],
+          "LengthUnit": [
+            "mm"
+          ],
+          "MeasurementDate": [
+            "2024-02-20"
+          ],
+          "MeasurementTime": [
+            "12:02:54"
+          ],
+          "SubjectID": [
+            "default"
+          ],
+          "TimeUnit": [
+            "s"
+          ]
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 8979,
+          "n_channels": 48,
+          "duration_s": 359.12,
+          "sampling_rate_hz": 25.0
+        }
+      }
+    },
+    {
+      "relpath": "Pre_RestingState18/nirs/18_Pre_RestingState_1.snirf",
+      "size": 17337996,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "2fb6e999055efaab",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": [
+            "unknown"
+          ],
+          "LengthUnit": [
+            "mm"
+          ],
+          "MeasurementDate": [
+            "2024-02-16"
+          ],
+          "MeasurementTime": [
+            "14:02:17"
+          ],
+          "SubjectID": [
+            "default"
+          ],
+          "TimeUnit": [
+            "s"
+          ]
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 26991,
+          "n_channels": 48,
+          "duration_s": 359.866,
+          "sampling_rate_hz": 75.0
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "relpath": "README.txt",
+      "filename": "README.txt",
+      "type": ".txt",
+      "size": 750,
+      "content": "This subset corresponds to the Pre_Interv_RestingState condition within a structured 30-day yoga intervention study. It contains 26 fNIRS recordings organized across 52 folders, with a total size of 183 MB. Recordings were acquired during the resting-state segment of a standardized experimental protocol, consisting of a 360 s measurement in which participants remained at rest without performing any explicit task. Participant-level metadata are provided in the participants.tsv file, including demographic, anthropometric, clinical, and experimental variables. Spatial configuration and channel localization of prefrontal optodes are described in the optodes_MNI_coordinates.csv file. No stimulus presentation files are included in this condition.",
+      "purpose": "experimental_protocol_or_metadata"
+    }
+  ],
+  "all_files": [
+    "desktop.ini",
+    "optodes_MNI_coordinates.csv",
+    "participants.tsv",
+    "README.txt",
+    "Pre_RestingState10/desktop.ini",
+    "Pre_RestingState12/desktop.ini",
+    "Pre_RestingState13/desktop.ini",
+    "Pre_RestingState14/desktop.ini",
+    "Pre_RestingState18/desktop.ini",
+    "Pre_RestingState19/desktop.ini",
+    "Pre_RestingState20/desktop.ini",
+    "Pre_RestingState21/desktop.ini",
+    "Pre_RestingState23/desktop.ini",
+    "Pre_RestingState24/desktop.ini",
+    "Pre_RestingState25/desktop.ini",
+    "Pre_RestingState26/desktop.ini",
+    "Pre_RestingState27/desktop.ini",
+    "Pre_RestingState28/desktop.ini",
+    "Pre_RestingState29/desktop.ini",
+    "Pre_RestingState3/desktop.ini",
+    "Pre_RestingState32/desktop.ini",
+    "Pre_RestingState33/desktop.ini",
+    "Pre_RestingState34/desktop.ini",
+    "Pre_RestingState36/desktop.ini",
+    "Pre_RestingState37/desktop.ini",
+    "Pre_RestingState38/desktop.ini",
+    "Pre_RestingState39/desktop.ini",
+    "Pre_RestingState4/desktop.ini",
+    "Pre_RestingState5/desktop.ini",
+    "Pre_RestingState6/desktop.ini",
+    "Pre_RestingState10/nirs/10_Pre_RestingState_1.snirf",
+    "Pre_RestingState10/nirs/desktop.ini",
+    "Pre_RestingState12/nirs/12_Pre_RestingState_1.snirf",
+    "Pre_RestingState12/nirs/desktop.ini",
+    "Pre_RestingState13/nirs/13_Pre_RestingState_1.snirf",
+    "Pre_RestingState13/nirs/desktop.ini",
+    "Pre_RestingState14/nirs/14_Pre_RestingState_1.snirf",
+    "Pre_RestingState14/nirs/desktop.ini",
+    "Pre_RestingState18/nirs/18_Pre_RestingState_1.snirf",
+    "Pre_RestingState18/nirs/desktop.ini",
+    "Pre_RestingState19/nirs/19_Pre_RestingState_1.snirf",
+    "Pre_RestingState19/nirs/desktop.ini",
+    "Pre_RestingState20/nirs/20_Pre_RestingState_1.snirf",
+    "Pre_RestingState20/nirs/desktop.ini",
+    "Pre_RestingState21/nirs/21_Pre_RestingState_1.snirf",
+    "Pre_RestingState21/nirs/desktop.ini",
+    "Pre_RestingState23/nirs/23_Pre_RestingState_1.snirf",
+    "Pre_RestingState23/nirs/desktop.ini",
+    "Pre_RestingState24/nirs/24_Pre_RestingState_1.snirf",
+    "Pre_RestingState24/nirs/desktop.ini",
+    "Pre_RestingState25/nirs/25_Pre_RestingState_1.snirf",
+    "Pre_RestingState25/nirs/desktop.ini",
+    "Pre_RestingState26/nirs/26_Pre_RestingState_1.snirf",
+    "Pre_RestingState26/nirs/desktop.ini",
+    "Pre_RestingState27/nirs/27_Pre_RestingState_1.snirf",
+    "Pre_RestingState27/nirs/desktop.ini",
+    "Pre_RestingState28/nirs/28_Pre_RestingState_1.snirf",
+    "Pre_RestingState28/nirs/desktop.ini",
+    "Pre_RestingState29/nirs/29_Pre_RestingState_1.snirf",
+    "Pre_RestingState29/nirs/desktop.ini",
+    "Pre_RestingState3/nirs/03_Pre_RestingState_1.snirf",
+    "Pre_RestingState3/nirs/desktop.ini",
+    "Pre_RestingState32/nirs/32_Pre_RestingState_1.snirf",
+    "Pre_RestingState32/nirs/desktop.ini",
+    "Pre_RestingState33/nirs/33_Pre_RestingState_1.snirf",
+    "Pre_RestingState33/nirs/desktop.ini",
+    "Pre_RestingState34/nirs/34_Pre_RestingState_1.snirf",
+    "Pre_RestingState34/nirs/desktop.ini",
+    "Pre_RestingState36/nirs/36_Pre_RestingState_1.snirf",
+    "Pre_RestingState36/nirs/desktop.ini",
+    "Pre_RestingState37/nirs/37_Pre_RestingState_1.snirf",
+    "Pre_RestingState37/nirs/desktop.ini",
+    "Pre_RestingState38/nirs/38_Pre_RestingState_1.snirf",
+    "Pre_RestingState38/nirs/desktop.ini",
+    "Pre_RestingState39/nirs/39_Pre_RestingState_1.snirf",
+    "Pre_RestingState39/nirs/desktop.ini",
+    "Pre_RestingState4/nirs/04_Pre_RestingState_1.snirf",
+    "Pre_RestingState4/nirs/desktop.ini",
+    "Pre_RestingState5/nirs/05_Pre_RestingState_1.snirf",
+    "Pre_RestingState5/nirs/desktop.ini",
+    "Pre_RestingState6/nirs/06_Pre_RestingState_1.snirf",
+    "Pre_RestingState6/nirs/desktop.ini"
+  ],
+  "trio_found": {
+    "readme.md": false,
+    "dataset_description.json": false,
+    "participants.tsv": true
+  },
+  "structure_analysis": {
+    "directory_structure": {
+      "max_depth": 2,
+      "depth_distribution": {
+        "0": 4,
+        "1": 26,
+        "2": 52
+      },
+      "unique_dir_names": [
+        "Pre_RestingState10",
+        "Pre_RestingState12",
+        "Pre_RestingState13",
+        "Pre_RestingState14",
+        "Pre_RestingState18",
+        "Pre_RestingState19",
+        "Pre_RestingState20",
+        "Pre_RestingState21",
+        "Pre_RestingState23",
+        "Pre_RestingState24",
+        "Pre_RestingState25",
+        "Pre_RestingState26",
+        "Pre_RestingState27",
+        "Pre_RestingState28",
+        "Pre_RestingState29",
+        "Pre_RestingState3",
+        "Pre_RestingState32",
+        "Pre_RestingState33",
+        "Pre_RestingState34",
+        "Pre_RestingState36",
+        "Pre_RestingState37",
+        "Pre_RestingState38",
+        "Pre_RestingState39",
+        "Pre_RestingState4",
+        "Pre_RestingState5",
+        "Pre_RestingState6",
+        "nirs"
+      ],
+      "dir_level_patterns": {
+        "0": [
+          "Pre_RestingState10",
+          "Pre_RestingState12",
+          "Pre_RestingState13",
+          "Pre_RestingState14",
+          "Pre_RestingState18",
+          "Pre_RestingState19",
+          "Pre_RestingState20",
+          "Pre_RestingState21",
+          "Pre_RestingState23",
+          "Pre_RestingState24",
+          "Pre_RestingState25",
+          "Pre_RestingState26",
+          "Pre_RestingState27",
+          "Pre_RestingState28",
+          "Pre_RestingState29",
+          "Pre_RestingState3",
+          "Pre_RestingState32",
+          "Pre_RestingState33",
+          "Pre_RestingState34",
+          "Pre_RestingState36"
+        ],
+        "1": [
+          "nirs"
+        ]
+      },
+      "total_unique_dirs": 27,
+      "structure_template": "custom_2_levels"
+    },
+    "subject_detection": {
+      "candidates": [],
+      "best_candidate": null,
+      "confidence": "none",
+      "total_candidates_evaluated": 0
+    },
+    "duplicate_files": {
+      "desktop.ini": [
+        "desktop.ini",
+        "Pre_RestingState10/desktop.ini",
+        "Pre_RestingState12/desktop.ini",
+        "Pre_RestingState13/desktop.ini",
+        "Pre_RestingState14/desktop.ini",
+        "Pre_RestingState18/desktop.ini",
+        "Pre_RestingState19/desktop.ini",
+        "Pre_RestingState20/desktop.ini",
+        "Pre_RestingState21/desktop.ini",
+        "Pre_RestingState23/desktop.ini",
+        "Pre_RestingState24/desktop.ini",
+        "Pre_RestingState25/desktop.ini",
+        "Pre_RestingState26/desktop.ini",
+        "Pre_RestingState27/desktop.ini",
+        "Pre_RestingState28/desktop.ini",
+        "Pre_RestingState29/desktop.ini",
+        "Pre_RestingState3/desktop.ini",
+        "Pre_RestingState32/desktop.ini",
+        "Pre_RestingState33/desktop.ini",
+        "Pre_RestingState34/desktop.ini",
+        "Pre_RestingState36/desktop.ini",
+        "Pre_RestingState37/desktop.ini",
+        "Pre_RestingState38/desktop.ini",
+        "Pre_RestingState39/desktop.ini",
+        "Pre_RestingState4/desktop.ini",
+        "Pre_RestingState5/desktop.ini",
+        "Pre_RestingState6/desktop.ini",
+        "Pre_RestingState10/nirs/desktop.ini",
+        "Pre_RestingState12/nirs/desktop.ini",
+        "Pre_RestingState13/nirs/desktop.ini",
+        "Pre_RestingState14/nirs/desktop.ini",
+        "Pre_RestingState18/nirs/desktop.ini",
+        "Pre_RestingState19/nirs/desktop.ini",
+        "Pre_RestingState20/nirs/desktop.ini",
+        "Pre_RestingState21/nirs/desktop.ini",
+        "Pre_RestingState23/nirs/desktop.ini",
+        "Pre_RestingState24/nirs/desktop.ini",
+        "Pre_RestingState25/nirs/desktop.ini",
+        "Pre_RestingState26/nirs/desktop.ini",
+        "Pre_RestingState27/nirs/desktop.ini",
+        "Pre_RestingState28/nirs/desktop.ini",
+        "Pre_RestingState29/nirs/desktop.ini",
+        "Pre_RestingState3/nirs/desktop.ini",
+        "Pre_RestingState32/nirs/desktop.ini",
+        "Pre_RestingState33/nirs/desktop.ini",
+        "Pre_RestingState34/nirs/desktop.ini",
+        "Pre_RestingState36/nirs/desktop.ini",
+        "Pre_RestingState37/nirs/desktop.ini",
+        "Pre_RestingState38/nirs/desktop.ini",
+        "Pre_RestingState39/nirs/desktop.ini",
+        "Pre_RestingState4/nirs/desktop.ini",
+        "Pre_RestingState5/nirs/desktop.ini",
+        "Pre_RestingState6/nirs/desktop.ini"
+      ]
+    },
+    "tree_summary_for_llm": {
+      "subject_structure_samples": {
+        "Pre_RestingState10": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState12": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState13": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState14": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState18": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState19": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState20": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState21": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState23": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState24": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState25": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState26": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState27": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState28": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState29": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState3": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState32": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState33": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState34": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState36": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState37": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState38": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState39": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState4": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState5": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_RestingState6": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_RestingState_N.snirf",
+            "desktop.ini"
+          ]
+        }
+      },
+      "total_subjects_detected": 26,
+      "sampled_subjects": 26
+    },
+    "analyzer_confidence": "none"
+  },
+  "filename_analysis": {
+    "python_statistics": {
+      "total_files": 82,
+      "token_frequency": {
+        "desktop": 53,
+        "Pre": 26,
+        "Resting": 26,
+        "State": 26,
+        "1": 26,
+        "optodes": 1,
+        "MNI": 1,
+        "coordinates": 1,
+        "participants": 1,
+        "README": 1,
+        "10": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "28": 1,
+        "29": 1,
+        "03": 1,
+        "32": 1,
+        "33": 1,
+        "34": 1,
+        "36": 1,
+        "37": 1,
+        "38": 1,
+        "39": 1,
+        "04": 1,
+        "05": 1,
+        "06": 1
+      },
+      "prefix_frequency": {
+        "desktop": 53,
+        "optodes": 1,
+        "participants": 1,
+        "README": 1,
+        "10": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "28": 1,
+        "29": 1,
+        "03": 1
+      },
+      "dominant_prefixes": [
+        {
+          "prefix": "desktop",
+          "count": 53,
+          "percentage": 64.6
+        }
+      ],
+      "token_positions": {
+        "0": {
+          "desktop": 53,
+          "optodes": 1,
+          "participants": 1,
+          "README": 1,
+          "10": 1,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "18": 1,
+          "19": 1
+        },
+        "1": {
+          "Pre": 26,
+          "MNI": 1
+        },
+        "2": {
+          "Resting": 26,
+          "coordinates": 1
+        },
+        "3": {
+          "State": 26
+        },
+        "4": {
+          "1": 26
+        }
+      },
+      "insights": [
+        "Single dominant prefix 'desktop' in 64.6% of files",
+        "Most frequent tokens: 'desktop' (53), 'Pre' (26), 'Resting' (26)"
+      ],
+      "unique_token_count": 36,
+      "unique_prefix_count": 30
+    },
+    "llm_payload": {
+      "task": "subject_identification",
+      "statistics": {
+        "total_files": 82,
+        "token_frequency": {
+          "desktop": 53,
+          "Pre": 26,
+          "Resting": 26,
+          "State": 26,
+          "1": 26,
+          "optodes": 1,
+          "MNI": 1,
+          "coordinates": 1,
+          "participants": 1,
+          "README": 1,
+          "10": 1,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "18": 1,
+          "19": 1,
+          "20": 1,
+          "21": 1,
+          "23": 1,
+          "24": 1,
+          "25": 1,
+          "26": 1,
+          "27": 1,
+          "28": 1,
+          "29": 1,
+          "03": 1,
+          "32": 1,
+          "33": 1,
+          "34": 1,
+          "36": 1,
+          "37": 1,
+          "38": 1,
+          "39": 1,
+          "04": 1,
+          "05": 1,
+          "06": 1
+        },
+        "prefix_frequency": {
+          "desktop": 53,
+          "optodes": 1,
+          "participants": 1,
+          "README": 1,
+          "10": 1,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "18": 1,
+          "19": 1,
+          "20": 1,
+          "21": 1,
+          "23": 1,
+          "24": 1,
+          "25": 1,
+          "26": 1,
+          "27": 1,
+          "28": 1,
+          "29": 1,
+          "03": 1
+        },
+        "dominant_prefixes": [
+          {
+            "prefix": "desktop",
+            "count": 53,
+            "percentage": 64.6
+          }
+        ],
+        "token_positions": {
+          "0": {
+            "desktop": 53,
+            "optodes": 1,
+            "participants": 1,
+            "README": 1,
+            "10": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "18": 1,
+            "19": 1
+          },
+          "1": {
+            "Pre": 26,
+            "MNI": 1
+          },
+          "2": {
+            "Resting": 26,
+            "coordinates": 1
+          },
+          "3": {
+            "State": 26
+          },
+          "4": {
+            "1": 26
+          }
+        },
+        "insights": [
+          "Single dominant prefix 'desktop' in 64.6% of files",
+          "Most frequent tokens: 'desktop' (53), 'Pre' (26), 'Resting' (26)"
+        ],
+        "unique_token_count": 36,
+        "unique_prefix_count": 30
+      },
+      "filename_samples": [
+        "03_Pre_RestingState_1.snirf",
+        "04_Pre_RestingState_1.snirf",
+        "05_Pre_RestingState_1.snirf",
+        "06_Pre_RestingState_1.snirf",
+        "10_Pre_RestingState_1.snirf",
+        "12_Pre_RestingState_1.snirf",
+        "13_Pre_RestingState_1.snirf",
+        "14_Pre_RestingState_1.snirf",
+        "18_Pre_RestingState_1.snirf",
+        "19_Pre_RestingState_1.snirf",
+        "20_Pre_RestingState_1.snirf",
+        "21_Pre_RestingState_1.snirf",
+        "23_Pre_RestingState_1.snirf",
+        "24_Pre_RestingState_1.snirf",
+        "25_Pre_RestingState_1.snirf",
+        "26_Pre_RestingState_1.snirf",
+        "27_Pre_RestingState_1.snirf",
+        "28_Pre_RestingState_1.snirf",
+        "29_Pre_RestingState_1.snirf",
+        "32_Pre_RestingState_1.snirf",
+        "33_Pre_RestingState_1.snirf",
+        "34_Pre_RestingState_1.snirf",
+        "36_Pre_RestingState_1.snirf",
+        "37_Pre_RestingState_1.snirf",
+        "38_Pre_RestingState_1.snirf",
+        "39_Pre_RestingState_1.snirf",
+        "README.txt",
+        "desktop.ini",
+        "optodes_MNI_coordinates.csv",
+        "participants.tsv"
+      ],
+      "user_hints": {
+        "n_subjects": 18,
+        "user_text": "This subset corresponds to the Pre_Interv_RestingState condition within a structured 30-day yoga intervention study. It contains 26 fNIRS recordings organized across 52 folders, with a total size of 183 MB. Recordings were acquired during the resting-state segment of a standardized experimental protocol, consisting of a 360 s measurement in which participants remained at rest without performing any explicit task. Participant-level metadata are provided in the participants.tsv file, including demographic, anthropometric, clinical, and experimental variables. Spatial configuration and channel localization of prefrontal optodes are described in the optodes_MNI_coordinates.csv file. No stimulus presentation files are included in this condition. License Creative Commons Attribution 4.0 International (CC-BY)"
+      },
+      "instructions": "Analyze the filename token statistics and samples. Determine how to group files by subject. The 'dominant_prefixes' may indicate subject identifiers. The 'insights' provide observations. User hint 'n_subjects' can help validate your hypothesis."
+    },
+    "confidence": "low",
+    "recommendation": "LOW CONFIDENCE: Found 1 prefix patterns, which may or may not represent subjects. LLM will analyze."
+  },
+  "participant_metadata_evidence": {
+    "explicit_metadata_files": {
+      "found": true,
+      "count": 1,
+      "files": [
+        {
+          "filename": "participants.tsv",
+          "path": "participants.tsv",
+          "extension": ".tsv",
+          "size_bytes": 2077
+        }
+      ],
+      "note": "These files may contain participant demographics"
+    },
+    "dicom_headers": {
+      "found": false
+    },
+    "filename_semantic_patterns": {
+      "found": true,
+      "patterns": {
+        "gender_keywords": [],
+        "age_patterns": [],
+        "group_keywords": [
+          {
+            "keyword": "pt",
+            "filename": "optodes_mni_coordinates.csv"
+          }
+        ]
+      },
+      "note": "Filenames may contain demographic keywords"
+    },
+    "document_demographic_keywords": {
+      "found": true,
+      "documents_with_keywords": 1,
+      "details": [
+        {
+          "document": "README.txt",
+          "found_terms": [
+            {
+              "term": "participants",
+              "context_snippet": "g-state segment of a standardized experimental protocol, consisting of a 360 s measurement in which participants remained at rest without performing any explicit task. participant-level metadata are p"
+            }
+          ]
+        }
+      ],
+      "note": "Documents mention demographic terms"
+    },
+    "balanced_prefix_distribution": {
+      "found": false
+    },
+    "summary": {
+      "total_evidence_types_found": 3,
+      "evidence_types": [
+        "explicit_metadata_files",
+        "filename_semantic_patterns",
+        "document_demographic_keywords"
+      ]
+    }
+  },
+  "user_hints": {
+    "n_subjects": 18,
+    "modality_hint": "nirs",
+    "user_text": "This subset corresponds to the Pre_Interv_RestingState condition within a structured 30-day yoga intervention study. It contains 26 fNIRS recordings organized across 52 folders, with a total size of 183 MB. Recordings were acquired during the resting-state segment of a standardized experimental protocol, consisting of a 360 s measurement in which participants remained at rest without performing any explicit task. Participant-level metadata are provided in the participants.tsv file, including demographic, anthropometric, clinical, and experimental variables. Spatial configuration and channel localization of prefrontal optodes are described in the optodes_MNI_coordinates.csv file. No stimulus presentation files are included in this condition. License Creative Commons Attribution 4.0 International (CC-BY)"
+  },
+  "subject_detection": {
+    "method": "hybrid_analysis",
+    "path_based_count": 0,
+    "path_based_confidence": "none",
+    "filename_based_count": 1,
+    "filename_based_confidence": "low",
+    "final_count": 18,
+    "count_source": "user_provided",
+    "best_pattern": "none"
+  },
+  "document_summary": {
+    "total_documents": 1,
+    "document_types": [
+      ".txt"
+    ],
+    "total_text_length": 750
+  },
+  "sampling_strategy": {
+    "method": "pattern_based",
+    "target_per_ext": 5,
+    "total_patterns_detected": 5,
+    "pattern_summary": {
+      ".ini": {
+        "total_patterns": 1,
+        "total_files": 53,
+        "sampled_files": 5,
+        "patterns": [
+          {
+            "pattern": "desktop.ini",
+            "total_files": 53,
+            "sampled": 5,
+            "example_files": [
+              "desktop.ini",
+              "desktop.ini"
+            ]
+          }
+        ]
+      },
+      ".csv": {
+        "total_patterns": 1,
+        "total_files": 1,
+        "sampled_files": 1,
+        "patterns": [
+          {
+            "pattern": "optodes_MNI_coordinates.csv",
+            "total_files": 1,
+            "sampled": 1,
+            "example_files": [
+              "optodes_MNI_coordinates.csv"
+            ]
+          }
+        ]
+      },
+      ".tsv": {
+        "total_patterns": 1,
+        "total_files": 1,
+        "sampled_files": 1,
+        "patterns": [
+          {
+            "pattern": "participants.tsv",
+            "total_files": 1,
+            "sampled": 1,
+            "example_files": [
+              "participants.tsv"
+            ]
+          }
+        ]
+      },
+      ".txt": {
+        "total_patterns": 1,
+        "total_files": 1,
+        "sampled_files": 1,
+        "patterns": [
+          {
+            "pattern": "README.txt",
+            "total_files": 1,
+            "sampled": 1,
+            "example_files": [
+              "README.txt"
+            ]
+          }
+        ]
+      },
+      ".snirf": {
+        "total_patterns": 1,
+        "total_files": 26,
+        "sampled_files": 5,
+        "patterns": [
+          {
+            "pattern": "N_Pre_RestingState_N.snirf",
+            "total_files": 26,
+            "sampled": 5,
+            "example_files": [
+              "10_Pre_RestingState_1.snirf",
+              "12_Pre_RestingState_1.snirf"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "trio_promoted": {
+    "dataset_description": [],
+    "readme": [
+      "README.txt"
+    ],
+    "participants": [
+      "participants.tsv"
+    ]
+  },
+  "data_source": {
+    "type": "directory",
+    "original_path": "D:\\Edgar\\Asana\\data\\BIDSsource\\INTERVENTION\\Pre_Interv_RestingState",
+    "actual_path": "D:\\Edgar\\Asana\\data\\BIDSsource\\INTERVENTION\\Pre_Interv_RestingState"
+  }
+}

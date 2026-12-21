@@ -5,7 +5,7 @@
   "License": "CC-BY-4.0",
   "Authors": [
     "Goodrick, Michelle",
-    "Lim\u00f3n Cano, Daniel Eduardo",
+    "Limón Cano, Daniel Eduardo",
     "Guevara, Edgar"
   ],
   "ReferencesAndLinks": [
@@ -13,7 +13,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "69461bf88c",
       "CodeURL": "https://github.com/nemarDatasets/nm000763/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -26,13 +26,13 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite Goodrick, Michelle, Lim\u00f3n Cano, Daniel Eduardo, Guevara, Edgar. \"Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes\". https://doi.org/10.5281/zenodo.20560768, and this NEMAR deposit.",
+  "HowToAcknowledge": "Please cite Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. \"Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes\". https://doi.org/10.5281/zenodo.20560768, and this NEMAR deposit.",
   "Funding": [
-    "Consejo Nacional de Humanidades, Ciencias y Tecnolog\u00edas, 20884",
-    "Consejo Nacional de Humanidades, Ciencias y Tecnolog\u00edas, 1241565"
+    "Consejo Nacional de Humanidades, Ciencias y Tecnologías, 20884",
+    "Consejo Nacional de Humanidades, Ciencias y Tecnologías, 1241565"
   ],
-  "Version": "1.0.14",
+  "Version": "1.0.15",
   "EthicsApprovals": [
-    "Research Ethics Committee of the Universidad Aut\u00f3noma de San Luis Potos\u00ed (CEI-UASLP/04\u20132023)"
+    "Research Ethics Committee of the Universidad Autónoma de San Luis Potosí (CEI-UASLP/04–2023)"
   ]
 }

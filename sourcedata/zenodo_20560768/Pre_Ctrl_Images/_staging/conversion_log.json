@@ -1,0 +1,219 @@
+[
+  {
+    "source": "Pre_Image15/nirs/15_CGImagesP2_1.snirf",
+    "destination": "sub-15/nirs/sub-15_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image16/nirs/16_CGImagesP2_1.snirf",
+    "destination": "sub-16/nirs/sub-16_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image2/nirs/02_CGImageP1_1.snirf",
+    "destination": "sub-2/nirs/sub-2_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image22/nirs/22_CGImagesP1_1.snirf",
+    "destination": "sub-22/nirs/sub-22_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image30/nirs/30_CGImagesP1_1.snirf",
+    "destination": "sub-30/nirs/sub-30_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image31/nirs/31_CGImagesP2_1.snirf",
+    "destination": "sub-31/nirs/sub-31_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image41/nirs/41_CGImagesP2_1.snirf",
+    "destination": "sub-41/nirs/sub-41_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image42/nirs/42_CGImagesP1_1.snirf",
+    "destination": "sub-42/nirs/sub-42_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image43/nirs/43_CGImagesP2_1.snirf",
+    "destination": "sub-43/nirs/sub-43_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image44/nirs/44_CGImagesP1_1.snirf",
+    "destination": "sub-44/nirs/sub-44_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image45/nirs/45_CGImagesP1_1.snirf",
+    "destination": "sub-45/nirs/sub-45_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image46/nirs/46_CGImagesP2_1.snirf",
+    "destination": "sub-46/nirs/sub-46_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image47/nirs/47_CGImages_P2_1.snirf",
+    "destination": "sub-47/nirs/sub-47_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image48/nirs/48_CGImagesP2_1.snirf",
+    "destination": "sub-48/nirs/sub-48_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image49/nirs/49_CGImagesP2_1.snirf",
+    "destination": "sub-49/nirs/sub-49_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image50/nirs/50_CGImagesP1_1.snirf",
+    "destination": "sub-50/nirs/sub-50_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image53/nirs/53_CGImagesP1_1.snirf",
+    "destination": "sub-unknown/nirs/sub-unknown_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image54/nirs/54_CGImagenesP1_1.snirf",
+    "destination": "sub-unknown/nirs/sub-unknown_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image55/nirs/55_CGImagesP1_1.snirf",
+    "destination": "sub-unknown/nirs/sub-unknown_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image57/nirs/57_CGImagesP1_1.snirf",
+    "destination": "sub-unknown/nirs/sub-unknown_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image59/nirs/59_CGImagesP2_1.snirf",
+    "destination": "sub-unknown/nirs/sub-unknown_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image61/nirs/61_CGImagesP2_1.snirf",
+    "destination": "sub-unknown/nirs/sub-unknown_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image64/nirs/64_CGImages_1.snirf",
+    "destination": "sub-unknown/nirs/sub-unknown_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image66/nirs/66_CGImagesP2_1.snirf",
+    "destination": "sub-unknown/nirs/sub-unknown_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image67/nirs/67_CGImagesP1_1.snirf",
+    "destination": "sub-unknown/nirs/sub-unknown_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image69/nirs/69_CGImagesP2_1.snirf",
+    "destination": "sub-unknown/nirs/sub-unknown_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image7/nirs/07_CGImagesP1_1.snirf",
+    "destination": "sub-7/nirs/sub-7_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image70/nirs/70_CGImagesP1_1.snirf",
+    "destination": "sub-unknown/nirs/sub-unknown_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image71/nirs/71_CGImagesP1_1.snirf",
+    "destination": "sub-unknown/nirs/sub-unknown_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image73/nirs/73_CGImagesP2_1.snirf",
+    "destination": "sub-unknown/nirs/sub-unknown_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Pre_Image9/nirs/09_CGImagesP2_1.snirf",
+    "destination": "sub-9/nirs/sub-9_task-images_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  }
+]

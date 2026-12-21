@@ -1,0 +1,128 @@
+[
+  {
+    "source": "Post_Ctrl_Breath30/nirs/Post_Control_Breath_30.snirf",
+    "destination": "sub-30/nirs/sub-30_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath41/nirs/Post_Control_Breath_41.snirf",
+    "destination": "sub-41/nirs/sub-41_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath42/nirs/Post_Control_Breath_42.snirf",
+    "destination": "sub-42/nirs/sub-42_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath43/nirs/Post_Control_Breath_43.snirf",
+    "destination": "sub-43/nirs/sub-43_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath44/nirs/Post_Control_Breath_44.snirf",
+    "destination": "sub-44/nirs/sub-44_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath46/nirs/Post_Control_Breath_46.snirf",
+    "destination": "sub-46/nirs/sub-46_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath47/nirs/Post_Control_Breath_47.snirf",
+    "destination": "sub-47/nirs/sub-47_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath48/nirs/Post_Control_Breath_48.snirf",
+    "destination": "sub-48/nirs/sub-48_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath49/nirs/Post_Control_Breath_49.snirf",
+    "destination": "sub-49/nirs/sub-49_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath50/nirs/Post_Control_Breath_50.snirf",
+    "destination": "sub-50/nirs/sub-50_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath59/nirs/Post_Control_Breath_59.snirf",
+    "destination": "sub-59/nirs/sub-59_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath61/nirs/Post_Control_Breath_61.snirf",
+    "destination": "sub-61/nirs/sub-61_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath64/nirs/Post_Control_Breath_64.snirf",
+    "destination": "sub-64/nirs/sub-64_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath66/nirs/Post_Control_Breath_66.snirf",
+    "destination": "sub-66/nirs/sub-66_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath67/nirs/Post_Control_Breath_67.snirf",
+    "destination": "sub-67/nirs/sub-67_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath70/nirs/Post_Control_Breath_70.snirf",
+    "destination": "sub-70/nirs/sub-70_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath71/nirs/Post_Control_Breath_71.snirf",
+    "destination": "sub-71/nirs/sub-71_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  },
+  {
+    "source": "Post_Ctrl_Breath73/nirs/Post_Control_Breath_73.snirf",
+    "destination": "sub-73/nirs/sub-73_task-breathhold_nirs.snirf",
+    "action": "copy",
+    "modality": "nirs",
+    "status": "success"
+  }
+]

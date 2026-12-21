@@ -1,19 +1,6 @@
 # sourcedata of this NEMAR copy
 
-## zenodo_20560768/: the original release, original data archive (auxiliary document/image files removed)
+## zenodo_20560768/: unpacked upstream Zenodo release directories
 
-- Source: zenodo zenodo:20560768, DOI https://doi.org/10.5281/zenodo.20560768, URL https://doi.org/10.5281/zenodo.20560768
-- Title (repository metadata): Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes
-- Retrieved: 2026-11-03T23:02:38Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 17 of 17 original files (1,386,879,796 of 1,386,879,796 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: zenodo_20560768/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 17}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 19 files) are not part of the release and are not included.
-
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: zenodo_20560768/EXCLUDED.tsv.
-- Dates and times: 12 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
+- Source: Zenodo `10.5281/zenodo.20560768` (https://doi.org/10.5281/zenodo.20560768), CC-BY-4.0 (`LICENCE-source.txt`).
+- Files (1070 files total under `sourcedata/`): all 12 upstream task/group/timepoint archives (`Pre_Ctrl_Breath`, `Pre_Ctrl_Images`, `Pre_Ctrl_RestingState`, `Post_Ctrl_Breath`, `Post_Ctrl_Images`, `Post_Ctrl_RestingState`, `Pre_Interv_Breath`, `Pre_Interv_Images`, `Pre_Interv_RestingState`, `Post_Interv_Breath`, `Post_Interv_Images`, `Post_Interv_RestingState`) are unpacked in place under `sourcedata/zenodo_20560768/` with Windows `desktop.ini` debris removed and SNIRF `MeasurementDate` tags coarsened to `YYYY-MM`, alongside `MANIFEST.tsv`, `EXCLUDED.tsv`, and `sourcedata/paper/` (`10.5281_zenodo.20560768.txt`, `LICENSE.txt`).

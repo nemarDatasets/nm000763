@@ -1,0 +1,1463 @@
+{
+  "root": "D:\\Edgar\\Asana\\data\\BIDSsource\\INTERVENTION\\Pre_Interv_Images",
+  "counts_by_ext": {
+    ".ini": 53,
+    ".csv": 2,
+    ".tsv": 1,
+    ".txt": 1,
+    ".snirf": 26
+  },
+  "samples": [
+    {
+      "relpath": "desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "Pre_Image10/desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "Pre_Image12/desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "Pre_Image13/desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "Pre_Image14/desktop.ini",
+      "size": 246,
+      "suffix": ".ini",
+      "kind": "other",
+      "sha1_head": "3fa052fe4e554cf1"
+    },
+    {
+      "relpath": "IAPS_Presentation_Order_Categories_Grp1_2.csv",
+      "size": 13821,
+      "suffix": ".csv",
+      "kind": "table",
+      "sha1_head": "cb7a96fbf2207c58",
+      "table_head": {
+        "rows": [
+          [
+            "Group",
+            "Order",
+            "PowerPoint Slide",
+            "Final Category",
+            "IAPS Number",
+            "IAPS Description",
+            "Valence Mean",
+            "Valence SD",
+            "Arousal Mean",
+            "Arousal SD",
+            "Slide Number",
+            "ImageStiumuli",
+            "Time Stamp (minutes)",
+            "Letter on Keyboard",
+            "Seconds",
+            "",
+            "Group",
+            "Order",
+            "PowerPoint Slide",
+            "Final Category",
+            "IAPS Number",
+            "IAPS Description",
+            "Valence Mean",
+            "Valence SD",
+            "Arousal Mean",
+            "Arousal SD",
+            "Slide Number",
+            "ImageStiumuli",
+            "Time Stamp (minutes)",
+            "Letter on Keyboard",
+            "Seconds"
+          ],
+          [
+            "1",
+            "1",
+            "2",
+            "Positive",
+            "1340",
+            "Women",
+            "7",
+            "2",
+            "5",
+            "2",
+            "2",
+            "Positive",
+            "0,06",
+            "P",
+            "6",
+            "",
+            "2",
+            "1",
+            "2",
+            "Positive",
+            "5991",
+            "Sky",
+            "7",
+            "2",
+            "4",
+            "2",
+            "2",
+            "Positive",
+            "0,06",
+            "P",
+            "6"
+          ],
+          [
+            "1",
+            "2",
+            "4",
+            "Neutral",
+            "2830",
+            "Woman",
+            "5",
+            "2",
+            "4",
+            "2",
+            "4",
+            "Neutral",
+            "0,10",
+            "K",
+            "10",
+            "",
+            "2",
+            "2",
+            "4",
+            "Neutral",
+            "7205",
+            "Scarves",
+            "6",
+            "1",
+            "3",
+            "2",
+            "4",
+            "Neutral",
+            "0,10",
+            "K",
+            "10"
+          ],
+          [
+            "1",
+            "3",
+            "6",
+            "Negative",
+            "1019",
+            "Snake",
+            "4",
+            "2",
+            "6",
+            "2",
+            "6",
+            "Negative",
+            "0,15",
+            "N",
+            "15",
+            "",
+            "2",
+            "3",
+            "6",
+            "Negative",
+            "9921",
+            "Fire",
+            "2",
+            "1",
+            "7",
+            "2",
+            "6",
+            "Negative",
+            "0,15",
+            "N",
+            "15"
+          ],
+          [
+            "1",
+            "4",
+            "8",
+            "Positive",
+            "1463",
+            "Kittens",
+            "7",
+            "2",
+            "5",
+            "2",
+            "8",
+            "Positive",
+            "0,21",
+            "P",
+            "21",
+            "",
+            "2",
+            "4",
+            "8",
+            "Positive",
+            "8600",
+            "Mascot",
+            "6",
+            "2",
+            "4",
+            "2",
+            "8",
+            "Positive",
+            "0,21",
+            "P",
+            "21"
+          ],
+          [
+            "1",
+            "5",
+            "10",
+            "Neutral",
+            "2850",
+            "Tourist",
+            "5",
+            "1",
+            "3",
+            "2",
+            "10",
+            "Neutral",
+            "0,28",
+            "K",
+            "28",
+            "",
+            "2",
+            "5",
+            "10",
+            "Neutral",
+            "7110",
+            "Hammer",
+            "5",
+            "1",
+            "2",
+            "2",
+            "10",
+            "Neutral",
+            "0,28",
+            "K",
+            "28"
+          ]
+        ]
+      }
+    },
+    {
+      "relpath": "optodes_MNI_coordinates.csv",
+      "size": 1675,
+      "suffix": ".csv",
+      "kind": "table",
+      "sha1_head": "1ed6c345bfdda856",
+      "table_head": {
+        "rows": [
+          [
+            "",
+            "",
+            "",
+            "MNI coordinates",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Channels",
+            "Source",
+            "Detector",
+            "X",
+            "Y",
+            "Z",
+            "label name",
+            "Brain Region Full Name"
+          ],
+          [
+            "1",
+            "1",
+            "1",
+            "63",
+            "24",
+            "17",
+            "Frontal_Inf_Tri_R",
+            "Right Inferior Frontal Gyrus, Triangular Part"
+          ],
+          [
+            "2",
+            "1",
+            "2",
+            "48",
+            "41",
+            "14",
+            "Frontal_Inf_Tri_R",
+            "Right Inferior Frontal Gyrus, Triangular Part"
+          ],
+          [
+            "3",
+            "2",
+            "2",
+            "20",
+            "56",
+            "14",
+            "Frontal_Sup_Medial_R",
+            "Right Superior Medial Frontal Gyrus,"
+          ],
+          [
+            "4",
+            "2",
+            "4",
+            "8",
+            "50",
+            "24",
+            "Frontal_Sup_Medial_R",
+            "Right Superior Medial Frontal Gyrus,"
+          ]
+        ]
+      }
+    },
+    {
+      "relpath": "participants.tsv",
+      "size": 2077,
+      "suffix": ".tsv",
+      "kind": "user_trio",
+      "sha1_head": "189c163699000f1a"
+    },
+    {
+      "relpath": "README.txt",
+      "size": 585,
+      "suffix": ".txt",
+      "kind": "text_doc",
+      "sha1_head": "713ee117d5e31869",
+      "has_full_content": true,
+      "content_length": 585
+    },
+    {
+      "relpath": "Pre_Image27/nirs/27_Pre_ImageP2_1.snirf",
+      "size": 26088744,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "6b09b9746e67b509",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": "unknown",
+          "LengthUnit": "mm",
+          "MeasurementDate": "2024-02-21",
+          "MeasurementTime": "17:02:30",
+          "SubjectID": "default",
+          "TimeUnit": "s"
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 41771,
+          "n_channels": 48,
+          "duration_s": 556.932,
+          "sampling_rate_hz": 75.0
+        }
+      }
+    },
+    {
+      "relpath": "Pre_Image10/nirs/10_Pre_ImagesP1_1.snirf",
+      "size": 25755176,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "059ebece5899173e",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": "unknown",
+          "LengthUnit": "mm",
+          "MeasurementDate": "2024-02-16",
+          "MeasurementTime": "14:02:14",
+          "SubjectID": "default",
+          "TimeUnit": "s"
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 41284,
+          "n_channels": 48,
+          "duration_s": 550.439,
+          "sampling_rate_hz": 75.0
+        }
+      }
+    },
+    {
+      "relpath": "Pre_Image12/nirs/12_Pre_ImagesP2_1.snirf",
+      "size": 25887776,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "56c79586c17fd52d",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": "unknown",
+          "LengthUnit": "mm",
+          "MeasurementDate": "2024-02-22",
+          "MeasurementTime": "14:02:53",
+          "SubjectID": "default",
+          "TimeUnit": "s"
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 41505,
+          "n_channels": 48,
+          "duration_s": 553.385,
+          "sampling_rate_hz": 75.0
+        }
+      }
+    },
+    {
+      "relpath": "Pre_Image13/nirs/13_Pre_ImagesP1_1.snirf",
+      "size": 26008944,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "89d072760e93eb42",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": "unknown",
+          "LengthUnit": "mm",
+          "MeasurementDate": "2024-02-16",
+          "MeasurementTime": "13:02:30",
+          "SubjectID": "default",
+          "TimeUnit": "s"
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 41638,
+          "n_channels": 48,
+          "duration_s": 555.159,
+          "sampling_rate_hz": 75.0
+        }
+      }
+    },
+    {
+      "relpath": "Pre_Image14/nirs/14_Pre_ImagesP1_1.snirf",
+      "size": 25801376,
+      "suffix": ".snirf",
+      "kind": "nirs",
+      "sha1_head": "78fccd78d9c95fc9",
+      "header_info": {
+        "metaDataTags": {
+          "FrequencyUnit": "unknown",
+          "LengthUnit": "mm",
+          "MeasurementDate": "2024-02-20",
+          "MeasurementTime": "12:02:45",
+          "SubjectID": "default",
+          "TimeUnit": "s"
+        },
+        "probe": {
+          "wavelengths_nm": [
+            757.0,
+            843.0
+          ],
+          "n_sources": 10,
+          "n_detectors": 8
+        },
+        "data": {
+          "n_samples": 41361,
+          "n_channels": 48,
+          "duration_s": 551.465,
+          "sampling_rate_hz": 75.0
+        }
+      }
+    }
+  ],
+  "documents": [
+    {
+      "relpath": "README.txt",
+      "filename": "README.txt",
+      "type": ".txt",
+      "size": 585,
+      "content": "This subset corresponds to the Pre_Interv_Images condition, representing affective image viewing prior to the intervention period. It contains 26 fNIRS recordings organized across 52 folders, totaling 563 MB. Two different presentation sequences were used to control for habituation effects; the assigned sequence for each participant is specified in the participants.tsv file. Detailed stimulus timing, order, and category labels are provided in the IAPS_Presentation_Order_Categories_Grp1_2.csv file. Spatial channel localization is supported by the optodes_MNI_coordinates.csv file.",
+      "purpose": "experimental_protocol_or_metadata"
+    }
+  ],
+  "all_files": [
+    "desktop.ini",
+    "IAPS_Presentation_Order_Categories_Grp1_2.csv",
+    "optodes_MNI_coordinates.csv",
+    "participants.tsv",
+    "README.txt",
+    "Pre_Image10/desktop.ini",
+    "Pre_Image12/desktop.ini",
+    "Pre_Image13/desktop.ini",
+    "Pre_Image14/desktop.ini",
+    "Pre_Image18/desktop.ini",
+    "Pre_Image19/desktop.ini",
+    "Pre_Image20/desktop.ini",
+    "Pre_Image21/desktop.ini",
+    "Pre_Image23/desktop.ini",
+    "Pre_Image24/desktop.ini",
+    "Pre_Image25/desktop.ini",
+    "Pre_Image26/desktop.ini",
+    "Pre_Image27/desktop.ini",
+    "Pre_Image28/desktop.ini",
+    "Pre_Image29/desktop.ini",
+    "Pre_Image3/desktop.ini",
+    "Pre_Image32/desktop.ini",
+    "Pre_Image33/desktop.ini",
+    "Pre_Image34/desktop.ini",
+    "Pre_Image36/desktop.ini",
+    "Pre_Image37/desktop.ini",
+    "Pre_Image38/desktop.ini",
+    "Pre_Image39/desktop.ini",
+    "Pre_Image4/desktop.ini",
+    "Pre_Image5/desktop.ini",
+    "Pre_Image6/desktop.ini",
+    "Pre_Image10/nirs/10_Pre_ImagesP1_1.snirf",
+    "Pre_Image10/nirs/desktop.ini",
+    "Pre_Image12/nirs/12_Pre_ImagesP2_1.snirf",
+    "Pre_Image12/nirs/desktop.ini",
+    "Pre_Image13/nirs/13_Pre_ImagesP1_1.snirf",
+    "Pre_Image13/nirs/desktop.ini",
+    "Pre_Image14/nirs/14_Pre_ImagesP1_1.snirf",
+    "Pre_Image14/nirs/desktop.ini",
+    "Pre_Image18/nirs/18_Pre_ImagesP1_1.snirf",
+    "Pre_Image18/nirs/desktop.ini",
+    "Pre_Image19/nirs/19_Pre_ImagesP1_1.snirf",
+    "Pre_Image19/nirs/desktop.ini",
+    "Pre_Image20/nirs/20_Pre_ImagesP2_1.snirf",
+    "Pre_Image20/nirs/desktop.ini",
+    "Pre_Image21/nirs/21_Pre_ImagesP2_1.snirf",
+    "Pre_Image21/nirs/desktop.ini",
+    "Pre_Image23/nirs/23_Pre_ImagesP2_1.snirf",
+    "Pre_Image23/nirs/desktop.ini",
+    "Pre_Image24/nirs/24_Pre_ImagesP1_1.snirf",
+    "Pre_Image24/nirs/desktop.ini",
+    "Pre_Image25/nirs/25_Pre_ImagesP2_1.snirf",
+    "Pre_Image25/nirs/desktop.ini",
+    "Pre_Image26/nirs/26_Pre_ImagesP1_1.snirf",
+    "Pre_Image26/nirs/desktop.ini",
+    "Pre_Image27/nirs/27_Pre_ImageP2_1.snirf",
+    "Pre_Image27/nirs/desktop.ini",
+    "Pre_Image28/nirs/28_Pre_ImagesP1_1.snirf",
+    "Pre_Image28/nirs/desktop.ini",
+    "Pre_Image29/nirs/29_Pre_ImagesP2_1.snirf",
+    "Pre_Image29/nirs/desktop.ini",
+    "Pre_Image3/nirs/03_Pre_ImagesP2_1.snirf",
+    "Pre_Image3/nirs/desktop.ini",
+    "Pre_Image32/nirs/32_Pre_ImagesP1_1.snirf",
+    "Pre_Image32/nirs/desktop.ini",
+    "Pre_Image33/nirs/33_Pre_ImagesP2_1.snirf",
+    "Pre_Image33/nirs/desktop.ini",
+    "Pre_Image34/nirs/34_Pre_ImagesP1_1.snirf",
+    "Pre_Image34/nirs/desktop.ini",
+    "Pre_Image36/nirs/36_Pre_ImagesP2_1.snirf",
+    "Pre_Image36/nirs/desktop.ini",
+    "Pre_Image37/nirs/37_Pre_ImagesP1_1.snirf",
+    "Pre_Image37/nirs/desktop.ini",
+    "Pre_Image38/nirs/38_Pre_ImagesP2_1.snirf",
+    "Pre_Image38/nirs/desktop.ini",
+    "Pre_Image39/nirs/39_Pre_ImagesP2_1.snirf",
+    "Pre_Image39/nirs/desktop.ini",
+    "Pre_Image4/nirs/04_Pre_ImagesP2_1.snirf",
+    "Pre_Image4/nirs/desktop.ini",
+    "Pre_Image5/nirs/05_Pre_ImagesP2_1.snirf",
+    "Pre_Image5/nirs/desktop.ini",
+    "Pre_Image6/nirs/06_Pre_ImagesP1_1.snirf",
+    "Pre_Image6/nirs/desktop.ini"
+  ],
+  "trio_found": {
+    "readme.md": false,
+    "participants.tsv": true,
+    "dataset_description.json": false
+  },
+  "structure_analysis": {
+    "directory_structure": {
+      "max_depth": 2,
+      "depth_distribution": {
+        "0": 5,
+        "1": 26,
+        "2": 52
+      },
+      "unique_dir_names": [
+        "Pre_Image10",
+        "Pre_Image12",
+        "Pre_Image13",
+        "Pre_Image14",
+        "Pre_Image18",
+        "Pre_Image19",
+        "Pre_Image20",
+        "Pre_Image21",
+        "Pre_Image23",
+        "Pre_Image24",
+        "Pre_Image25",
+        "Pre_Image26",
+        "Pre_Image27",
+        "Pre_Image28",
+        "Pre_Image29",
+        "Pre_Image3",
+        "Pre_Image32",
+        "Pre_Image33",
+        "Pre_Image34",
+        "Pre_Image36",
+        "Pre_Image37",
+        "Pre_Image38",
+        "Pre_Image39",
+        "Pre_Image4",
+        "Pre_Image5",
+        "Pre_Image6",
+        "nirs"
+      ],
+      "dir_level_patterns": {
+        "0": [
+          "Pre_Image10",
+          "Pre_Image12",
+          "Pre_Image13",
+          "Pre_Image14",
+          "Pre_Image18",
+          "Pre_Image19",
+          "Pre_Image20",
+          "Pre_Image21",
+          "Pre_Image23",
+          "Pre_Image24",
+          "Pre_Image25",
+          "Pre_Image26",
+          "Pre_Image27",
+          "Pre_Image28",
+          "Pre_Image29",
+          "Pre_Image3",
+          "Pre_Image32",
+          "Pre_Image33",
+          "Pre_Image34",
+          "Pre_Image36"
+        ],
+        "1": [
+          "nirs"
+        ]
+      },
+      "total_unique_dirs": 27,
+      "structure_template": "custom_2_levels"
+    },
+    "subject_detection": {
+      "candidates": [],
+      "best_candidate": null,
+      "confidence": "none",
+      "total_candidates_evaluated": 0
+    },
+    "duplicate_files": {
+      "desktop.ini": [
+        "desktop.ini",
+        "Pre_Image10/desktop.ini",
+        "Pre_Image12/desktop.ini",
+        "Pre_Image13/desktop.ini",
+        "Pre_Image14/desktop.ini",
+        "Pre_Image18/desktop.ini",
+        "Pre_Image19/desktop.ini",
+        "Pre_Image20/desktop.ini",
+        "Pre_Image21/desktop.ini",
+        "Pre_Image23/desktop.ini",
+        "Pre_Image24/desktop.ini",
+        "Pre_Image25/desktop.ini",
+        "Pre_Image26/desktop.ini",
+        "Pre_Image27/desktop.ini",
+        "Pre_Image28/desktop.ini",
+        "Pre_Image29/desktop.ini",
+        "Pre_Image3/desktop.ini",
+        "Pre_Image32/desktop.ini",
+        "Pre_Image33/desktop.ini",
+        "Pre_Image34/desktop.ini",
+        "Pre_Image36/desktop.ini",
+        "Pre_Image37/desktop.ini",
+        "Pre_Image38/desktop.ini",
+        "Pre_Image39/desktop.ini",
+        "Pre_Image4/desktop.ini",
+        "Pre_Image5/desktop.ini",
+        "Pre_Image6/desktop.ini",
+        "Pre_Image10/nirs/desktop.ini",
+        "Pre_Image12/nirs/desktop.ini",
+        "Pre_Image13/nirs/desktop.ini",
+        "Pre_Image14/nirs/desktop.ini",
+        "Pre_Image18/nirs/desktop.ini",
+        "Pre_Image19/nirs/desktop.ini",
+        "Pre_Image20/nirs/desktop.ini",
+        "Pre_Image21/nirs/desktop.ini",
+        "Pre_Image23/nirs/desktop.ini",
+        "Pre_Image24/nirs/desktop.ini",
+        "Pre_Image25/nirs/desktop.ini",
+        "Pre_Image26/nirs/desktop.ini",
+        "Pre_Image27/nirs/desktop.ini",
+        "Pre_Image28/nirs/desktop.ini",
+        "Pre_Image29/nirs/desktop.ini",
+        "Pre_Image3/nirs/desktop.ini",
+        "Pre_Image32/nirs/desktop.ini",
+        "Pre_Image33/nirs/desktop.ini",
+        "Pre_Image34/nirs/desktop.ini",
+        "Pre_Image36/nirs/desktop.ini",
+        "Pre_Image37/nirs/desktop.ini",
+        "Pre_Image38/nirs/desktop.ini",
+        "Pre_Image39/nirs/desktop.ini",
+        "Pre_Image4/nirs/desktop.ini",
+        "Pre_Image5/nirs/desktop.ini",
+        "Pre_Image6/nirs/desktop.ini"
+      ]
+    },
+    "tree_summary_for_llm": {
+      "subject_structure_samples": {
+        "Pre_Image10": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image12": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image13": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image14": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image18": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image19": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image20": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image21": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image23": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image24": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image25": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image26": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image27": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagePN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image28": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image29": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image3": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image32": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image33": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image34": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image36": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image37": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image38": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image39": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image4": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image5": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        },
+        "Pre_Image6": {
+          "root": [
+            "desktop.ini"
+          ],
+          "nirs": [
+            "N_Pre_ImagesPN_N.snirf",
+            "desktop.ini"
+          ]
+        }
+      },
+      "total_subjects_detected": 26,
+      "sampled_subjects": 26
+    },
+    "analyzer_confidence": "none"
+  },
+  "filename_analysis": {
+    "python_statistics": {
+      "total_files": 83,
+      "token_frequency": {
+        "desktop": 53,
+        "1": 39,
+        "Pre": 26,
+        "P": 26,
+        "Images": 25,
+        "2": 15,
+        "IAPS": 1,
+        "Presentation": 1,
+        "Order": 1,
+        "Categories": 1,
+        "Grp": 1,
+        "optodes": 1,
+        "MNI": 1,
+        "coordinates": 1,
+        "participants": 1,
+        "README": 1,
+        "10": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "Image": 1,
+        "28": 1,
+        "29": 1,
+        "03": 1,
+        "32": 1,
+        "33": 1,
+        "34": 1,
+        "36": 1,
+        "37": 1,
+        "38": 1,
+        "39": 1,
+        "04": 1,
+        "05": 1,
+        "06": 1
+      },
+      "prefix_frequency": {
+        "desktop": 53,
+        "IAPS": 1,
+        "optodes": 1,
+        "participants": 1,
+        "README": 1,
+        "10": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "27": 1,
+        "28": 1,
+        "29": 1
+      },
+      "dominant_prefixes": [
+        {
+          "prefix": "desktop",
+          "count": 53,
+          "percentage": 63.9
+        }
+      ],
+      "token_positions": {
+        "0": {
+          "desktop": 53,
+          "IAPS": 1,
+          "optodes": 1,
+          "participants": 1,
+          "README": 1,
+          "10": 1,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "18": 1
+        },
+        "1": {
+          "Pre": 26,
+          "Presentation": 1,
+          "MNI": 1
+        },
+        "2": {
+          "Images": 25,
+          "Order": 1,
+          "coordinates": 1,
+          "Image": 1
+        },
+        "3": {
+          "P": 26,
+          "Categories": 1
+        },
+        "4": {
+          "2": 14,
+          "1": 12,
+          "Grp": 1
+        },
+        "5": {
+          "1": 27
+        },
+        "6": {
+          "2": 1
+        }
+      },
+      "insights": [
+        "Single dominant prefix 'desktop' in 63.9% of files",
+        "Most frequent tokens: 'desktop' (53), '1' (39), 'Pre' (26)"
+      ],
+      "unique_token_count": 43,
+      "unique_prefix_count": 31
+    },
+    "llm_payload": {
+      "task": "subject_identification",
+      "statistics": {
+        "total_files": 83,
+        "token_frequency": {
+          "desktop": 53,
+          "1": 39,
+          "Pre": 26,
+          "P": 26,
+          "Images": 25,
+          "2": 15,
+          "IAPS": 1,
+          "Presentation": 1,
+          "Order": 1,
+          "Categories": 1,
+          "Grp": 1,
+          "optodes": 1,
+          "MNI": 1,
+          "coordinates": 1,
+          "participants": 1,
+          "README": 1,
+          "10": 1,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "18": 1,
+          "19": 1,
+          "20": 1,
+          "21": 1,
+          "23": 1,
+          "24": 1,
+          "25": 1,
+          "26": 1,
+          "27": 1,
+          "Image": 1,
+          "28": 1,
+          "29": 1,
+          "03": 1,
+          "32": 1,
+          "33": 1,
+          "34": 1,
+          "36": 1,
+          "37": 1,
+          "38": 1,
+          "39": 1,
+          "04": 1,
+          "05": 1,
+          "06": 1
+        },
+        "prefix_frequency": {
+          "desktop": 53,
+          "IAPS": 1,
+          "optodes": 1,
+          "participants": 1,
+          "README": 1,
+          "10": 1,
+          "12": 1,
+          "13": 1,
+          "14": 1,
+          "18": 1,
+          "19": 1,
+          "20": 1,
+          "21": 1,
+          "23": 1,
+          "24": 1,
+          "25": 1,
+          "26": 1,
+          "27": 1,
+          "28": 1,
+          "29": 1
+        },
+        "dominant_prefixes": [
+          {
+            "prefix": "desktop",
+            "count": 53,
+            "percentage": 63.9
+          }
+        ],
+        "token_positions": {
+          "0": {
+            "desktop": 53,
+            "IAPS": 1,
+            "optodes": 1,
+            "participants": 1,
+            "README": 1,
+            "10": 1,
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "18": 1
+          },
+          "1": {
+            "Pre": 26,
+            "Presentation": 1,
+            "MNI": 1
+          },
+          "2": {
+            "Images": 25,
+            "Order": 1,
+            "coordinates": 1,
+            "Image": 1
+          },
+          "3": {
+            "P": 26,
+            "Categories": 1
+          },
+          "4": {
+            "2": 14,
+            "1": 12,
+            "Grp": 1
+          },
+          "5": {
+            "1": 27
+          },
+          "6": {
+            "2": 1
+          }
+        },
+        "insights": [
+          "Single dominant prefix 'desktop' in 63.9% of files",
+          "Most frequent tokens: 'desktop' (53), '1' (39), 'Pre' (26)"
+        ],
+        "unique_token_count": 43,
+        "unique_prefix_count": 31
+      },
+      "filename_samples": [
+        "03_Pre_ImagesP2_1.snirf",
+        "04_Pre_ImagesP2_1.snirf",
+        "05_Pre_ImagesP2_1.snirf",
+        "06_Pre_ImagesP1_1.snirf",
+        "10_Pre_ImagesP1_1.snirf",
+        "12_Pre_ImagesP2_1.snirf",
+        "13_Pre_ImagesP1_1.snirf",
+        "14_Pre_ImagesP1_1.snirf",
+        "18_Pre_ImagesP1_1.snirf",
+        "19_Pre_ImagesP1_1.snirf",
+        "20_Pre_ImagesP2_1.snirf",
+        "21_Pre_ImagesP2_1.snirf",
+        "23_Pre_ImagesP2_1.snirf",
+        "24_Pre_ImagesP1_1.snirf",
+        "25_Pre_ImagesP2_1.snirf",
+        "26_Pre_ImagesP1_1.snirf",
+        "27_Pre_ImageP2_1.snirf",
+        "28_Pre_ImagesP1_1.snirf",
+        "29_Pre_ImagesP2_1.snirf",
+        "32_Pre_ImagesP1_1.snirf",
+        "33_Pre_ImagesP2_1.snirf",
+        "34_Pre_ImagesP1_1.snirf",
+        "36_Pre_ImagesP2_1.snirf",
+        "37_Pre_ImagesP1_1.snirf",
+        "38_Pre_ImagesP2_1.snirf",
+        "39_Pre_ImagesP2_1.snirf",
+        "IAPS_Presentation_Order_Categories_Grp1_2.csv",
+        "README.txt",
+        "desktop.ini",
+        "optodes_MNI_coordinates.csv"
+      ],
+      "user_hints": {
+        "n_subjects": 18,
+        "user_text": "This subset corresponds to the Pre_Interv_Images condition, representing affective image viewing prior to the intervention period. It contains 26 fNIRS recordings organized across 52 folders, totaling 563 MB. Two different presentation sequences were used to control for habituation effects; the assigned sequence for each participant is specified in the participants.tsv file. Detailed stimulus timing, order, and category labels are provided in the IAPS_Presentation_Order_Categories_Grp1_2.csv file. Spatial channel localization is supported by the optodes_MNI_coordinates.csv file. License Creative Commons Attribution 4.0 International (CC-BY)"
+      },
+      "instructions": "Analyze the filename token statistics and samples. Determine how to group files by subject. The 'dominant_prefixes' may indicate subject identifiers. The 'insights' provide observations. User hint 'n_subjects' can help validate your hypothesis."
+    },
+    "confidence": "low",
+    "recommendation": "LOW CONFIDENCE: Found 1 prefix patterns, which may or may not represent subjects. LLM will analyze."
+  },
+  "participant_metadata_evidence": {
+    "explicit_metadata_files": {
+      "found": true,
+      "count": 1,
+      "files": [
+        {
+          "filename": "participants.tsv",
+          "path": "participants.tsv",
+          "extension": ".tsv",
+          "size_bytes": 2077
+        }
+      ],
+      "note": "These files may contain participant demographics"
+    },
+    "dicom_headers": {
+      "found": false
+    },
+    "filename_semantic_patterns": {
+      "found": true,
+      "patterns": {
+        "gender_keywords": [],
+        "age_patterns": [],
+        "group_keywords": [
+          {
+            "keyword": "pt",
+            "filename": "optodes_mni_coordinates.csv"
+          }
+        ]
+      },
+      "note": "Filenames may contain demographic keywords"
+    },
+    "document_demographic_keywords": {
+      "found": true,
+      "documents_with_keywords": 1,
+      "details": [
+        {
+          "document": "README.txt",
+          "found_terms": [
+            {
+              "term": "age",
+              "context_snippet": "this subset corresponds to the pre_interv_images condition, representing affective image viewing prior to the intervention period. it contains 2"
+            },
+            {
+              "term": "control",
+              "context_snippet": "ngs organized across 52 folders, totaling 563 mb. two different presentation sequences were used to control for habituation effects; the assigned sequence for each participant is specified in the part"
+            },
+            {
+              "term": "participants",
+              "context_snippet": "to control for habituation effects; the assigned sequence for each participant is specified in the participants.tsv file. detailed stimulus timing, order, and category labels are provided in the iaps"
+            }
+          ]
+        }
+      ],
+      "note": "Documents mention demographic terms"
+    },
+    "balanced_prefix_distribution": {
+      "found": false
+    },
+    "summary": {
+      "total_evidence_types_found": 3,
+      "evidence_types": [
+        "explicit_metadata_files",
+        "filename_semantic_patterns",
+        "document_demographic_keywords"
+      ]
+    }
+  },
+  "user_hints": {
+    "n_subjects": 18,
+    "modality_hint": "nirs",
+    "user_text": "This subset corresponds to the Pre_Interv_Images condition, representing affective image viewing prior to the intervention period. It contains 26 fNIRS recordings organized across 52 folders, totaling 563 MB. Two different presentation sequences were used to control for habituation effects; the assigned sequence for each participant is specified in the participants.tsv file. Detailed stimulus timing, order, and category labels are provided in the IAPS_Presentation_Order_Categories_Grp1_2.csv file. Spatial channel localization is supported by the optodes_MNI_coordinates.csv file. License Creative Commons Attribution 4.0 International (CC-BY)"
+  },
+  "subject_detection": {
+    "method": "hybrid_analysis",
+    "path_based_count": 0,
+    "path_based_confidence": "none",
+    "filename_based_count": 1,
+    "filename_based_confidence": "low",
+    "final_count": 18,
+    "count_source": "user_provided",
+    "best_pattern": "none"
+  },
+  "document_summary": {
+    "total_documents": 1,
+    "document_types": [
+      ".txt"
+    ],
+    "total_text_length": 585
+  },
+  "sampling_strategy": {
+    "method": "pattern_based",
+    "target_per_ext": 5,
+    "total_patterns_detected": 7,
+    "pattern_summary": {
+      ".ini": {
+        "total_patterns": 1,
+        "total_files": 53,
+        "sampled_files": 5,
+        "patterns": [
+          {
+            "pattern": "desktop.ini",
+            "total_files": 53,
+            "sampled": 5,
+            "example_files": [
+              "desktop.ini",
+              "desktop.ini"
+            ]
+          }
+        ]
+      },
+      ".csv": {
+        "total_patterns": 2,
+        "total_files": 2,
+        "sampled_files": 2,
+        "patterns": [
+          {
+            "pattern": "IAPS_Presentation_Order_Categories_GrpN_N.csv",
+            "total_files": 1,
+            "sampled": 1,
+            "example_files": [
+              "IAPS_Presentation_Order_Categories_Grp1_2.csv"
+            ]
+          },
+          {
+            "pattern": "optodes_MNI_coordinates.csv",
+            "total_files": 1,
+            "sampled": 1,
+            "example_files": [
+              "optodes_MNI_coordinates.csv"
+            ]
+          }
+        ]
+      },
+      ".tsv": {
+        "total_patterns": 1,
+        "total_files": 1,
+        "sampled_files": 1,
+        "patterns": [
+          {
+            "pattern": "participants.tsv",
+            "total_files": 1,
+            "sampled": 1,
+            "example_files": [
+              "participants.tsv"
+            ]
+          }
+        ]
+      },
+      ".txt": {
+        "total_patterns": 1,
+        "total_files": 1,
+        "sampled_files": 1,
+        "patterns": [
+          {
+            "pattern": "README.txt",
+            "total_files": 1,
+            "sampled": 1,
+            "example_files": [
+              "README.txt"
+            ]
+          }
+        ]
+      },
+      ".snirf": {
+        "total_patterns": 2,
+        "total_files": 26,
+        "sampled_files": 5,
+        "patterns": [
+          {
+            "pattern": "N_Pre_ImagePN_N.snirf",
+            "total_files": 1,
+            "sampled": 1,
+            "example_files": [
+              "27_Pre_ImageP2_1.snirf"
+            ]
+          },
+          {
+            "pattern": "N_Pre_ImagesPN_N.snirf",
+            "total_files": 25,
+            "sampled": 4,
+            "example_files": [
+              "10_Pre_ImagesP1_1.snirf",
+              "12_Pre_ImagesP2_1.snirf"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "trio_promoted": {
+    "dataset_description": [],
+    "readme": [
+      "README.txt"
+    ],
+    "participants": [
+      "participants.tsv"
+    ]
+  },
+  "data_source": {
+    "type": "directory",
+    "original_path": "D:\\Edgar\\Asana\\data\\BIDSsource\\INTERVENTION\\Pre_Interv_Images",
+    "actual_path": "D:\\Edgar\\Asana\\data\\BIDSsource\\INTERVENTION\\Pre_Interv_Images"
+  }
+}
