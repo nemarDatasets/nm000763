@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 57 healthy adults (26 in a yoga intervention group, 31 controls) collected before and after a 30-day yoga intervention. Recordings cover resting state, affective image viewing (IAPS) and breath-hold tasks. The data accompany a multimodal assessment that also covers biochemical, postural and subjective outcomes. This copy is converted to BIDS-NIRS with SNIRF files.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 757 and 843 nm with 8 sources and 8 detectors (24 channels), sampled at 25 or 75 Hz. Participants were measured at pre and post time points during resting state, an affective image task (IAPS) and a breath-hold task. The data were converted to BIDS-NIRS (SNIRF) without filtering or resampling.",
+  "description": "This dataset contains fNIRS recordings from a 30-day yoga intervention study in healthy adults aged 18-35. Participants were split into an intervention group (n=26) and a control group (n=31) and recorded before and after the intervention (pre/post sessions) during Breath, Images, and RestingState tasks. The recordings are provided in BIDS-NIRS format as SNIRF files. The study also covers biochemical, postural, and subjective outcomes.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 24 source-detector pairs at 757 and 843 nm (48 channels), sampled at 25 Hz or 75 Hz. Sessions were pre- and post-intervention across Breath, Images (IAPS image presentation), and RestingState tasks. Source SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,16 +50,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
+      "term": "intervention study"
+    },
+    {
       "term": "resting state"
     },
     {
-      "term": "affective images"
+      "term": "breathing"
     },
     {
-      "term": "breath-hold"
-    },
-    {
-      "term": "intervention study"
+      "term": "posture"
     }
   ],
   "related_identifiers": [
@@ -95,7 +95,7 @@
     "nirs"
   ],
   "sizes": [
-    "4.30 GB (271 files)"
+    "10.52 GB (782 files)"
   ],
   "formats": [
     ".csv",
@@ -107,8 +107,8 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yaml",
+    ".yml"
   ],
-  "source_hash": "10ad5d7115eeb0618fad9990ece6a127bbd6b81c27f93b861f40c57786b85c55"
+  "source_hash": "a5909844d231b5c456d81b3b0643d46edc20357feccf7776171e7bf2e398a437"
 }
