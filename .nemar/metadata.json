@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes",
-  "description": "This dataset contains fNIRS recordings from a 30-day yoga intervention study. Recordings are organized by group (intervention and control), time point (pre and post), and task (Breath, Images, RestingState). It covers 57 healthy participants aged 18-35 years and is released in BIDS-NIRS (SNIRF) format. The original release also accompanies biochemical, postural, and subjective outcome measures.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 24 source-detector pairs at 757 and 843 nm, at sampling rates of 25 Hz or 75 Hz. Participants performed breathing, image-viewing (IAPS), and resting-state tasks before and after a 30-day yoga intervention, with a control group for comparison. SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "A multimodal fNIRS dataset from a 30-day yoga intervention, with recordings from intervention (n=26) and control (n=31) participants before and after the intervention. Recordings cover three tasks: Breath, Images (IAPS stimuli), and RestingState. Data are raw continuous-wave intensity at 757 and 843 nm, converted to BIDS-NIRS (SNIRF) from the original Zenodo release.",
+  "methods_description": "fNIRS recordings were acquired with 24 source-detector pairs at two wavelengths (757/843 nm), sampled at 25 Hz or 75 Hz. Participants completed Breath, Images (IAPS presentation) and RestingState tasks at pre- and post-intervention sessions. The SNIRF files were converted to BIDS-NIRS without filtering, resampling or rescaling of the signals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,14 +46,16 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "intervention study"
+      "term": "intervention"
     },
     {
       "term": "resting state"
+    },
+    {
+      "term": "breathing"
     },
     {
       "term": "emotional image processing"
@@ -92,10 +94,9 @@
     "nirs"
   ],
   "sizes": [
-    "10.52 GB (782 files)"
+    "7.31 GB (520 files)"
   ],
   "formats": [
-    ".csv",
     ".html",
     ".json",
     ".md",
@@ -104,8 +105,7 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".yaml",
     ".yml"
   ],
-  "source_hash": "ef2c3564a1dc77a16cdd084da0e469964a2e5a57986379b05af2a24964b310db"
+  "source_hash": "9a6c4b9c4a00344e8e04797dac5120e45106111f399e5d4e6beef98432eafc83"
 }
