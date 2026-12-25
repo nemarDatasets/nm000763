@@ -1,7 +1,0 @@
-{
-  "TaskName": "rest",
-  "SamplingFrequency": 75.0002,
-  "NIRSChannelCount": 48,
-  "NIRSSourceOptodeCount": 10,
-  "NIRSDetectorOptodeCount": 8
-}
