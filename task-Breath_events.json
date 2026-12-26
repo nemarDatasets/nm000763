@@ -8,7 +8,10 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Stimulus name as stored in the source SNIRF file",
+    "Levels": {
+      "L": "stimulus name stored in the source SNIRF files, normally five per breath-hold recording; the release does not define the letter"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"

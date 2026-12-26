@@ -1,102 +1,71 @@
 # Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
-## Original description (repository metadata, shortened)
-
-This dataset accompanies the manuscript Multimodal Assessment of a 30-Day Yoga Intervention: Neural (fNIRS), Biochemical, Postural, and Subjective Outcomes. It contains fNIRS (functional Near-Infrared Spectroscopy) recordings organized by group, time point, and task, including intervention and control cohorts before and after a 30-day yoga intervention.
-
-
-## Citation and contact
-
-Goodrick, Michelle, Limón Cano, Daniel Eduardo, Guevara, Edgar. "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes". https://doi.org/10.5281/zenodo.20560768. This deposit is a signal-identical BIDS-NIRS conversion of that release.
+This is a raw BIDS-NIRS copy (SNIRF) of the fNIRS recordings in a public Zenodo release. It covers prefrontal fNIRS from a yoga intervention group and a control group, recorded before (`ses-Pre`) and after (`ses-Post`) a 30-day period, during rest, affective image viewing and breath holding. The biochemical, postural and questionnaire outcomes named in the title are not in this copy.
 
 ## Source
 
-- Repository: zenodo (zenodo:20560768)
-- Dataset DOI: https://doi.org/10.5281/zenodo.20560768
-- URL: https://doi.org/10.5281/zenodo.20560768
-- Creators (repository metadata): Goodrick, Michelle; Limón Cano, Daniel Eduardo; Guevara, Edgar
-- Publication year: 2026
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Record: Goodrick, Michelle; Limón Cano, Daniel Eduardo; Guevara, Edgar (2026). Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes. Zenodo, version 1.0.0.
+- DOI: https://doi.org/10.5281/zenodo.20560768
+- Licence: CC-BY-4.0, as stated on the Zenodo record (https://creativecommons.org/licenses/by/4.0/legalcode). See `LICENSE`.
+- Study report: Goodrick, M. (2026), "Exploring the Neurobiological and Psychological Impacts of Yoga: Perspectives from fNIRS", doctoral thesis, Universidad Autónoma de San Luis Potosí, https://repositorioinstitucional.uaslp.mx/xmlui/handle/i/10077. Its Article 3 reports the 30-day program, and its data availability statement names the Zenodo record above.
 
+Please cite the Zenodo record when using these data.
 
-## Licence and ethics status (2026-12-02)
+## Ethics
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Research Ethics Committee of the Universidad Autónoma de San Luis Potosí (CEI-UASLP/04–2023).
+The thesis states: "Article 3 was approved by the Research Ethics Committee of the Universidad Autónoma de San Luis Potosí (CEI-UASLP/04–2023). All participants provided written informed consent."
 
+## Contents
 
-## At a glance
+- 57 participants (`sub-02` to `sub-73`, not consecutive): 26 in the intervention group and 31 in the control group.
+- 93 sessions: 49 `ses-Pre` and 44 `ses-Post`.
+- 253 SNIRF recordings, 27.35 hours in total.
+- 48 channels per recording (24 source-detector pairs at 757 and 843 nm; 10 sources, 8 detectors).
+- Sampling rate: 75 Hz (75.0002 Hz) in 134 recordings and 25 Hz in 119.
 
-- **57 participants** (`sub-02`..`sub-73`, retaining the 57 upstream numeric participant codes across Intervention n=26 and Control n=31); **93 session directories** (`ses-pre` and `ses-post` across participants); **253 SNIRF recordings**; **48 BIDS channels per recording** (24 source-detector pairs x 2 wavelengths at 757/843 nm; 12,144 channel rows across all 253 runs); sampling rates **25 Hz** and **75 Hz** (`75.0002 Hz`); tasks `Breath`, `Images`, and `RestingState` (details in Conversion below).
+Recordings by session, group and task:
 
-## Contents of this copy
+| Session | Group | Breath | Images | RestingState |
+| --- | --- | --- | --- | --- |
+| ses-Pre | Control | 31 | 18 | 18 |
+| ses-Pre | Intervention | 18 | 18 | 18 |
+| ses-Post | Control | 18 | 18 | 18 |
+| ses-Post | Intervention | 26 | 26 | 26 |
 
-- Recordings converted: 253 of 253 selected (snirf files in the release); subjects: 57; total duration: 27.345 h.
-- fNIRS recording files found by the census, by format: {'snirf': 251, 'added_from_listing': 2}. Only the snirf files were converted.
-- 2 snirf files missing from the census inventory (same name and size as another file but different content) were found in the archive listing and converted.
-- Other files in the release (not converted to BIDS root): unpacked CSV and YAML metadata tables (including `optodes_MNI_coordinates.csv` and `IAPS_Presentation_Order_Categories_Grp1_2.csv`) are retained under `sourcedata/zenodo_20560768/`; Windows `desktop.ini` files and `protocol.pdf` remain at the Zenodo source repository.
-- Tasks (BIDS task labels): Breath, Images, RestingState.
-- Wavelengths (census, nm): 757; 843.
-- Signal type: raw CW intensity (SNIRF `dataType` 1, BIDS channel type `NIRSCWAMPLITUDE`, 12,144 channel rows across 253 runs); `channels.tsv` units are `n/a` where the source SNIRF omits `dataUnit`, or `V` when declared.
+The 12 archives of the Zenodo record hold 258 SNIRF files. Five of them are stored under `sub-unknown`, so their participant cannot be identified, and they were not converted. The Zenodo description gives larger pre-session numbers (31 control and 26 intervention recordings per task) than the archives contain.
 
-## Participants
+## Tasks
 
-- participants.tsv lists the 57 converted subjects. Columns IAPS_Presentation_Group, education, age, sex, height_meters, weight_kg, disease, time_since_diagnosis, take_medication, hand_dominance, practice_sport, group, interview, total_days_assist come from the source participants.tsv or the recording file headers (57 subjects).
-- Census value, age range: 18.0-35.0 years (source: BIDS participants.tsv).
-- Census value, population: Healthy (source: paper (gold)).
-
-## Conversion
-
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. BIDS participant labels directly preserve the plain upstream participant codes (no separate crosswalk table is distributed).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 253 of 253 converted files open with mne.io.read_raw_snirf (MNE-Python).
-
-## Optode positions
-
-- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
-- Census position class: (a) MNI / template 3D.
+- `RestingState`: 360 s of rest.
+- `Images`: affective image viewing with 90 images from the International Affective Picture System (IAPS), positive, neutral and negative. Two presentation orders were used; `IAPS_Presentation_Group` in `participants.tsv` gives the order for each participant.
+- `Breath`: five cycles of 20 s breath holding, each followed by 25-30 s of normal breathing.
 
 ## Events
 
-- 7663 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- 5994 stimulus rows repeat another row exactly (the source files carry duplicate stim groups, as Homer3 exports do); each event is listed once in events.tsv. The SNIRF files keep the source stim groups.
-- Image-task trial_type codes (L, P, K, N) are the stimulus names of the source files; their meaning is given by the release's IAPS presentation-order table.
-- Condition labels found by the census: L; P; K; N.
+- 7663 events in 173 `events.tsv` files: 93 `Breath` and 80 `Images` recordings. Resting-state recordings have none.
+- `trial_type` is the stimulus name in the source file. In `Images`, P is positive, N is negative and K is neutral, as defined in the protocol document of the release. In `Breath` the only name is L, which the release does not define.
+- The source files repeat 5994 stimulus rows exactly. Each event is listed once in `events.tsv`; the SNIRF files keep the source stimulus groups.
 
-## Known gaps
+## Recording and conversion
 
-- no associated paper identified.
-- 5 recordings stored under sub-unknown in the release (Pre_Ctrl Images/RestingState, Pre_Interv Breath/Images/RestingState) were not converted: their participant cannot be identified..
+- Device: Brite MKII (Artinis Medical Systems BV), as reported in the thesis. The thesis gives a sampling rate of 25 Hz; the rates above are those stored in the files.
+- Data are raw continuous-wave light intensities (`NIRSCWAMPLITUDE`). No signal was filtered, resampled, cropped or rescaled. The source files state no intensity unit, so `units` is `n/a` in `channels.tsv`.
+- Signal, time, probe and stimulus groups were copied unchanged from the source SNIRF files. Only the metadata tags were edited: the subject tag holds the BIDS label, the measurement date is reduced to year and month, and non-technical tags are dropped.
+- Participant labels are the study numbers of the source release, zero-padded to two digits.
 
-## Source data, code and quality checks
+## Participants
 
-- `sourcedata/` (1070 files total): `sourcedata/zenodo_20560768/` contains all 12 upstream group/timepoint/task archives (`Pre_Ctrl_*`, `Post_Ctrl_*`, `Pre_Interv_*`, `Post_Interv_*` for `Breath`, `Images`, and `RestingState`) unpacked in place so all SNIRF, CSV, TSV, JSON, and YAML files are directly readable and screened (with Windows `desktop.ini` debris removed and SNIRF `MeasurementDate` coarsened to year-month), plus `MANIFEST.tsv`, `EXCLUDED.tsv`, `LICENCE-source.txt`, and `sourcedata/paper/` (`10.5281_zenodo.20560768.txt`, `LICENSE.txt`).
-- `code/`: conversion scripts, configs, `run.sh`, `code/processing/` (`config.py`, `fnirs_pipeline.py`), `code/qc/`, `code/paper_match/`, and compacted `code/review/` verification reports.
-- `derivatives/neuralreport/`: automated QC report (`dataset_description.json`, `README.md`, `report.html`, `summary.json`).
-
-## Directory layout
-
-- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-Breath_events.json`, `task-Images_events.json`
-- `sub-02/` .. `sub-73/` (57 subject directories containing 93 `ses-pre`/`ses-post` session folders and 253 `nirs/` SNIRF runs, each with `*_nirs.snirf`, `*_nirs.json`, `*_channels.tsv` [48 channels at 25 Hz or 75 Hz], `*_optodes.tsv`, `*_coordsystem.json`, and `*_events.tsv` on the 173 `Breath`/`Images` runs)
-- `derivatives/neuralreport/`: `dataset_description.json`, `README.md`, `report.html`, `summary.json`
-- `sourcedata/`: `README`, `LICENCE-source.txt`, `paper/` (`10.5281_zenodo.20560768.txt`, `LICENSE.txt`), and `zenodo_20560768/` (12 unpacked upstream directories + `MANIFEST.tsv` + `EXCLUDED.tsv`)
-- `code/`: conversion, processing, paper-match, and QC scripts/reports
-
-## Paper and verification
-
-- Repository record: Goodrick, Michelle (first author) (2026). Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes. https://doi.org/10.5281/zenodo.20560768
-- Association with this dataset: no-paper (data statement: Zenodo record 10.5281/zenodo.20560768 'Multimodal Dataset of a 30-Day Yoga Intervention' with protocol.pdf / deposit ReferencesAndLinks https://doi.org/10.5281/zenodo.20560768; N: intervention group 26; control group 31 at pre (18 at post) / deposit 57 sub-* folders (group Interv 26, Ctrl 31), 93 sessions, 253 snirf; task: pre/post resting state, affective images (IAPS), breath-hold / deposit TaskName RestingState, Images, Breath; device: not described in the record / deposit 25 or 75 Hz; 10 sources, 8 detectors, 24 pairs; 757/843; authors: Goodrick, Limón Cano, Guevara (Zenodo creators) / deposit Authors: Goodrick, Michelle; Limón Cano, Daniel Eduardo; Guevara, Edgar).
-- Checked against this deposit at commit 858cb5adec9a (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.5281_zenodo.20560768.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
-- Agrees (1): participants.n (57).
-- Filled in from the repository record (0): no BIDS metadata field.
-- Disagrees (0): nothing.
+`participants.tsv` lists the 57 participants (ages 18 to 35) with the demographic and health columns of the source tables, described in `participants.json`. `interview` and `total_days_assist` apply to the intervention group only.
 
 ## Known issues
 
-- Source-detector distances (OmniNIRS deposit check, 2026-11-12): the optode positions in the SNIRF files are the flat 2-D probe layout of the source files (see Optode positions); with their LengthUnit (mm) they give a source-detector distance of 3 mm in all 253 recordings. A modified Beer-Lambert conversion that takes the distance from these positions scales HbO/HbR by the ratio of the true to the stored distance (about 10 for optodes 30 mm apart): with the stored distances (MNE-Python 1.13: optical_density, then beer_lambert_law with ppf 6; 0.01 Hz high-pass) the median per-channel HbO SD is 5.04 µM in those recordings. Use the source-detector distance of the release or paper instead. Positions, units and signals are kept as released.
+- Optode positions: the SNIRF files store a flat 2-D probe layout, not anatomical positions, and `optodes.tsv` gives the same layout. With the stored length unit (mm) the source-detector distance is 3 mm. The thesis reports 3.0 cm for 22 channels and 1.0 cm for two short-separation channels. Use the reported distances for a Beer-Lambert conversion; the stored ones inflate HbO and HbR by about a factor of 10. Positions are kept as released. The Zenodo record also provides MNI channel coordinates (`optodes_MNI_coordinates.csv`), which are not included here.
+
+## Files
+
+- `sub-*/ses-*/nirs/`: SNIRF recordings with `nirs.json`, `channels.tsv`, `optodes.tsv`, `coordsystem.json` and, for the two stimulus tasks, `events.tsv`.
+- `participants.tsv`, `participants.json`, `task-Breath_events.json`, `task-Images_events.json`.
+- `code/`: conversion, processing and check scripts with their reports.
+- `derivatives/neuralreport/`: automated quality-control summary.
+
+The original archives, image order table and protocol document are not part of this copy; they are available from the Zenodo record.

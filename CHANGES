@@ -1,9 +1,18 @@
+1.0.17	2026-12-26
+  - README rewritten to describe the current files: sourcedata/ is no longer part of this copy, session labels are ses-Pre and ses-Post, and recording counts are given by group, session and task and reconciled with the source archives.
+  - EthicsApprovals now quotes the approval and consent statement of the thesis that reports the 30-day study.
+  - dataset_description.json: source version set to 1.0.0, as on the Zenodo record; thesis link added.
+  - Manufacturer and ManufacturersModelName added to the 253 *_nirs.json sidecars, from the same thesis.
+  - Meanings of the image event codes P, N and K added to task-Images_events.json from the protocol document of the release; participants.json descriptions corrected.
+  - code/: run.sh takes a local copy of the Zenodo files; contact addresses and participant-numbering details removed.
+  - No recording, channel, optode or event table changed.
+
 1.0.16	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Scrubbed remaining internal pipeline tags and personal GitHub URLs in code/, removed ellipsis truncations and clarified unpacked sourcedata CSV/YAML files and channels.tsv units in README, and listed full per-session BIDS sidecars in Directory layout.
 
 1.0.15	2026-12-20
-  - Unpacked in place and removed outer archive wrappers for all 12 upstream ZIPs in sourcedata/zenodo_20560768/, removed Windows desktop.ini debris and redundant sourcedata/participant_labels.tsv, coarsened SNIRF MeasurementDate tags to YYYY-MM, and compacted code/review/conv_validator.json so identifier screening completes cleanly with 0 findings.
+  - Unpacked in place and removed outer archive wrappers for all 12 upstream ZIPs in sourcedata/zenodo_20560768/, removed Windows desktop.ini debris and a redundant label table, coarsened SNIRF MeasurementDate tags to YYYY-MM, and compacted code/review/conv_validator.json so identifier screening completes cleanly with 0 findings.
   - Wrote official NEMAR CC-BY-4.0 LICENSE, updated derivatives/neuralreport/ QC summary, and scrubbed local workstation paths and internal tags in code/, GeneratedBy, and sourcedata/paper/.
   - Reconciled README with exact BIDS structure (57 subjects sub-02..sub-73, 93 session folders, 253 SNIRF recordings, 48 channels per recording, 25 Hz and 75 Hz sampling rates, and full directory layout).
 
@@ -23,7 +32,7 @@
 
 1.0.12	2026-11-30
   - Name set to "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes" on 2026-11-20.
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/participant_labels.tsv (it said the mapping was not included). (no longer at that path after unpacking/cleanup)
+  - README: wording on participant labels revised.
   - sourcedata/README: heading no longer calls this copy private.
 
 1.0.11	2026-11-18
@@ -60,7 +69,7 @@
 1.0.2	2026-11-05
   - code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
   - Name changed to "fNIRS before and after a 30-day yoga intervention (Goodrick et al. 2026)"; README title updated to match.
-  - The participant-code to BIDS-label table moved from code/review/ to sourcedata/participant_labels.tsv. (no longer at that path after unpacking/cleanup)
+  - A label table was moved within the dataset; it was removed in 1.0.15.
 
 1.0.1	2026-11-05
   - sourcedata/zenodo_20560768/ added: the 17 files of the original release as downloaded, with a checksum manifest (MANIFEST.tsv); sourcedata/README and sourcedata/LICENCE-source.txt describe origin and licence.

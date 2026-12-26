@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS participant label; the number is the study number used in the source release, zero-padded to two digits"
   },
   "IAPS_Presentation_Group": {
     "Description": "IAPS_Presentation_Group as given in the source per-subject table or folder layout"
@@ -34,7 +34,7 @@
     "Description": "hand_dominance as given in the source per-subject table or folder layout"
   },
   "handedness": {
-    "Description": "Handedness of the participant in BIDS codes, from the release files sourcedata/zenodo_20560768/participants_control.tsv and participants_intervention.tsv (column 'hand_dominance': Right-handed -> R, Left-handed -> L; 'not_applicable' there is n/a here). The source column is kept as hand_dominance.",
+    "Description": "Handedness in BIDS codes, derived from hand_dominance (Right-handed -> R, Left-handed -> L; not_applicable -> n/a). The source column is kept as hand_dominance.",
     "Levels": {
       "R": "right (source term Right-handed)",
       "L": "left (source term Left-handed)"
@@ -44,7 +44,11 @@
     "Description": "practice_sport as given in the source per-subject table or folder layout"
   },
   "group": {
-    "Description": "Group as given in the source"
+    "Description": "Study group as named in the source release",
+    "Levels": {
+      "Ctrl": "control group (31 participants)",
+      "Interv": "30-day yoga intervention group (26 participants)"
+    }
   },
   "interview": {
     "Description": "interview as given in the source per-subject table or folder layout"

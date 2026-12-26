@@ -8,7 +8,12 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Stimulus name as stored in the source SNIRF file",
+    "Levels": {
+      "P": "positive image (IAPS), as defined in the release's protocol document",
+      "N": "negative image (IAPS), as defined in the release's protocol document",
+      "K": "neutral image (IAPS), as defined in the release's protocol document"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"
