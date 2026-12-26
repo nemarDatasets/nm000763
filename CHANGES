@@ -58,7 +58,7 @@
   - participants.tsv: handedness column added in BIDS codes (R/L) from the release participant tables (column hand_dominance, which is kept)
 
 1.0.6	2026-11-13
-  - code/paper_match/: wording of the notes edited; no fact or value changed.
+  - internal paper-match notes: wording of the notes edited; no fact or value changed.
 
 1.0.5	2026-11-12
   - README Known issues: the stored 2-D layout positions give source-detector distances far below head scale, so a Beer-Lambert conversion from them inflates HbO/HbR (observed scale stated; positions, units and signals unchanged).
@@ -67,7 +67,7 @@
   - Funding added to dataset_description.json (2 entries, from the Crossref record of the paper or the DataCite record of the source dataset).
 
 1.0.3	2026-11-09
-  - Comparison with the associated paper added: code/paper_match/ and the README section "Paper and verification".
+  - Comparison with the associated paper added: internal paper-match notes and the README section "Paper and verification".
   - upstream paper notes added: plain text of the paper (with its licence note, LICENSE.txt).
 
 1.0.2	2026-11-05
