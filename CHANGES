@@ -1,3 +1,7 @@
+1.0.18	2026-12-26
+  - Replaced MeasurementDate and MeasurementTime with unknown in all 253 SNIRF recordings and updated the conversion code to do the same. The measured signals and relative time vectors are unchanged.
+  - Updated the NeuralReport summary and clarified the fNIRS subset, session coverage and conversion steps in README.md.
+
 1.0.17	2026-12-26
   - README rewritten to describe the current files: sourcedata/ is no longer part of this copy, session labels are ses-Pre and ses-Post, and recording counts are given by group, session and task and reconciled with the source archives.
   - EthicsApprovals now quotes the approval and consent statement of the thesis that reports the 30-day study.

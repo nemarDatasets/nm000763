@@ -1,7 +1,14 @@
-# NeuralReport Derivatives — Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes
+# NeuralReport Quality Control & Feasibility Report
 
-Automated BIDS structural and signal quality-control summary for `nm000763` (57 participants, 253 recordings, per-recording channel counts [48], sampling rates [25.0, 75.0] Hz).
+Automated signal quality and feasibility summary for `Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes`.
 
-- `dataset_description.json`: BIDS derivative metadata
-- `report.html`: self-contained HTML quality-control summary
-- `summary.json`: machine-readable QC metrics
+- **QC Status**: PASSED
+- **Modality**: FNIRS
+- **Tier**: light
+- **NeuralReport Mode**: fnirs_toml_qc
+- **Subjects Analyzed**: 57
+- **Recordings Loaded**: 253 / 253
+- **Total Recording Duration**: 27.3455 hours
+- **Sampling Frequencies (Hz)**: 25.0, 75.0002
+- **Channel Counts**: {'min': 48, 'max': 48, 'median': 48.0, 'unique': [48]}
+- **Bad Channel Fraction**: 0.0000

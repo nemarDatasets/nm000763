@@ -366,9 +366,9 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
     L.append('## Conversion\n')
     if fmt == 'snirf':
         L.append('- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups '
-                 'unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate '
-                 'reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical '
-                 'allow-list (units, manufacturer, model, software version, measurement time of day) dropped.')
+                 'unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate and MeasurementTime '
+                 'set to unknown, and tags outside a technical '
+                 'allow-list (units, manufacturer, model, software version) dropped.')
         nren = sum(1 for r in report['recordings'] if (r.get('edits') or {}).get('renamed_block'))
         if nren:
             L.append(f'- In {nren} files the single data block was named /nirs1 in the source; it is stored as /nirs '

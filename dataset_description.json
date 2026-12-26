@@ -17,7 +17,7 @@
       "Name": "fnirs_bids converter",
       "Version": "69461bf88c",
       "CodeURL": "https://github.com/nemarDatasets/nm000763/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "BIDS-NIRS conversion followed by removal of measurement dates and times. The bundled converter includes this privacy update."
     }
   ],
   "SourceDatasets": [
@@ -32,7 +32,7 @@
     "Consejo Nacional de Humanidades, Ciencias y Tecnologías, 20884",
     "Consejo Nacional de Humanidades, Ciencias y Tecnologías, 1241565"
   ],
-  "Version": "1.0.17",
+  "Version": "1.0.18",
   "EthicsApprovals": [
     "Article 3 was approved by the Research Ethics Committee of the Universidad Autónoma de San Luis Potosí (CEI-UASLP/04–2023). All participants provided written informed consent."
   ]

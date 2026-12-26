@@ -1,6 +1,6 @@
 # Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes
 
-This is a raw BIDS-NIRS copy (SNIRF) of the fNIRS recordings in a public Zenodo release. It covers prefrontal fNIRS from a yoga intervention group and a control group, recorded before (`ses-Pre`) and after (`ses-Post`) a 30-day period, during rest, affective image viewing and breath holding. The biochemical, postural and questionnaire outcomes named in the title are not in this copy.
+This raw BIDS-NIRS dataset contains 253 fNIRS recordings from the 30-day yoga study. It covers prefrontal fNIRS from a yoga intervention group and a control group, recorded before (`ses-Pre`) and after (`ses-Post`) a 30-day period, during rest, affective image viewing and breath holding. The biochemical, postural and questionnaire outcomes named in the title are not in this copy.
 
 ## Source
 
@@ -18,7 +18,7 @@ The thesis states: "Article 3 was approved by the Research Ethics Committee of t
 ## Contents
 
 - 57 participants (`sub-02` to `sub-73`, not consecutive): 26 in the intervention group and 31 in the control group.
-- 93 sessions: 49 `ses-Pre` and 44 `ses-Post`.
+- 93 sessions: 49 `ses-Pre` and 44 `ses-Post`. Of the 57 participants, 36 have both sessions, 13 have only the pre-intervention session and 8 have only the post-intervention session.
 - 253 SNIRF recordings, 27.35 hours in total.
 - 48 channels per recording (24 source-detector pairs at 757 and 843 nm; 10 sources, 8 detectors).
 - Sampling rate: 75 Hz (75.0002 Hz) in 134 recordings and 25 Hz in 119.
@@ -32,7 +32,7 @@ Recordings by session, group and task:
 | ses-Post | Control | 18 | 18 | 18 |
 | ses-Post | Intervention | 26 | 26 | 26 |
 
-The 12 archives of the Zenodo record hold 258 SNIRF files. Five of them are stored under `sub-unknown`, so their participant cannot be identified, and they were not converted. The Zenodo description gives larger pre-session numbers (31 control and 26 intervention recordings per task) than the archives contain.
+The 12 archives of the Zenodo record hold 258 SNIRF files. Five of them are stored under `sub-unknown`, so their participant cannot be identified, and they were not converted. The Zenodo description lists 31 control and 26 intervention recordings per pre-session task. The table above counts only recordings assigned to participants in this release.
 
 ## Tasks
 
@@ -50,7 +50,7 @@ The 12 archives of the Zenodo record hold 258 SNIRF files. Five of them are stor
 
 - Device: Brite MKII (Artinis Medical Systems BV), as reported in the thesis. The thesis gives a sampling rate of 25 Hz; the rates above are those stored in the files.
 - Data are raw continuous-wave light intensities (`NIRSCWAMPLITUDE`). No signal was filtered, resampled, cropped or rescaled. The source files state no intensity unit, so `units` is `n/a` in `channels.tsv`.
-- Signal, time, probe and stimulus groups were copied unchanged from the source SNIRF files. Only the metadata tags were edited: the subject tag holds the BIDS label, the measurement date is reduced to year and month, and non-technical tags are dropped.
+- Signal, time, probe and stimulus groups were copied unchanged from the source SNIRF files. Only the metadata tags were edited: the subject tag holds the numeric part of the BIDS label, the measurement date and time are set to `unknown`, and non-technical tags are dropped.
 - Participant labels are the study numbers of the source release, zero-padded to two digits.
 
 ## Participants
@@ -59,13 +59,13 @@ The 12 archives of the Zenodo record hold 258 SNIRF files. Five of them are stor
 
 ## Known issues
 
-- Optode positions: the SNIRF files store a flat 2-D probe layout, not anatomical positions, and `optodes.tsv` gives the same layout. With the stored length unit (mm) the source-detector distance is 3 mm. The thesis reports 3.0 cm for 22 channels and 1.0 cm for two short-separation channels. Use the reported distances for a Beer-Lambert conversion; the stored ones inflate HbO and HbR by about a factor of 10. Positions are kept as released. The Zenodo record also provides MNI channel coordinates (`optodes_MNI_coordinates.csv`), which are not included here.
+- Optode positions: the SNIRF files store a flat 2-D probe layout, not anatomical positions, and `optodes.tsv` gives the same layout. With the stored length unit (mm) the source-detector distance is 3 mm. The thesis reports 3.0 cm for 22 channels and 1.0 cm for two short-separation channels. Check the channel geometry before applying the modified Beer–Lambert law. Using 3 mm in place of 30 mm would inflate concentration estimates tenfold. Positions are kept as released. The Zenodo record also provides MNI channel coordinates (`optodes_MNI_coordinates.csv`), which are not included here.
 
 ## Files
 
 - `sub-*/ses-*/nirs/`: SNIRF recordings with `nirs.json`, `channels.tsv`, `optodes.tsv`, `coordsystem.json` and, for the two stimulus tasks, `events.tsv`.
 - `participants.tsv`, `participants.json`, `task-Breath_events.json`, `task-Images_events.json`.
-- `code/`: conversion, processing and check scripts with their reports.
+- `code/`: conversion, processing and check scripts with their reports. The reports in `code/review/` document the original conversion. To rerun it, follow `code/conversion/run.sh` and supply the two control archive numbering corrections from the source participant tables locally.
 - `derivatives/neuralreport/`: automated quality-control summary.
 
 The original archives, image order table and protocol document are not part of this copy; they are available from the Zenodo record.
