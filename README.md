@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000763-blue)](https://doi.org/10.82901/nemar.nm000763)
+
 # Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes
 
 This raw BIDS-NIRS dataset contains 253 fNIRS recordings from the 30-day yoga study. It covers prefrontal fNIRS from a yoga intervention group and a control group, recorded before (`ses-Pre`) and after (`ses-Post`) a 30-day period, during rest, affective image viewing and breath holding. The biochemical, postural and questionnaire outcomes named in the title are not in this copy.
