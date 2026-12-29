@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes",
-  "description": "Raw BIDS-NIRS dataset of 253 prefrontal fNIRS recordings from 57 participants in a 30-day yoga study, comparing an intervention group (26) with a control group (31). Recordings were made before and after the 30-day period during resting state, affective image viewing (IAPS), and breath-holding tasks. The dataset is a copy of the multimodal Zenodo record and includes only the fNIRS data, not the biochemical, postural, or questionnaire outcomes.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Brite MKII (Artinis) device using 48 channels (24 source-detector pairs at 757 and 843 nm; 10 sources, 8 detectors) at 25 or 75 Hz. Tasks were 360 s of rest, viewing of 90 IAPS images (positive, neutral, negative), and five 20 s breath-holding cycles. Raw light intensities were stored unchanged in SNIRF files.",
+  "description": "This raw BIDS-NIRS dataset contains 253 prefrontal fNIRS recordings from 57 participants in a 30-day yoga study, comparing an intervention group with a control group. Recordings were made before and after the 30-day period during resting state, affective image viewing (IAPS), and breath-holding tasks. The biochemical, postural, and questionnaire outcomes of the original Zenodo record are not included in this copy.",
+  "methods_description": "Data were recorded with a Brite MKII continuous-wave fNIRS system (Artinis Medical Systems) using 10 sources and 8 detectors (24 source-detector pairs, 757 and 843 nm, 48 channels) at 25 or 75 Hz. Tasks were 360 s of rest, viewing of 90 IAPS images, and five cycles of 20 s breath holding. Raw light intensities were stored unchanged in SNIRF format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -44,18 +44,13 @@
       "term": "yoga"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "prefrontal cortex"
     },
     {
-      "term": "affective picture viewing"
+      "term": "breath holding"
     },
     {
-      "term": "breath holding"
+      "term": "affective picture viewing"
     },
     {
       "term": "intervention study"
@@ -94,7 +89,7 @@
     "nirs"
   ],
   "sizes": [
-    "4.30 GB (266 files)"
+    "3.01 GB (254 files)"
   ],
   "formats": [
     ".html",
@@ -107,5 +102,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "bb0cb3c9ab53cf21b422022613eafdedaf55c432185d0aaf05baf6fb7fb1c2e3"
+  "source_hash": "405eecb7949b2555805a9b21c0f58792dfdb67f7e57a177e545314d0d238d374"
 }
