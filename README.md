@@ -60,6 +60,7 @@ The 12 archives of the Zenodo record hold 258 SNIRF files. Five of them are stor
 ## Known issues
 
 - Optode positions: the SNIRF files store a flat 2-D probe layout, not anatomical positions, and `optodes.tsv` gives the same layout. With the stored length unit (mm) the source-detector distance is 3 mm. The thesis reports 3.0 cm for 22 channels and 1.0 cm for two short-separation channels. Check the channel geometry before applying the modified Beer–Lambert law. Using 3 mm in place of 30 mm would inflate concentration estimates tenfold. Positions are kept as released. The Zenodo record also provides MNI channel coordinates (`optodes_MNI_coordinates.csv`), which are not included here.
+- Channel status: 38 channels in 14 recordings are marked `bad` in `channels.tsv`, with the reason: 37 stay at the detector ceiling for more than half of the recording, and `S8_D8 757` in `sub-14` ses-Pre task-Breath is too dark and shows no heartbeat. Eight more are as dark but show a heartbeat and stay `good`: `S8_D8 757` in the other two recordings of `sub-14` ses-Pre (faint), and `S8_D7 757` in all three of `sub-09` ses-Pre and of `sub-21` ses-Post.
 
 ## Files
 

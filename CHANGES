@@ -1,4 +1,5 @@
 1.0.18	2026-12-26
+  - Marked 38 channels in 14 recordings as bad (37 at the detector ceiling, 1 too dark), with the reason in the channel tables; README names 8 weak ones. No recording changed (2026-12-28).
   - This history shortened; code/: neutral path in the deposit script (2026-12-28).
   - All 253 SNIRF recordings: MeasurementDate and MeasurementTime are "unknown"; conversion code updated likewise. Signals and relative time vectors unchanged.
   - README: fNIRS subset, session coverage and conversion steps clarified. NeuralReport updated.
