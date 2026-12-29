@@ -1,86 +1,66 @@
 1.0.18	2026-12-26
-  - code/: neutral path in the deposit script (2026-12-28).
-  - Replaced MeasurementDate and MeasurementTime with unknown in all 253 SNIRF recordings and updated the conversion code to do the same. The measured signals and relative time vectors are unchanged.
-  - Updated the NeuralReport summary and clarified the fNIRS subset, session coverage and conversion steps in README.md.
+  - This history shortened; code/: neutral path in the deposit script (2026-12-28).
+  - All 253 SNIRF recordings: MeasurementDate and MeasurementTime are "unknown"; conversion code updated likewise. Signals and relative time vectors unchanged.
+  - README: fNIRS subset, session coverage and conversion steps clarified. NeuralReport updated.
 
 1.0.17	2026-12-26
-  - README rewritten to describe the current files: sourcedata/ is no longer part of this copy, session labels are ses-Pre and ses-Post, and recording counts are given by group, session and task and reconciled with the source archives.
-  - EthicsApprovals now quotes the approval and consent statement of the thesis that reports the 30-day study.
-  - dataset_description.json: source version set to 1.0.0, as on the Zenodo record; thesis link added.
-  - Manufacturer and ManufacturersModelName added to the 253 *_nirs.json sidecars, from the same thesis.
-  - Meanings of the image event codes P, N and K added to task-Images_events.json from the protocol document of the release; participants.json descriptions corrected.
-  - code/: run.sh takes a local copy of the Zenodo files; contact addresses and participant-numbering details removed.
+  - README rewritten for the current files: session labels ses-Pre and ses-Post; recording counts by group, session and task, reconciled with the source archives.
+  - EthicsApprovals quotes the approval and consent statement of the thesis on the 30-day study; thesis link added; source version set to 1.0.0.
+  - Manufacturer and ManufacturersModelName added to the 253 *_nirs.json sidecars from the thesis.
+  - task-Images_events.json: meanings of the image codes P, N and K from the protocol document of the release. participants.json descriptions corrected.
   - No recording, channel, optode or event table changed.
 
 1.0.16	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Scrubbed remaining internal pipeline tags and personal GitHub URLs in code/, removed ellipsis truncations and clarified unpacked sourcedata CSV/YAML files and channels.tsv units in README, and listed full per-session BIDS sidecars in Directory layout.
+  - README: channels.tsv units and directory layout clarified.
 
 1.0.15	2026-12-20
-  - Unpacked in place and removed outer archive wrappers for all 12 upstream ZIPs in upstream Zenodo 20560768 archive/, removed Windows desktop.ini debris and a redundant label table, coarsened SNIRF MeasurementDate tags to YYYY-MM, and compacted code/review/conv_validator.json so identifier screening completes cleanly with 0 findings.
-  - Wrote official NEMAR CC-BY-4.0 LICENSE, updated derivatives/neuralreport/ QC summary, and scrubbed local workstation paths and internal tags in code/, GeneratedBy, and upstream paper notes.
-  - Reconciled README with exact BIDS structure (57 subjects sub-02..sub-73, 93 session folders, 253 SNIRF recordings, 48 channels per recording, 25 Hz and 75 Hz sampling rates, and full directory layout).
+  - Source archives unpacked (since removed).
+  - README reconciled with the files: 57 subjects (sub-02 to sub-73), 93 session folders, 253 recordings, 48 channels, 25 Hz and 75 Hz.
+  - CC-BY-4.0 LICENSE; neuralreport updated; paths in code/ replaced.
 
 1.0.14	2026-12-02
-  - normalized SourceDatasets DOI to bare identifier.
-  - removed 4 auxiliary document/image/debris file(s).
-  - populated HowToAcknowledge citation.
-  - added README citation section.
-  - added conditional licence and ethics status section.
-  - added factual at-a-glance summary.
-  - updated sourcedata provenance note in README.
-  - updated sourcedata provenance note in upstream README.
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+  - README: citation, licence, ethics and at-a-glance sections. HowToAcknowledge added. Removed 4 auxiliary files.
 
 1.0.13	2026-11-30
-  - CHANGES rewritten as a consistent, dated release history; no data changed.
+  - CHANGES rewritten as a dated history; no data changed.
 
 1.0.12	2026-11-30
-  - Name set to "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes" on 2026-11-20.
-  - README: wording on participant labels revised.
-  - upstream README: heading no longer calls this copy private.
+  - Name set to the title of the source release (2026-11-20). README wording.
 
 1.0.11	2026-11-18
-  - upstream license notice: wording on redistribution corrected; the source licence permits redistribution.
+  - Source licence note corrected.
 
 1.0.10	2026-11-18
-  - LICENSE added with the full licence text; Version field added to dataset_description.json.
+  - LICENSE and Version added.
 
 1.0.9	2026-11-18
-  - README: wording on the distribution of this dataset corrected; the source licence permits redistribution.
-  - dataset_description.json: GeneratedBy description reworded accordingly.
+  - README and GeneratedBy: wording on distribution.
 
 1.0.8	2026-11-17
-  - README: outdated note saying that the original files are not included removed (they are under sourcedata/).
+  - Outdated README note removed.
 
 1.0.7	2026-11-14
-  - Name changed to "fNIRS during rest, affective pictures and breath holds before and after yoga practice in adults (Goodrick et al. 2026)"; README title updated to match.
-  - GeneratedBy CodeURL now points to the conversion code in code/.
-  - participants.tsv: handedness column added in BIDS codes (R/L) from the release participant tables (column hand_dominance, which is kept)
+  - participants.tsv: handedness added in BIDS codes (R/L) from the release's column hand_dominance, which is kept.
+  - Name changed (no longer in use). GeneratedBy CodeURL points to code/.
 
 1.0.6	2026-11-13
-  - internal paper-match notes: wording of the notes edited; no fact or value changed.
+  - Paper-match notes reworded; no fact or value changed.
 
 1.0.5	2026-11-12
-  - README Known issues: the stored 2-D layout positions give source-detector distances far below head scale, so a Beer-Lambert conversion from them inflates HbO/HbR (observed scale stated; positions, units and signals unchanged).
+  - README: the stored 2-D layout positions give source-detector distances far below head scale, so a Beer-Lambert conversion from them inflates HbO/HbR. Positions, units and signals unchanged.
 
 1.0.4	2026-11-10
-  - Funding added to dataset_description.json (2 entries, from the Crossref record of the paper or the DataCite record of the source dataset).
+  - Funding added (2 entries).
 
 1.0.3	2026-11-09
-  - Comparison with the associated paper added: internal paper-match notes and the README section "Paper and verification".
-  - upstream paper notes added: plain text of the paper (with its licence note, LICENSE.txt).
+  - Comparison with the associated paper added.
 
 1.0.2	2026-11-05
-  - code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
-  - Name changed to "fNIRS before and after a 30-day yoga intervention (Goodrick et al. 2026)"; README title updated to match.
-  - A label table was moved within the dataset; it was removed in 1.0.15.
+  - code/processing/ added. Name changed (no longer in use).
 
 1.0.1	2026-11-05
-  - upstream Zenodo 20560768 archive/ added: the 17 files of the original release as downloaded, with a checksum manifest (MANIFEST.tsv); upstream README and upstream license notice describe origin and licence.
-  - code/ added: the conversion code with run.sh to reproduce the conversion, and review reports.
-  - code/qc/ added: QC results (unit and channel-layout checks).
-  - CHANGES added.
+  - Source files (since removed), code/ and QC results added.
 
 1.0.0	2026-11-05
-  - Initial release: conversion to BIDS (BIDS-NIRS, SNIRF) of the public data release "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes" (doi:10.5281/zenodo.20560768): 57 participants, 253 recordings. The dataset Name was the title of the source release.
+  - Initial release: BIDS-NIRS (SNIRF) conversion of "Multimodal Dataset of a 30-Day Yoga Intervention: fNIRS, Biochemical, Postural, and Subjective Outcomes" (doi:10.5281/zenodo.20560768): 57 participants, 253 recordings.
